@@ -1,0 +1,114 @@
+CRITICAL - 2025-03-06 03:56:10 --> Undefined property: App\Controllers\lto\PNPC_Receipt::$table
+in APPPATH\Controllers\lto\PNPC_Receipt.php on line 50.
+ 1 APPPATH\Controllers\lto\PNPC_Receipt.php(50): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Controllers\lto\PNPC_Receipt.php(43): App\Controllers\lto\PNPC_Receipt->insertOrUpdate()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-06 04:08:15 --> Undefined property: App\Controllers\lto\PNPC_Receipt::$table
+in APPPATH\Controllers\lto\PNPC_Receipt.php on line 50.
+ 1 APPPATH\Controllers\lto\PNPC_Receipt.php(50): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Controllers\lto\PNPC_Receipt.php(43): App\Controllers\lto\PNPC_Receipt->insertOrUpdate()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-06 04:08:18 --> Undefined property: App\Controllers\lto\PNPC_Receipt::$table
+in APPPATH\Controllers\lto\PNPC_Receipt.php on line 50.
+ 1 APPPATH\Controllers\lto\PNPC_Receipt.php(50): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Controllers\lto\PNPC_Receipt.php(43): App\Controllers\lto\PNPC_Receipt->insertOrUpdate()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-06 04:08:20 --> Undefined property: App\Controllers\lto\PNPC_Receipt::$table
+in APPPATH\Controllers\lto\PNPC_Receipt.php on line 50.
+ 1 APPPATH\Controllers\lto\PNPC_Receipt.php(50): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Controllers\lto\PNPC_Receipt.php(43): App\Controllers\lto\PNPC_Receipt->insertOrUpdate()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-06 04:19:26 --> Undefined array key "name"
+in APPPATH\Controllers\lto\PNPC_Receipt.php on line 59.
+ 1 APPPATH\Controllers\lto\PNPC_Receipt.php(59): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Controllers\lto\PNPC_Receipt.php(45): App\Controllers\lto\PNPC_Receipt->insertOrUpdate()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-06 06:23:51 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\lto\PNPC_Receipt.php on line 109.
+ 1 APPPATH\Controllers\lto\PNPC_Receipt.php(109): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-06 06:43:35 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\lto\PNPC_Receipt.php on line 95.
+ 1 APPPATH\Controllers\lto\PNPC_Receipt.php(95): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-06 06:43:36 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\lto\PNPC_Receipt.php on line 95.
+ 1 APPPATH\Controllers\lto\PNPC_Receipt.php(95): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-06 06:43:36 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\lto\PNPC_Receipt.php on line 95.
+ 1 APPPATH\Controllers\lto\PNPC_Receipt.php(95): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-06 06:46:12 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\lto\PNPC_Receipt.php on line 95.
+ 1 APPPATH\Controllers\lto\PNPC_Receipt.php(95): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-06 08:58:49 --> mysqli_sql_exception: Unknown column 'si.pnpc_no' in 'on clause' in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\lto\PNPC_Receipt.php(210): CodeIgniter\Database\BaseBuilder->countAllResults()
+#5 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->listData()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#8 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-03-06 08:58:49 --> Unknown column 'si.pnpc_no' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\lto\PNPC_Receipt.php(210): CodeIgniter\Database\BaseBuilder->countAllResults()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->listData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-06 09:21:41 --> Undefined array key "name"
+in APPPATH\Controllers\lto\PNPC_Receipt.php on line 59.
+ 1 APPPATH\Controllers\lto\PNPC_Receipt.php(59): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Controllers\lto\PNPC_Receipt.php(45): App\Controllers\lto\PNPC_Receipt->insertOrUpdate()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-06 09:26:34 --> Undefined array key "name"
+in APPPATH\Controllers\lto\PNPC_Receipt.php on line 59.
+ 1 APPPATH\Controllers\lto\PNPC_Receipt.php(59): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Controllers\lto\PNPC_Receipt.php(45): App\Controllers\lto\PNPC_Receipt->insertOrUpdate()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

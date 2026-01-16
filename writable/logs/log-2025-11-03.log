@@ -1,0 +1,21 @@
+CRITICAL - 2025-11-03 07:08:08 --> Call to undefined method App\Models\VendorApprovalModel::forApprovalList
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\vaApproval.php(57): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-03 07:08:22 --> Call to undefined method App\Models\VendorApprovalModel::forApprovalList
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\vaApproval.php(57): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-03 07:08:45 --> Call to undefined method App\Models\VendorApprovalModel::forApprovalList
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\vaApproval.php(57): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

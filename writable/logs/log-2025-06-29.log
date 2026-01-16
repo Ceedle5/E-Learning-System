@@ -1,0 +1,57 @@
+CRITICAL - 2025-06-29 17:57:49 --> Attempt to read property "acquire_no" on null
+in APPPATH\Views\FFE\acquire\details.php on line 23.
+ 1 APPPATH\Views\FFE\acquire\details.php(23): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\acquire_formDetails.php(63): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_formDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-29 17:59:22 --> Attempt to read property "acquire_no" on null
+in APPPATH\Views\FFE\acquire\details.php on line 23.
+ 1 APPPATH\Views\FFE\acquire\details.php(23): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\acquire_formDetails.php(63): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_formDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-29 18:02:06 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ','.
+CRITICAL - 2025-06-29 18:02:06 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ','.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AcquireModel.php(432): CodeIgniter\Database\BaseBuilder->insert()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(157): App\Models\AcquireModel->insert_acquire()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->submitDetails()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-29 18:03:03 --> Cannot redeclare App\Models\AcquireModel::insert_acquire()
+in APPPATH\Models\AcquireModel.php on line 487.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-29 18:03:11 --> Cannot redeclare App\Models\AcquireModel::insert_acquire()
+in APPPATH\Models\AcquireModel.php on line 487.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-29 18:03:36 --> Call to a member function isValid() on null
+in APPPATH\Controllers\FFE\acquire_form.php on line 214.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->submitDetails()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-29 18:08:43 --> Attempt to read property "acquire_no" on null
+in APPPATH\Views\FFE\acquire\details.php on line 23.
+ 1 APPPATH\Views\FFE\acquire\details.php(23): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\acquire_formDetails.php(63): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_formDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

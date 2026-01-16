@@ -1,0 +1,224 @@
+CRITICAL - 2025-06-13 09:06:02 --> Undefined variable $a
+in APPPATH\Views\FFE\asset\details.php on line 965.
+ 1 APPPATH\Views\FFE\asset\details.php(965): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 09:10:56 --> Attempt to read property "id" on array
+in APPPATH\Views\FFE\summary\rrm_details.php on line 160.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(160): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(121): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->rrm_details()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 09:43:33 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\FFE\rrm_approvalDetails.php on line 163.
+ 1 APPPATH\Controllers\FFE\rrm_approvalDetails.php(163): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->submit_approval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 11:01:01 --> Attempt to read property "asset_id" on null
+in APPPATH\Controllers\FFE\Summary.php on line 157.
+ 1 APPPATH\Controllers\FFE\Summary.php(157): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->rrm_details()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 11:05:48 --> Attempt to read property "asset_id" on null
+in APPPATH\Controllers\FFE\Summary.php on line 157.
+ 1 APPPATH\Controllers\FFE\Summary.php(157): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->rrm_details()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 11:20:30 --> Attempt to read property "asset_id" on null
+in APPPATH\Controllers\FFE\Summary.php on line 116.
+ 1 APPPATH\Controllers\FFE\Summary.php(116): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 13:20:11 --> Call to a member function get_users_info() on null
+in APPPATH\Controllers\FFE\rrm_listDetails.php on line 425.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->verified()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 13:21:39 --> Call to a member function get_users_info() on null
+in APPPATH\Controllers\FFE\rrm_listDetails.php on line 425.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->verified()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 13:21:43 --> Call to a member function get_users_info() on null
+in APPPATH\Controllers\FFE\rrm_listDetails.php on line 425.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->verified()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 13:21:45 --> Call to a member function get_users_info() on null
+in APPPATH\Controllers\FFE\rrm_listDetails.php on line 425.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->verified()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 13:21:54 --> Call to a member function get_users_info() on null
+in APPPATH\Controllers\FFE\rrm_listDetails.php on line 425.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->verified()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 13:26:32 --> Call to a member function insert_trail() on null
+in APPPATH\Controllers\FFE\rrm_listDetails.php on line 437.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->verified()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 13:27:02 --> Call to undefined function App\Controllers\FFE\alert_me()
+in APPPATH\Controllers\FFE\rrm_listDetails.php on line 439.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->verified()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 13:27:52 --> Call to a member function getZimbra_byUnit() on null
+in APPPATH\Controllers\FFE\rrm_listDetails.php on line 454.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->verified()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 14:12:17 --> syntax error, unexpected token ">"
+in APPPATH\Controllers\FFE\approval_list.php on line 318.
+ 1 SYSTEMPATH\Router\Router.php(510): CodeIgniter\Router\AutoRouter->getRoute()
+ 2 SYSTEMPATH\Router\Router.php(208): CodeIgniter\Router\Router->autoRoute()
+ 3 SYSTEMPATH\CodeIgniter.php(813): CodeIgniter\Router\Router->handle()
+ 4 SYSTEMPATH\CodeIgniter.php(447): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 15:44:33 --> Attempt to read property "form_address" on null
+in APPPATH\Controllers\FFE\acquire_formDetails.php on line 94.
+ 1 APPPATH\Controllers\FFE\acquire_formDetails.php(94): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_formDetails->download_form()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 16:43:00 --> Attempt to read property "asset_id" on null
+in APPPATH\Controllers\FFE\Summary.php on line 116.
+ 1 APPPATH\Controllers\FFE\Summary.php(116): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 16:56:17 --> Attempt to read property "asset_id" on null
+in APPPATH\Controllers\FFE\Summary.php on line 116.
+ 1 APPPATH\Controllers\FFE\Summary.php(116): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 17:44:37 --> Undefined variable $assets
+in APPPATH\Views\FFE\acquire\acquireAll_list.php on line 55.
+ 1 APPPATH\Views\FFE\acquire\acquireAll_list.php(55): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\acquireAll_list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Tag.php(83): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Tag->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 17:45:17 --> Undefined variable $assets
+in APPPATH\Views\FFE\acquire\acquireAll_list.php on line 155.
+ 1 APPPATH\Views\FFE\acquire\acquireAll_list.php(155): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\acquireAll_list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Tag.php(83): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Tag->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 17:45:21 --> Undefined variable $assets
+in APPPATH\Views\FFE\acquire\acquireAll_list.php on line 155.
+ 1 APPPATH\Views\FFE\acquire\acquireAll_list.php(155): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\acquireAll_list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Tag.php(83): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Tag->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 17:49:09 --> Undefined variable $foaa_list
+in APPPATH\Views\FFE\asset\foaa_archive.php on line 111.
+ 1 APPPATH\Views\FFE\asset\foaa_archive.php(111): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\foaa_archive.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Tag.php(83): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Tag->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 17:51:01 --> Undefined variable $foaa_list
+in APPPATH\Views\FFE\asset\foaa_archive.php on line 113.
+ 1 APPPATH\Views\FFE\asset\foaa_archive.php(113): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\foaa_archive.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Tag.php(83): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Tag->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 17:52:22 --> Invalid file: "ffe/asset/foaa_adetails.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\Tag.php(83): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Tag->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 17:52:44 --> Undefined variable $detail
+in APPPATH\Views\FFE\asset\foaa_details.php on line 32.
+ 1 APPPATH\Views\FFE\asset\foaa_details.php(32): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\foaa_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Tag.php(83): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Tag->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 17:53:02 --> Undefined variable $detail
+in APPPATH\Views\FFE\asset\foaa_details.php on line 36.
+ 1 APPPATH\Views\FFE\asset\foaa_details.php(36): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\foaa_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Tag.php(83): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Tag->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-13 17:53:10 --> Undefined variable $detail
+in APPPATH\Views\FFE\asset\foaa_details.php on line 41.
+ 1 APPPATH\Views\FFE\asset\foaa_details.php(41): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\foaa_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Tag.php(83): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Tag->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

@@ -1,0 +1,55 @@
+CRITICAL - 2025-10-17 09:22:38 --> Undefined variable $totalTime
+in SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php on line 40.
+ 1 SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar.php(511): include('C:\\Users\\DEALERSHIP_2\\system\\Debug\\Toolbar\\Views\\toolbar.tpl.php')
+ 3 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 4 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 5 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 6 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-17 09:33:02 --> [VaForm::saveForm] You must set the database table to be used with your query.
+ERROR - 2025-10-17 09:37:02 --> [VaForm::saveForm] You must set the database table to be used with your query.
+ERROR - 2025-10-17 09:39:33 --> [VaForm::saveForm] Call to undefined method App\Models\VendorModel::generateTransactionId
+CRITICAL - 2025-10-17 15:55:55 --> Invalid file: "FFE/vaForm.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\vaForm.php(37): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaForm->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-17 16:53:46 --> fwrite(): Write of 6811 bytes failed with errno=28 No space left on device
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 203.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(203): fwrite()
+ 3 [internal function]: CodeIgniter\Session\Handlers\FileHandler->write()
+ 4 [internal function]: session_write_close()
+CRITICAL - 2025-10-17 16:53:47 --> Undefined variable $totalTime
+in SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php on line 40.
+ 1 SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar.php(511): include('C:\\Users\\DEALERSHIP_2\\system\\Debug\\Toolbar\\Views\\toolbar.tpl.php')
+ 3 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 4 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 5 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 6 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-17 16:54:07 --> fwrite(): Write of 34 bytes failed with errno=28 No space left on device
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 203.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(203): fwrite()
+ 3 [internal function]: CodeIgniter\Session\Handlers\FileHandler->write()
+ 4 [internal function]: session_write_close()
+CRITICAL - 2025-10-17 16:54:08 --> Undefined variable $totalTime
+in SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php on line 40.
+ 1 SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar.php(511): include('C:\\Users\\DEALERSHIP_2\\system\\Debug\\Toolbar\\Views\\toolbar.tpl.php')
+ 3 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 4 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 5 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 6 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-17 17:36:30 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'formType'.
+ERROR - 2025-10-17 17:36:30 --> [VaForm::saveForm] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'formType'.
+ERROR - 2025-10-17 17:38:00 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'formType'.
+ERROR - 2025-10-17 17:38:00 --> [VaForm::saveForm] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'formType'.

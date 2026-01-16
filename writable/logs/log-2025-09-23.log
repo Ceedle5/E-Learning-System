@@ -1,0 +1,20 @@
+ERROR - 2025-09-23 10:11:33 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'departmentId'.
+ERROR - 2025-09-23 10:12:49 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'departmentId'.
+ERROR - 2025-09-23 10:15:45 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'departmentId'.
+ERROR - 2025-09-23 10:16:34 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'departmentId'.
+ERROR - 2025-09-23 14:07:19 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near the keyword 'TOP'.
+ERROR - 2025-09-23 14:07:26 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near the keyword 'TOP'.
+ERROR - 2025-09-23 14:09:38 --> [submitApproval] Undefined property: stdClass::$current_holder
+ERROR - 2025-09-23 14:10:08 --> [submitApproval] Undefined property: stdClass::$current_holder
+ERROR - 2025-09-23 14:10:08 --> [submitApproval] Undefined property: stdClass::$current_holder
+ERROR - 2025-09-23 14:31:17 --> [Microsoft][ODBC Driver 17 for SQL Server]COUNT field incorrect or syntax error
+CRITICAL - 2025-09-23 14:31:17 --> [Microsoft][ODBC Driver 17 for SQL Server]COUNT field incorrect or syntax error
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\RRMmodel.php(623): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\rrm_approval.php(52): App\Models\RRMmodel->approval_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approval->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

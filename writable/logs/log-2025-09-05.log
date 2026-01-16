@@ -1,0 +1,369 @@
+ERROR - 2025-09-05 09:52:41 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'label'.
+CRITICAL - 2025-09-05 09:52:41 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'label'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(231): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\ereReport.php(64): App\Models\EmployeeModel->getDepartments()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ereReport->getDepartments()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-05 10:56:50 --> fwrite(): Write of 6273 bytes failed with errno=28 No space left on device
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 203.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(203): fwrite()
+ 3 [internal function]: CodeIgniter\Session\Handlers\FileHandler->write()
+ 4 SYSTEMPATH\Session\Session.php(415): session_regenerate_id()
+ 5 SYSTEMPATH\Session\Session.php(259): CodeIgniter\Session\Session->regenerate()
+ 6 SYSTEMPATH\Config\Services.php(678): CodeIgniter\Session\Session->start()
+ 7 SYSTEMPATH\Config\BaseService.php(252): CodeIgniter\Config\Services::session()
+ 8 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\BaseService::__callStatic()
+ 9 SYSTEMPATH\Config\Services.php(645): CodeIgniter\Config\BaseService::getSharedInstance()
+10 SYSTEMPATH\Config\BaseService.php(252): CodeIgniter\Config\Services::session()
+11 SYSTEMPATH\Common.php(984): CodeIgniter\Config\BaseService::__callStatic()
+12 APPPATH\Filters\SessionCheck.php(13): session()
+13 SYSTEMPATH\Filters\Filters.php(173): App\Filters\SessionCheck->before()
+14 SYSTEMPATH\CodeIgniter.php(471): CodeIgniter\Filters\Filters->run()
+15 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+16 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-05 10:59:19 --> fwrite(): Write of 34 bytes failed with errno=28 No space left on device
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 203.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(203): fwrite()
+ 3 [internal function]: CodeIgniter\Session\Handlers\FileHandler->write()
+ 4 [internal function]: session_write_close()
+CRITICAL - 2025-09-05 10:59:21 --> Undefined variable $totalTime
+in SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php on line 40.
+ 1 SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar.php(511): include('C:\\Users\\DEALERSHIP_2\\system\\Debug\\Toolbar\\Views\\toolbar.tpl.php')
+ 3 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 4 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 5 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 6 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-05 10:59:55 --> Undefined variable $totalTime
+in SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php on line 40.
+ 1 SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar.php(511): include('C:\\Users\\DEALERSHIP_2\\system\\Debug\\Toolbar\\Views\\toolbar.tpl.php')
+ 3 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 4 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 5 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 6 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-05 10:59:57 --> fwrite(): Write of 6267 bytes failed with errno=28 No space left on device
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 203.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(203): fwrite()
+ 3 [internal function]: CodeIgniter\Session\Handlers\FileHandler->write()
+ 4 [internal function]: session_write_close()
+CRITICAL - 2025-09-05 10:59:58 --> Undefined variable $totalTime
+in SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php on line 40.
+ 1 SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar.php(511): include('C:\\Users\\DEALERSHIP_2\\system\\Debug\\Toolbar\\Views\\toolbar.tpl.php')
+ 3 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 4 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 5 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 6 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-05 11:02:23 --> fwrite(): Write of 6273 bytes failed with errno=28 No space left on device
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 203.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(203): fwrite()
+ 3 [internal function]: CodeIgniter\Session\Handlers\FileHandler->write()
+ 4 [internal function]: session_write_close()
+CRITICAL - 2025-09-05 11:02:25 --> Undefined variable $totalTime
+in SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php on line 40.
+ 1 SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar.php(511): include('C:\\Users\\DEALERSHIP_2\\system\\Debug\\Toolbar\\Views\\toolbar.tpl.php')
+ 3 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 4 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 5 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 6 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-05 11:02:25 --> fwrite(): Write of 34 bytes failed with errno=28 No space left on device
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 203.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(203): fwrite()
+ 3 [internal function]: CodeIgniter\Session\Handlers\FileHandler->write()
+ 4 [internal function]: session_write_close()
+CRITICAL - 2025-09-05 11:02:26 --> Undefined variable $totalTime
+in SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php on line 40.
+ 1 SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar.php(511): include('C:\\Users\\DEALERSHIP_2\\system\\Debug\\Toolbar\\Views\\toolbar.tpl.php')
+ 3 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 4 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 5 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 6 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-05 11:02:34 --> fwrite(): Write of 6215 bytes failed with errno=28 No space left on device
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 203.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(203): fwrite()
+ 3 [internal function]: CodeIgniter\Session\Handlers\FileHandler->write()
+ 4 [internal function]: session_write_close()
+CRITICAL - 2025-09-05 11:04:43 --> Undefined variable $totalTime
+in SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php on line 40.
+ 1 SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar.php(511): include('C:\\Users\\DEALERSHIP_2\\system\\Debug\\Toolbar\\Views\\toolbar.tpl.php')
+ 3 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 4 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 5 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 6 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-05 11:04:49 --> fwrite(): Write of 6267 bytes failed with errno=28 No space left on device
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 203.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(203): fwrite()
+ 3 [internal function]: CodeIgniter\Session\Handlers\FileHandler->write()
+ 4 [internal function]: session_write_close()
+CRITICAL - 2025-09-05 11:04:50 --> Undefined variable $totalTime
+in SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php on line 40.
+ 1 SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar.php(511): include('C:\\Users\\DEALERSHIP_2\\system\\Debug\\Toolbar\\Views\\toolbar.tpl.php')
+ 3 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 4 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 5 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 6 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-05 11:04:54 --> fwrite(): Write of 34 bytes failed with errno=28 No space left on device
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 203.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(203): fwrite()
+ 3 [internal function]: CodeIgniter\Session\Handlers\FileHandler->write()
+ 4 [internal function]: session_write_close()
+CRITICAL - 2025-09-05 11:04:57 --> Undefined variable $totalTime
+in SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php on line 40.
+ 1 SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar.php(511): include('C:\\Users\\DEALERSHIP_2\\system\\Debug\\Toolbar\\Views\\toolbar.tpl.php')
+ 3 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 4 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 5 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 6 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-05 11:12:01 --> Undefined variable $totalTime
+in SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php on line 40.
+ 1 SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar.php(511): include('C:\\Users\\DEALERSHIP_2\\system\\Debug\\Toolbar\\Views\\toolbar.tpl.php')
+ 3 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 4 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 5 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 6 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-05 11:12:05 --> fwrite(): Write of 6215 bytes failed with errno=28 No space left on device
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 203.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(203): fwrite()
+ 3 [internal function]: CodeIgniter\Session\Handlers\FileHandler->write()
+ 4 [internal function]: session_write_close()
+CRITICAL - 2025-09-05 11:15:41 --> Undefined variable $totalTime
+in SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php on line 40.
+ 1 SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar.php(511): include('C:\\Users\\DEALERSHIP_2\\system\\Debug\\Toolbar\\Views\\toolbar.tpl.php')
+ 3 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 4 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 5 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 6 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-05 11:20:34 --> fwrite(): Write of 6215 bytes failed with errno=28 No space left on device
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 203.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(203): fwrite()
+ 3 [internal function]: CodeIgniter\Session\Handlers\FileHandler->write()
+ 4 [internal function]: session_write_close()
+CRITICAL - 2025-09-05 11:22:42 --> Undefined variable $totalTime
+in SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php on line 40.
+ 1 SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar.php(511): include('C:\\Users\\DEALERSHIP_2\\system\\Debug\\Toolbar\\Views\\toolbar.tpl.php')
+ 3 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 4 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 5 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 6 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-05 11:24:25 --> fwrite(): Write of 6215 bytes failed with errno=28 No space left on device
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 203.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(203): fwrite()
+ 3 [internal function]: CodeIgniter\Session\Handlers\FileHandler->write()
+ 4 [internal function]: session_write_close()
+CRITICAL - 2025-09-05 12:07:48 --> Maximum execution time of 300 seconds exceeded
+in VENDORPATH\mpdf\mpdf\src\Http\CurlHttpClient.php on line 72.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-09-05 12:07:48 --> Maximum execution time of 300 seconds exceeded
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 134.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-09-05 12:07:48 --> PHP Request Shutdown: Cannot call session save handler in a recursive manner
+in Unknown on line 0.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+CRITICAL - 2025-09-05 13:33:56 --> Call to undefined method App\Models\EmployeeModel::fetchEmployeesByDeptLogic
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\ere.php(34): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-05 13:34:26 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'employmentStatus'.
+CRITICAL - 2025-09-05 13:34:26 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'employmentStatus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(134): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\ere.php(34): App\Models\EmployeeModel->getEmployeesByDept()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-05 14:03:10 --> Call to undefined method App\Models\EmployeeModel::getEmployeesByDept
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\ere.php(34): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-05 14:22:04 --> Undefined property: stdClass::$position
+in APPPATH\Controllers\Login.php on line 54.
+ 1 APPPATH\Controllers\Login.php(54): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-05 14:25:06 --> Undefined variable $deptId
+in APPPATH\Models\EmployeeModel.php on line 42.
+ 1 APPPATH\Models\EmployeeModel.php(42): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Controllers\FFE\ere.php(34): App\Models\EmployeeModel->getEmployeesByDept()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->index()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-05 14:45:22 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'CHIEF RESEARCH  DEV T OFFICER' to data type int.
+CRITICAL - 2025-09-05 14:45:22 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'CHIEF RESEARCH  DEV T OFFICER' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(125): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\ere.php(34): App\Models\EmployeeModel->getEmployeesByDept()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-05 14:48:30 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'CHIEF RESEARCH  DEV T OFFICER' to data type int.
+CRITICAL - 2025-09-05 14:48:30 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'CHIEF RESEARCH  DEV T OFFICER' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(125): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\ere.php(34): App\Models\EmployeeModel->getEmployeesByDept()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-05 14:48:38 --> Undefined variable $employees
+in APPPATH\Controllers\FFE\ere.php on line 39.
+ 1 APPPATH\Controllers\FFE\ere.php(39): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-05 14:50:44 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'CHIEF RESEARCH  DEV T OFFICER' to data type int.
+CRITICAL - 2025-09-05 14:50:44 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'CHIEF RESEARCH  DEV T OFFICER' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(125): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\ere.php(34): App\Models\EmployeeModel->getEmployeesByDept()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-05 14:50:47 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'CHIEF RESEARCH  DEV T OFFICER' to data type int.
+CRITICAL - 2025-09-05 14:50:47 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'CHIEF RESEARCH  DEV T OFFICER' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(125): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\ere.php(34): App\Models\EmployeeModel->getEmployeesByDept()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-05 14:51:13 --> Call to undefined method App\Models\EmployeeModel::getEmployeesByDept
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\ere.php(34): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-05 14:51:35 --> Call to undefined method App\Models\EmployeeModel::getEmployeesByDept
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\ere.php(34): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-05 14:51:49 --> Call to undefined method App\Models\EmployeeModel::getEmployeesByDept
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\ere.php(34): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-05 14:51:51 --> Call to undefined method App\Models\EmployeeModel::getEmployeesByDept
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\ere.php(34): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-05 14:51:57 --> Undefined variable $departmentName
+in APPPATH\Views\FFE\ereview.php on line 165.
+ 1 APPPATH\Views\FFE\ereview.php(165): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\ereview.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\ere.php(47): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-05 14:52:10 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'CHIEF RESEARCH  DEV T OFFICER' to data type int.
+CRITICAL - 2025-09-05 14:52:10 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'CHIEF RESEARCH  DEV T OFFICER' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(125): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\ere.php(34): App\Models\EmployeeModel->getEmployeesByDept()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-05 14:53:53 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'CHIEF RESEARCH  DEV T OFFICER' to data type int.
+CRITICAL - 2025-09-05 14:53:53 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'CHIEF RESEARCH  DEV T OFFICER' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(125): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\ere.php(34): App\Models\EmployeeModel->getEmployeesByDept()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-05 17:42:07 --> No result found for FFE ID: 11471
+CRITICAL - 2025-09-05 17:43:22 --> Undefined variable $details
+in APPPATH\Views\FFE\ereReports.php on line 145.
+ 1 APPPATH\Views\FFE\ereReports.php(145): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\ereReports.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\ereReport.php(36): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ereReport->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

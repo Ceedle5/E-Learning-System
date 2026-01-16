@@ -1,0 +1,64 @@
+
+
+(pang kalahatang Updated instructions to be send)
+
+INVENTORY
+
+system_companies  (done)
+	include, contact_person varchar(125),contact_number varchar(15)
+
+
+dealer_allocation (done)
+	company,product_code,color,allocation(target),month_year_of_allocation(ilan yung target sa isang buwan),delivery_lead_time(gaano katagal ang pag deliver)
+
+
+Purchase Order (to be send)
+
+purchase_order_confirmation 
+	columns: id, company, po_order_no (key in ng order number), 	
+	
+	
+Delivery Receipt
+	
+	
+
+	
+LTO
+pnpc_receipt_lto 
+	columns: id (int), lot_serial_no varchar(75), product_code varchar(45), 
+	pnpc_no varchar(25), pnpc_date (date), pnpc_file_path varchar(375), sbr_file_path,created_by int,created_by datetime
+		
+	
+pnpc_issuance 
+	columns:
+		id, lot_serial_no, product_code, pnpc_no, issued_to_company, received_by, receipt_date, created_by, created_at 
+	
+	instruction:
+		1. Create View to issue PNPC to the Dealer Company. In the view, select which dealer company to issue the pnpc.
+			When selected, the list of units from 
+			
+
+SALES
+
+Sales Invoice
+
+dealer_sales_report (upload facilities)
+	columns:
+		first_name, middle_name, last_name, suffix, address, province, city, barangay,mobile_no,birth_date,gender,occupation,date_sold,
+		invoice_number,product_code,color
+	
+	Instruction:
+		1. Create View and controller to upload the dealer_sales_report in excel format. Extract the data in json and store the said data in dealer_sales_report table.
+
+
+
+		Notes: products add sa menu yung variant like color halimbawa pag colorblue lalabas color blue na nmax
+
+
+		01/27/2025 - dapat hanggang model name lng yung kita, then yung mga colors with photo is di na dapat makita sa table display doon nlng sya dapat makita sa action like pag clinick yung andun yung view table ng lahat ng piniling kulay 
+
+ADDITIONAL:   
+
+1. Category (ibabalik para magkarron ng separation each Categories)
+2. Chassis Number (Unique)
+3. Engine Number (Unique)

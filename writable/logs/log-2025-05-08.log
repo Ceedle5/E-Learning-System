@@ -1,0 +1,1062 @@
+ERROR - 2025-05-08 01:09:13 --> mysqli_sql_exception: Unknown column 'po.delivered_quantity' in 'field list' in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Controllers\Sales\SellIn.php(110): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Sales\SellIn->listData()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#8 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-05-08 01:09:13 --> Unknown column 'po.delivered_quantity' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\Sales\SellIn.php(110): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Sales\SellIn->listData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-08 02:54:18 --> mysqli_sql_exception: Table 'dealership2.tblrrm_masterfile' doesn't exist in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Models\AcquireModel.php(19): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\app\Controllers\FFE\acquire_form.php(58): App\Models\AcquireModel->searchBranches()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getBranches()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-05-08 02:54:18 --> Table 'dealership2.tblrrm_masterfile' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\AcquireModel.php(19): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\FFE\acquire_form.php(58): App\Models\AcquireModel->searchBranches()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getBranches()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-08 02:54:33 --> mysqli_sql_exception: Table 'dealership2.tblrrm_masterfile' doesn't exist in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Models\AcquireModel.php(19): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\app\Controllers\FFE\acquire_form.php(58): App\Models\AcquireModel->searchBranches()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getBranches()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-05-08 02:54:33 --> Table 'dealership2.tblrrm_masterfile' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\AcquireModel.php(19): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\FFE\acquire_form.php(58): App\Models\AcquireModel->searchBranches()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getBranches()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-08 02:58:04 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]ORDER BY items must appear in the select list if SELECT DISTINCT is specified.
+CRITICAL - 2025-05-08 02:58:04 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]ORDER BY items must appear in the select list if SELECT DISTINCT is specified.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AcquireModel.php(30): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(58): App\Models\AcquireModel->searchBranches()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getBranches()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-08 03:00:12 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]ORDER BY items must appear in the select list if SELECT DISTINCT is specified.
+CRITICAL - 2025-05-08 03:00:12 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]ORDER BY items must appear in the select list if SELECT DISTINCT is specified.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AcquireModel.php(27): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(58): App\Models\AcquireModel->searchBranches()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getBranches()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-08 03:00:46 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]ORDER BY items must appear in the select list if SELECT DISTINCT is specified.
+CRITICAL - 2025-05-08 03:00:46 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]ORDER BY items must appear in the select list if SELECT DISTINCT is specified.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AcquireModel.php(27): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(58): App\Models\AcquireModel->searchBranches()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getBranches()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 03:51:51 --> Call to undefined method App\Models\AcquireModel::getDescriptionsByType
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\acquire_form.php(73): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getDescriptions()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 03:54:53 --> Call to undefined method App\Models\AcquireModel::getDescriptionsByType
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\acquire_form.php(73): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getDescriptions()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-08 04:05:29 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'APPLIANCES' to data type int.
+CRITICAL - 2025-05-08 04:05:29 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'APPLIANCES' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AcquireModel.php(90): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(76): App\Models\AcquireModel->getDescriptions()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getDescriptions()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 05:23:02 --> Undefined variable $info
+in APPPATH\Views\my_asset\acquire_details.php on line 32.
+ 1 APPPATH\Views\my_asset\acquire_details.php(32): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\my_asset\\acquire_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(60): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_details()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 05:23:39 --> Undefined variable $info
+in APPPATH\Views\my_asset\acquire_details.php on line 32.
+ 1 APPPATH\Views\my_asset\acquire_details.php(32): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\my_asset\\acquire_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(60): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_details()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 05:30:50 --> Undefined variable $info
+in APPPATH\Views\my_asset\acquire_details.php on line 32.
+ 1 APPPATH\Views\my_asset\acquire_details.php(32): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\my_asset\\acquire_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(60): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_details()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 05:31:58 --> Undefined variable $info
+in APPPATH\Views\my_asset\acquire_details.php on line 32.
+ 1 APPPATH\Views\my_asset\acquire_details.php(32): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\my_asset\\acquire_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(60): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_details()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 05:35:24 --> Undefined variable $info
+in APPPATH\Views\my_asset\acquire_details.php on line 32.
+ 1 APPPATH\Views\my_asset\acquire_details.php(32): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\my_asset\\acquire_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(57): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 05:35:42 --> Undefined variable $acquire_list
+in APPPATH\Views\my_asset\acquire_home.php on line 52.
+ 1 APPPATH\Views\my_asset\acquire_home.php(52): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\my_asset\\acquire_home.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(57): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 05:36:30 --> Invalid file: "ffe/my_asset/acquire_home.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_acquire.php(57): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 05:40:18 --> Invalid file: "ffe/my_asset/acquire_home.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_acquire.php(57): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 05:40:59 --> Invalid file: "ffe/views/my_asset/acquire_home.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_acquire.php(57): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 05:43:37 --> Undefined variable $acquire_list
+in APPPATH\Views\my_asset\acquire_home.php on line 49.
+ 1 APPPATH\Views\my_asset\acquire_home.php(49): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\my_asset\\acquire_home.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(57): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:03:46 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(21): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:06:18 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(21): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:07:40 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(21): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:07:44 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(21): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:07:54 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(21): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:08:51 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(21): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:12:38 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(21): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:15:04 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(21): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:27:11 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(22): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:27:16 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(22): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:29:42 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(24): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:29:43 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(24): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:32:39 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\ConnectionTest.php(17): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\ConnectionTest->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:33:01 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\ConnectionTest.php(17): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\ConnectionTest->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:35:58 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\ConnectionTest.php(17): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\ConnectionTest->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:36:29 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\ConnectionTest.php(17): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\ConnectionTest->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:36:31 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\ConnectionTest.php(17): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\ConnectionTest->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:37:17 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\ConnectionTest.php(17): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\ConnectionTest->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:37:21 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\ConnectionTest.php(17): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\ConnectionTest->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:37:34 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\ConnectionTest.php(17): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\ConnectionTest->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:41:35 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(24): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:43:28 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(24): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 06:43:44 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(24): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 07:01:09 --> Unclosed '{' on line 13
+in APPPATH\Controllers\FFE\my_acquire.php on line 133.
+ 1 SYSTEMPATH\Router\Router.php(510): CodeIgniter\Router\AutoRouter->getRoute()
+ 2 SYSTEMPATH\Router\Router.php(208): CodeIgniter\Router\Router->autoRoute()
+ 3 SYSTEMPATH\CodeIgniter.php(813): CodeIgniter\Router\Router->handle()
+ 4 SYSTEMPATH\CodeIgniter.php(447): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 07:02:21 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(24): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 07:12:28 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(24): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 07:12:30 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(24): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 07:13:44 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(24): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 07:13:50 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(24): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 07:14:47 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(24): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 07:19:21 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(24): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 07:19:44 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(24): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 07:24:09 --> Call to undefined method App\Models\AssetModel::getAssetDetailsByAcquireNo
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(64): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-08 07:27:30 --> mysqli_sql_exception: Table 'dealership2.assets' doesn't exist in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#6 C:\Users\DEALERSHIP_2\app\Models\AssetModels.php(16): CodeIgniter\BaseModel->first()
+#7 C:\Users\DEALERSHIP_2\app\Controllers\FFE\my_acquire.php(66): App\Models\AssetModels->getAssetDetailsByAcquireNo()
+#8 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+#9 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#10 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#11 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-05-08 07:27:30 --> Table 'dealership2.assets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Models\AssetModels.php(16): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Controllers\FFE\my_acquire.php(66): App\Models\AssetModels->getAssetDetailsByAcquireNo()
+ 9 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 07:32:49 --> Call to undefined method App\Models\AssetModel::getAssetDetailsByAcquireNo
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(64): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 07:37:39 --> Call to undefined method App\Models\AssetModel::getAssetDetailsByAcquireNo
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(64): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 07:41:22 --> Call to a member function getAssetDetailsByAcquireNo() on null
+in APPPATH\Controllers\FFE\my_acquire.php on line 63.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 07:43:09 --> Call to a member function getAssetDetailsByAcquireNo() on null
+in APPPATH\Controllers\FFE\my_acquire.php on line 63.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 07:43:36 --> Call to a member function getAssetDetailsByAcquireNo() on null
+in APPPATH\Controllers\FFE\my_acquire.php on line 63.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 07:46:03 --> Call to a member function getAssetDetailsByAcquireNo() on null
+in APPPATH\Controllers\FFE\my_acquire.php on line 63.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 07:46:04 --> Call to a member function getAssetDetailsByAcquireNo() on null
+in APPPATH\Controllers\FFE\my_acquire.php on line 63.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 07:46:18 --> Call to a member function getAssetDetailsByAcquireNo() on null
+in APPPATH\Controllers\FFE\my_acquire.php on line 63.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 07:48:50 --> dealership2 is not a valid database connection group.
+in SYSTEMPATH\Database\Config.php on line 69.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(24): CodeIgniter\Database\Config::connect()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\my_acquire->__construct()
+ 3 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 07:50:56 --> Undefined variable $info
+in APPPATH\Views\my_asset\rrm_details.php on line 32.
+ 1 APPPATH\Views\my_asset\rrm_details.php(32): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\my_asset\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(80): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 07:52:03 --> Attempt to read property "rrm_number" on array
+in APPPATH\Views\my_asset\rrm_details.php on line 32.
+ 1 APPPATH\Views\my_asset\rrm_details.php(32): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\my_asset\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(76): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 07:53:24 --> Undefined array key "rrm_number"
+in APPPATH\Views\my_asset\rrm_details.php on line 2.
+ 1 APPPATH\Views\my_asset\rrm_details.php(2): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\my_asset\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(76): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-08 07:57:52 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'rrm_number'.
+CRITICAL - 2025-05-08 07:57:52 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'rrm_number'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AssetModel.php(30): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(63): App\Models\AssetModel->getAssetDetailsByAcquireNo()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-08 07:59:04 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'other_columns'.
+CRITICAL - 2025-05-08 07:59:04 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'other_columns'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AssetModel.php(30): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(63): App\Models\AssetModel->getAssetDetailsByAcquireNo()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-08 07:59:06 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'other_columns'.
+CRITICAL - 2025-05-08 07:59:06 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'other_columns'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AssetModel.php(30): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(63): App\Models\AssetModel->getAssetDetailsByAcquireNo()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-08 07:59:07 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'other_columns'.
+CRITICAL - 2025-05-08 07:59:07 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'other_columns'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AssetModel.php(30): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(63): App\Models\AssetModel->getAssetDetailsByAcquireNo()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-08 07:59:08 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'other_columns'.
+CRITICAL - 2025-05-08 07:59:08 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'other_columns'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AssetModel.php(30): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(63): App\Models\AssetModel->getAssetDetailsByAcquireNo()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-08 07:59:17 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'other_columns'.
+CRITICAL - 2025-05-08 07:59:17 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'other_columns'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AssetModel.php(30): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(63): App\Models\AssetModel->getAssetDetailsByAcquireNo()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-08 07:59:21 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'other_columns'.
+CRITICAL - 2025-05-08 07:59:21 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'other_columns'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AssetModel.php(30): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(63): App\Models\AssetModel->getAssetDetailsByAcquireNo()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-08 07:59:31 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'other_columns'.
+CRITICAL - 2025-05-08 07:59:31 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'other_columns'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AssetModel.php(30): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(63): App\Models\AssetModel->getAssetDetailsByAcquireNo()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 08:00:40 --> Call to undefined method App\Models\AssetModel::getAssetDetailsByAcquireNo
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(63): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 08:10:32 --> Invalid file: "ffe/my_acquire/myasset_detail.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_acquire.php(63): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 08:11:56 --> Invalid file: "ffe/my_asset/rrm_details.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_acquire.php(63): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->myasset_detail()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 08:19:33 --> Undefined variable $info
+in APPPATH\Views\my_asset\rrm_details.php on line 32.
+ 1 APPPATH\Views\my_asset\rrm_details.php(32): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\my_asset\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(62): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->rrm_details()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-08 08:35:23 --> mysqli_sql_exception: Unknown column 'M.MenuID' in 'where clause' in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\app\Models\MenuRoleModel.php(88): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Controllers\FFE\my_acquire.php(81): App\Models\MenuRoleModel->buildTree()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->rrm_details()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#8 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-05-08 08:35:23 --> Unknown column 'M.MenuID' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\MenuRoleModel.php(88): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(81): App\Models\MenuRoleModel->buildTree()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->rrm_details()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 08:38:33 --> Unclosed '{' on line 14
+in APPPATH\Controllers\FFE\my_acquire.php on line 160.
+ 1 SYSTEMPATH\Router\Router.php(510): CodeIgniter\Router\AutoRouter->getRoute()
+ 2 SYSTEMPATH\Router\Router.php(208): CodeIgniter\Router\Router->autoRoute()
+ 3 SYSTEMPATH\CodeIgniter.php(813): CodeIgniter\Router\Router->handle()
+ 4 SYSTEMPATH\CodeIgniter.php(447): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 08:38:34 --> Unclosed '{' on line 14
+in APPPATH\Controllers\FFE\my_acquire.php on line 160.
+ 1 SYSTEMPATH\Router\Router.php(510): CodeIgniter\Router\AutoRouter->getRoute()
+ 2 SYSTEMPATH\Router\Router.php(208): CodeIgniter\Router\Router->autoRoute()
+ 3 SYSTEMPATH\CodeIgniter.php(813): CodeIgniter\Router\Router->handle()
+ 4 SYSTEMPATH\CodeIgniter.php(447): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 08:38:34 --> Unclosed '{' on line 14
+in APPPATH\Controllers\FFE\my_acquire.php on line 160.
+ 1 SYSTEMPATH\Router\Router.php(510): CodeIgniter\Router\AutoRouter->getRoute()
+ 2 SYSTEMPATH\Router\Router.php(208): CodeIgniter\Router\Router->autoRoute()
+ 3 SYSTEMPATH\CodeIgniter.php(813): CodeIgniter\Router\Router->handle()
+ 4 SYSTEMPATH\CodeIgniter.php(447): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 08:39:22 --> Unclosed '{' on line 14
+in APPPATH\Controllers\FFE\my_acquire.php on line 148.
+ 1 SYSTEMPATH\Router\Router.php(510): CodeIgniter\Router\AutoRouter->getRoute()
+ 2 SYSTEMPATH\Router\Router.php(208): CodeIgniter\Router\Router->autoRoute()
+ 3 SYSTEMPATH\CodeIgniter.php(813): CodeIgniter\Router\Router->handle()
+ 4 SYSTEMPATH\CodeIgniter.php(447): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 08:39:23 --> Unclosed '{' on line 14
+in APPPATH\Controllers\FFE\my_acquire.php on line 148.
+ 1 SYSTEMPATH\Router\Router.php(510): CodeIgniter\Router\AutoRouter->getRoute()
+ 2 SYSTEMPATH\Router\Router.php(208): CodeIgniter\Router\Router->autoRoute()
+ 3 SYSTEMPATH\CodeIgniter.php(813): CodeIgniter\Router\Router->handle()
+ 4 SYSTEMPATH\CodeIgniter.php(447): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 08:39:26 --> Unclosed '{' on line 14
+in APPPATH\Controllers\FFE\my_acquire.php on line 148.
+ 1 SYSTEMPATH\Router\Router.php(510): CodeIgniter\Router\AutoRouter->getRoute()
+ 2 SYSTEMPATH\Router\Router.php(208): CodeIgniter\Router\Router->autoRoute()
+ 3 SYSTEMPATH\CodeIgniter.php(813): CodeIgniter\Router\Router->handle()
+ 4 SYSTEMPATH\CodeIgniter.php(447): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-08 08:39:51 --> mysqli_sql_exception: Unknown column 'M.MenuID' in 'where clause' in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\app\Models\MenuRoleModel.php(88): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Controllers\FFE\my_acquire.php(78): App\Models\MenuRoleModel->buildTree()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->rrm_details()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#8 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-05-08 08:39:51 --> Unknown column 'M.MenuID' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\MenuRoleModel.php(88): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(78): App\Models\MenuRoleModel->buildTree()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->rrm_details()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-08 08:41:55 --> mysqli_sql_exception: Unknown column 'M.MenuID' in 'where clause' in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\app\Models\MenuRoleModel.php(88): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Controllers\FFE\my_acquire.php(78): App\Models\MenuRoleModel->buildTree()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->rrm_details()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#8 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-05-08 08:41:55 --> Unknown column 'M.MenuID' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\MenuRoleModel.php(88): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(78): App\Models\MenuRoleModel->buildTree()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->rrm_details()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-08 08:42:00 --> mysqli_sql_exception: Unknown column 'M.MenuID' in 'where clause' in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\app\Models\MenuRoleModel.php(88): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Controllers\FFE\my_acquire.php(78): App\Models\MenuRoleModel->buildTree()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->rrm_details()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#8 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-05-08 08:42:00 --> Unknown column 'M.MenuID' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\MenuRoleModel.php(88): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(78): App\Models\MenuRoleModel->buildTree()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->rrm_details()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 08:45:05 --> Undefined variable $row
+in APPPATH\Views\FFE\acquire\acquireAll_list.php on line 67.
+ 1 APPPATH\Views\FFE\acquire\acquireAll_list.php(67): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\acquireAll_list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(44): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 08:45:29 --> Undefined variable $row
+in APPPATH\Views\FFE\acquire\acquireAll_list.php on line 67.
+ 1 APPPATH\Views\FFE\acquire\acquireAll_list.php(67): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\acquireAll_list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(44): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 08:45:39 --> Undefined variable $row
+in APPPATH\Views\FFE\acquire\acquireAll_list.php on line 67.
+ 1 APPPATH\Views\FFE\acquire\acquireAll_list.php(67): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\acquireAll_list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(44): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 08:45:54 --> Undefined variable $row
+in APPPATH\Views\FFE\acquire\acquireAll_list.php on line 67.
+ 1 APPPATH\Views\FFE\acquire\acquireAll_list.php(67): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\acquireAll_list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(44): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 08:46:39 --> Undefined variable $row
+in APPPATH\Views\FFE\acquire\acquireAll_list.php on line 67.
+ 1 APPPATH\Views\FFE\acquire\acquireAll_list.php(67): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\acquireAll_list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_acquire.php(44): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 08:46:49 --> Call to undefined method App\Models\RRMmodel::details
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(73): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->rrm_details()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-08 08:52:48 --> mysqli_sql_exception: Unknown column 'po.delivered_quantity' in 'field list' in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Controllers\Sales\SellIn.php(110): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Sales\SellIn->listData()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#8 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-05-08 08:52:48 --> Unknown column 'po.delivered_quantity' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\Sales\SellIn.php(110): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Sales\SellIn->listData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 09:22:21 --> Invalid file: "ACIS/Core/sidebar.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\View\View.php(240): CodeIgniter\View\View->render()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\my_acquire.php(39): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 09:23:59 --> Invalid file: "ACIS/Core/sidebar.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\View\View.php(240): CodeIgniter\View\View->render()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\my_acquire.php(62): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->rrm_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 09:31:39 --> Invalid file: "ACIS/Core/sidebar.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\View\View.php(240): CodeIgniter\View\View->render()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\my_acquire.php(62): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->rrm_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 09:35:20 --> Invalid file: "partial/footer.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\View\View.php(452): CodeIgniter\View\View->render()
+ 3 APPPATH\Views\my_asset\rrm_details.php(188): CodeIgniter\View\View->include()
+ 4 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\my_asset\\rrm_details.php')
+ 5 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 7 APPPATH\Controllers\FFE\my_acquire.php(62): view()
+ 8 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->rrm_details()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 09:35:22 --> Invalid file: "partial/footer.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\View\View.php(452): CodeIgniter\View\View->render()
+ 3 APPPATH\Views\my_asset\rrm_details.php(188): CodeIgniter\View\View->include()
+ 4 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\my_asset\\rrm_details.php')
+ 5 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 7 APPPATH\Controllers\FFE\my_acquire.php(62): view()
+ 8 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->rrm_details()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 09:50:17 --> Too few arguments to function App\Controllers\FFE\my_acquire::rrm_details(), 0 passed in C:\Users\DEALERSHIP_2\system\CodeIgniter.php on line 932 and exactly 1 expected
+in APPPATH\Controllers\FFE\my_acquire.php on line 60.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->rrm_details()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 09:52:40 --> Too few arguments to function App\Controllers\FFE\my_acquire::rrm_details(), 0 passed in C:\Users\DEALERSHIP_2\system\CodeIgniter.php on line 932 and exactly 1 expected
+in APPPATH\Controllers\FFE\my_acquire.php on line 60.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->rrm_details()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 09:52:42 --> Too few arguments to function App\Controllers\FFE\my_acquire::rrm_details(), 0 passed in C:\Users\DEALERSHIP_2\system\CodeIgniter.php on line 932 and exactly 1 expected
+in APPPATH\Controllers\FFE\my_acquire.php on line 60.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->rrm_details()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 10:17:29 --> Invalid file: "ffe/my_acquire/rrm_details.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_acquire.php(42): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-08 10:18:29 --> Invalid file: "ffe/my_acquire/rrm_details.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_acquire.php(42): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-08 10:20:16 --> mysqli_sql_exception: Unknown column 'po.delivered_quantity' in 'field list' in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Controllers\Sales\SellIn.php(110): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Sales\SellIn->listData()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#8 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-05-08 10:20:16 --> Unknown column 'po.delivered_quantity' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\Sales\SellIn.php(110): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Sales\SellIn->listData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

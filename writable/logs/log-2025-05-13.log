@@ -1,0 +1,1082 @@
+ERROR - 2025-05-13 01:22:45 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'EMP001' to data type int.
+CRITICAL - 2025-05-13 01:22:45 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'EMP001' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AcceptanceModel.php(43): CodeIgniter\Database\BaseBuilder->countAllResults()
+ 5 APPPATH\Controllers\Dashboard.php(32): App\Models\AcceptanceModel->countForApproval()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 01:23:24 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'EMP001' to data type int.
+CRITICAL - 2025-05-13 01:23:24 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'EMP001' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AcceptanceModel.php(43): CodeIgniter\Database\BaseBuilder->countAllResults()
+ 5 APPPATH\Controllers\Dashboard.php(32): App\Models\AcceptanceModel->countForApproval()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 02:11:08 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'employee_no'.
+CRITICAL - 2025-05-13 02:11:08 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'employee_no'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\UsersModel.php(200): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\Login.php(55): App\Models\UsersModel->usersLogin()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 02:11:09 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'employee_no'.
+CRITICAL - 2025-05-13 02:11:09 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'employee_no'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\UsersModel.php(200): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\Login.php(55): App\Models\UsersModel->usersLogin()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 02:11:09 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'employee_no'.
+CRITICAL - 2025-05-13 02:11:09 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'employee_no'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\UsersModel.php(200): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\Login.php(55): App\Models\UsersModel->usersLogin()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 02:11:09 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'employee_no'.
+CRITICAL - 2025-05-13 02:11:09 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'employee_no'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\UsersModel.php(200): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\Login.php(55): App\Models\UsersModel->usersLogin()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 02:11:10 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'employee_no'.
+CRITICAL - 2025-05-13 02:11:10 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'employee_no'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\UsersModel.php(200): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\Login.php(55): App\Models\UsersModel->usersLogin()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 02:11:10 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'employee_no'.
+CRITICAL - 2025-05-13 02:11:10 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'employee_no'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\UsersModel.php(200): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\Login.php(55): App\Models\UsersModel->usersLogin()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 02:11:10 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'employee_no'.
+CRITICAL - 2025-05-13 02:11:10 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'employee_no'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\UsersModel.php(200): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\Login.php(55): App\Models\UsersModel->usersLogin()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 02:11:46 --> mysqli_sql_exception: Table 'dealership2.system_accounts' doesn't exist in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Models\UsersModel.php(196): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\app\Controllers\Login.php(55): App\Models\UsersModel->usersLogin()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-05-13 02:11:46 --> Table 'dealership2.system_accounts' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\UsersModel.php(196): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Login.php(55): App\Models\UsersModel->usersLogin()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 02:11:47 --> mysqli_sql_exception: Table 'dealership2.system_accounts' doesn't exist in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Models\UsersModel.php(196): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\app\Controllers\Login.php(55): App\Models\UsersModel->usersLogin()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-05-13 02:11:47 --> Table 'dealership2.system_accounts' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\UsersModel.php(196): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Login.php(55): App\Models\UsersModel->usersLogin()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 02:11:47 --> mysqli_sql_exception: Table 'dealership2.system_accounts' doesn't exist in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Models\UsersModel.php(196): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\app\Controllers\Login.php(55): App\Models\UsersModel->usersLogin()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-05-13 02:11:47 --> Table 'dealership2.system_accounts' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\UsersModel.php(196): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Login.php(55): App\Models\UsersModel->usersLogin()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 02:11:47 --> mysqli_sql_exception: Table 'dealership2.system_accounts' doesn't exist in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Models\UsersModel.php(196): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\app\Controllers\Login.php(55): App\Models\UsersModel->usersLogin()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-05-13 02:11:47 --> Table 'dealership2.system_accounts' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\UsersModel.php(196): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Login.php(55): App\Models\UsersModel->usersLogin()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 02:28:37 --> Call to undefined method App\Models\AssetModel::myasset_list
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(65): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->my_assets()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 02:29:16 --> Call to undefined method App\Models\AssetModel::myasset_list
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(65): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->my_assets()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 03:13:29 --> Call to a member function get_users_info() on null
+in APPPATH\Controllers\FFE\my_assets.php on line 58.
+ 1 APPPATH\Controllers\FFE\my_assets.php(35): App\Controllers\FFE\my_assets->my_assets()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 03:13:33 --> Call to a member function get_users_info() on null
+in APPPATH\Controllers\FFE\my_assets.php on line 58.
+ 1 APPPATH\Controllers\FFE\my_assets.php(35): App\Controllers\FFE\my_assets->my_assets()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 03:13:36 --> Call to a member function get_users_info() on null
+in APPPATH\Controllers\FFE\my_assets.php on line 58.
+ 1 APPPATH\Controllers\FFE\my_assets.php(35): App\Controllers\FFE\my_assets->my_assets()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 03:15:37 --> Undefined variable $my_assets
+in APPPATH\Views\FFE\asset\my_assets.php on line 137.
+ 1 APPPATH\Views\FFE\asset\my_assets.php(137): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\my_assets.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assets.php(43): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 03:16:11 --> Undefined variable $my_assets
+in APPPATH\Views\FFE\asset\my_assets.php on line 137.
+ 1 APPPATH\Views\FFE\asset\my_assets.php(137): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\my_assets.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assets.php(41): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 03:18:24 --> Undefined variable $my_assets
+in APPPATH\Views\FFE\asset\my_assets.php on line 137.
+ 1 APPPATH\Views\FFE\asset\my_assets.php(137): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\my_assets.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assets.php(41): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 03:18:50 --> Undefined variable $my_assets
+in APPPATH\Views\FFE\asset\my_assets.php on line 137.
+ 1 APPPATH\Views\FFE\asset\my_assets.php(137): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\my_assets.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assets.php(41): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 03:18:52 --> Undefined variable $my_assets
+in APPPATH\Views\FFE\asset\my_assets.php on line 137.
+ 1 APPPATH\Views\FFE\asset\my_assets.php(137): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\my_assets.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assets.php(41): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 03:19:02 --> Call to a member function get_users_info() on null
+in APPPATH\Controllers\FFE\my_assets.php on line 80.
+ 1 APPPATH\Controllers\FFE\my_assets.php(41): App\Controllers\FFE\my_assets->my_assets()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 03:21:35 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\FFE\my_assets.php on line 84.
+ 1 APPPATH\Controllers\FFE\my_assets.php(84): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Controllers\FFE\my_assets.php(42): App\Controllers\FFE\my_assets->my_assets()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 03:24:22 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\FFE\my_assets.php on line 84.
+ 1 APPPATH\Controllers\FFE\my_assets.php(84): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Controllers\FFE\my_assets.php(42): App\Controllers\FFE\my_assets->my_assets()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 03:24:23 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\FFE\my_assets.php on line 84.
+ 1 APPPATH\Controllers\FFE\my_assets.php(84): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Controllers\FFE\my_assets.php(42): App\Controllers\FFE\my_assets->my_assets()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 03:40:45 --> Undefined variable $data
+in APPPATH\Controllers\FFE\my_assets.php on line 35.
+ 1 APPPATH\Controllers\FFE\my_assets.php(35): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 03:46:04 --> Invalid file: "errors/html/session_expired.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_assets.php(77): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->my_assets()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 03:46:41 --> Invalid file: "errors/html/session_expired.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_assets.php(77): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->my_assets()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 03:55:37 --> Invalid file: "errors/html/user_not_found.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_assets.php(44): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\My_Assets->my_assets()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 03:56:54 --> Invalid file: "errors/html/user_not_found.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_assets.php(44): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\My_Assets->my_assets()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 03:57:22 --> Invalid file: "errors/html/user_not_found.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_assets.php(44): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\My_Assets->my_assets()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 04:43:23 --> Invalid file: "errors/html/user_not_found.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_assets.php(47): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\My_Assets->my_assets()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 04:45:18 --> Invalid file: "errors/html/user_not_found.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_assets.php(47): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\My_Assets->my_assets()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 04:49:15 --> Invalid file: "errors/html/user_not_found.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_assets.php(46): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\My_Assets->my_assets()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 04:50:39 --> Invalid file: "errors/html/user_not_found.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_assets.php(46): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\My_Assets->my_assets()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 04:58:01 --> Invalid file: "errors/html/user_not_found.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_assets.php(46): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\My_Assets->my_assets()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 04:58:02 --> Invalid file: "errors/html/user_not_found.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_assets.php(46): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\My_Assets->my_assets()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 05:01:06 --> Invalid file: "errors/html/user_not_found.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_assets.php(46): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\My_Assets->my_assets()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 05:05:51 --> Invalid file: "errors/html/user_not_found.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_assets.php(46): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\My_Assets->my_assets()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 05:13:42 --> Call to a member function table() on null
+in APPPATH\Models\RRMmodel.php on line 48.
+ 1 APPPATH\Controllers\FFE\my_assets.php(43): App\Models\RRMmodel->get_users_info()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\My_Assets->my_assets()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 05:21:11 --> Call to undefined method App\Models\RRMmodel::countForDecline
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Dashboard.php(37): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 05:21:14 --> Call to undefined method App\Models\RRMmodel::countForDecline
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Dashboard.php(37): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 05:21:57 --> Call to undefined method App\Models\RRMmodel::countForDecline
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Dashboard.php(37): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 05:58:51 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\Login.php on line 58.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 05:58:52 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\Login.php on line 58.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 05:58:52 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\Login.php on line 58.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 05:58:52 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\Login.php on line 58.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 05:58:53 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\Login.php on line 58.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:01:12 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\Login.php on line 58.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:01:13 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\Login.php on line 58.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:01:13 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\Login.php on line 58.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:11:02 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\Login.php on line 57.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:11:03 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\Login.php on line 57.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:11:03 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\Login.php on line 57.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:11:22 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\Login.php on line 58.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:11:40 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\Login.php on line 57.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:11:41 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\Login.php on line 57.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:11:41 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\Login.php on line 57.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:26:28 --> Call to undefined method App\Models\UsersModel::usersLogin
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Login.php(46): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:26:49 --> Call to undefined method App\Models\UsersModel::usersLogin
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Login.php(47): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:27:02 --> Call to undefined method App\Models\UsersModel::usersLogin
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Login.php(47): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:27:12 --> Call to undefined method App\Models\UsersModel::usersLogin
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Login.php(46): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:27:13 --> Call to undefined method App\Models\UsersModel::usersLogin
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Login.php(46): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:27:32 --> Call to undefined method App\Models\UsersModel::usersLogin
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Login.php(56): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:27:56 --> Call to undefined method App\Models\UsersModel::usersLogin
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Login.php(55): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:28:13 --> Call to undefined method App\Models\UsersModel::usersLogin
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Login.php(54): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:28:50 --> Call to undefined method App\Models\UsersModel::usersLogin
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Login.php(47): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:28:56 --> Call to undefined method App\Models\UsersModel::usersLogin
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Login.php(47): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:28:57 --> Call to undefined method App\Models\UsersModel::usersLogin
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Login.php(47): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:28:57 --> Call to undefined method App\Models\UsersModel::usersLogin
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Login.php(47): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:28:57 --> Call to undefined method App\Models\UsersModel::usersLogin
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Login.php(47): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:47:00 --> Invalid file: "my_asset/index.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_assets.php(26): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:48:02 --> Invalid file: "ffe/my_asset/index.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_assets.php(26): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:48:07 --> Invalid file: "ffe/my_asset/index.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_assets.php(26): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:26:09 --> Invalid file: "your_view.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\Login.php(97): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:26:10 --> Invalid file: "your_view.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\Login.php(97): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 10:32:37 --> mysqli_sql_exception: Incorrect parameter count in the call to native function 'DATEDIFF' in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\app\Controllers\Login.php(103): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#7 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-13 10:32:37 --> Incorrect parameter count in the call to native function 'DATEDIFF'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Controllers\Login.php(103): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 10:32:38 --> mysqli_sql_exception: Incorrect parameter count in the call to native function 'DATEDIFF' in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\app\Controllers\Login.php(103): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#7 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-13 10:32:38 --> Incorrect parameter count in the call to native function 'DATEDIFF'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Controllers\Login.php(103): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 10:32:38 --> mysqli_sql_exception: Incorrect parameter count in the call to native function 'DATEDIFF' in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\app\Controllers\Login.php(103): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#7 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-13 10:32:38 --> Incorrect parameter count in the call to native function 'DATEDIFF'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Controllers\Login.php(103): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 10:32:38 --> mysqli_sql_exception: Incorrect parameter count in the call to native function 'DATEDIFF' in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\app\Controllers\Login.php(103): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#7 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-13 10:32:38 --> Incorrect parameter count in the call to native function 'DATEDIFF'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Controllers\Login.php(103): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 10:32:38 --> mysqli_sql_exception: Incorrect parameter count in the call to native function 'DATEDIFF' in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\app\Controllers\Login.php(103): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#7 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-13 10:32:38 --> Incorrect parameter count in the call to native function 'DATEDIFF'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Controllers\Login.php(103): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 10:39:06 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+CRITICAL - 2025-05-13 10:39:06 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\ListModel.php(53): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\Login.php(69): App\Models\ListModel->getFfeDataByEmployee()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 10:39:07 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+CRITICAL - 2025-05-13 10:39:07 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\ListModel.php(53): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\Login.php(69): App\Models\ListModel->getFfeDataByEmployee()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 10:39:08 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+CRITICAL - 2025-05-13 10:39:08 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\ListModel.php(53): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\Login.php(69): App\Models\ListModel->getFfeDataByEmployee()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 10:41:39 --> mysqli_sql_exception: Unknown column 'username' in 'where clause' in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Models\UsersModel.php(196): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\app\Controllers\Login.php(48): App\Models\UsersModel->usersLogin()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-05-13 10:41:39 --> Unknown column 'username' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\UsersModel.php(196): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Login.php(48): App\Models\UsersModel->usersLogin()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 10:41:40 --> mysqli_sql_exception: Unknown column 'username' in 'where clause' in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Models\UsersModel.php(196): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\app\Controllers\Login.php(48): App\Models\UsersModel->usersLogin()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-05-13 10:41:40 --> Unknown column 'username' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\UsersModel.php(196): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Login.php(48): App\Models\UsersModel->usersLogin()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 10:41:40 --> mysqli_sql_exception: Unknown column 'username' in 'where clause' in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Models\UsersModel.php(196): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\app\Controllers\Login.php(48): App\Models\UsersModel->usersLogin()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-05-13 10:41:40 --> Unknown column 'username' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\UsersModel.php(196): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Login.php(48): App\Models\UsersModel->usersLogin()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 10:48:33 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+CRITICAL - 2025-05-13 10:48:33 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\ListModel.php(53): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\Login.php(68): App\Models\ListModel->getFfeDataByEmployee()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 10:48:34 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+CRITICAL - 2025-05-13 10:48:34 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\ListModel.php(53): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\Login.php(68): App\Models\ListModel->getFfeDataByEmployee()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 10:48:34 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+CRITICAL - 2025-05-13 10:48:34 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\ListModel.php(53): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\Login.php(68): App\Models\ListModel->getFfeDataByEmployee()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 10:48:34 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+CRITICAL - 2025-05-13 10:48:34 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\ListModel.php(53): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\Login.php(68): App\Models\ListModel->getFfeDataByEmployee()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 10:50:37 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+CRITICAL - 2025-05-13 10:50:37 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\ListModel.php(53): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\Login.php(68): App\Models\ListModel->getFfeDataByEmployee()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 10:50:38 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+CRITICAL - 2025-05-13 10:50:38 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\ListModel.php(53): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\Login.php(68): App\Models\ListModel->getFfeDataByEmployee()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 10:50:43 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+CRITICAL - 2025-05-13 10:50:43 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\ListModel.php(53): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\Login.php(68): App\Models\ListModel->getFfeDataByEmployee()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:50:52 --> Call to undefined method App\Models\ListModel::myasset_list
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(31): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:51:03 --> Call to undefined method App\Models\ListModel::myasset_list
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(31): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:51:35 --> Call to undefined method App\Models\ListModel::myasset_list
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(31): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:51:58 --> Call to undefined method App\Models\ListModel::myasset_list
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(31): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:01:49 --> Call to undefined method App\Models\ListModel::getFfeDataByEmployee
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(31): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:06:05 --> Call to undefined method App\Models\ListModel::getFfeDataByEmployee
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(33): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:12:34 --> Call to undefined method App\Models\ListModel::getFfeDataByEmployee
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(33): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:17:02 --> Call to undefined method App\Models\ListModel::myasset_list
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(33): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:17:04 --> Call to undefined method App\Models\ListModel::myasset_list
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(33): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:18:14 --> Call to undefined method App\Models\ListModel::myasset_list
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(33): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:25:23 --> Attempt to read property "ffe_no" on array
+in APPPATH\Views\FFE\asset\my_assets.php on line 140.
+ 1 APPPATH\Views\FFE\asset\my_assets.php(140): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\my_assets.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assets.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:27:04 --> Attempt to read property "id" on array
+in APPPATH\Views\FFE\asset\my_assets.php on line 149.
+ 1 APPPATH\Views\FFE\asset\my_assets.php(149): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\my_assets.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assets.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

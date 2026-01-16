@@ -1,0 +1,612 @@
+CRITICAL - 2025-06-09 01:46:40 --> Attempt to read property "id" on null
+in APPPATH\Views\FFE\asset\details.php on line 127.
+ 1 APPPATH\Views\FFE\asset\details.php(127): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:09:22 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 35.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(35): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(44): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:14:02 --> Undefined array key "code"
+in APPPATH\Controllers\FFE\Summary.php on line 38.
+ 1 APPPATH\Controllers\FFE\Summary.php(38): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:14:51 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 35.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(35): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(44): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:14:54 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 35.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(35): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(44): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:16:17 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 35.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(35): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(44): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:16:53 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 35.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(35): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(44): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:17:00 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 35.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(35): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(44): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:19:09 --> Undefined array key "code"
+in APPPATH\Controllers\FFE\Summary.php on line 42.
+ 1 APPPATH\Controllers\FFE\Summary.php(42): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:26:53 --> Attempt to read property "id" on null
+in APPPATH\Views\FFE\asset\details.php on line 127.
+ 1 APPPATH\Views\FFE\asset\details.php(127): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:27:12 --> Attempt to read property "id" on null
+in APPPATH\Views\FFE\asset\details.php on line 127.
+ 1 APPPATH\Views\FFE\asset\details.php(127): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:34:08 --> Attempt to read property "asset_id" on null
+in APPPATH\Controllers\FFE\Summary.php on line 58.
+ 1 APPPATH\Controllers\FFE\Summary.php(58): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:34:31 --> Attempt to read property "asset_id" on null
+in APPPATH\Controllers\FFE\Summary.php on line 58.
+ 1 APPPATH\Controllers\FFE\Summary.php(58): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:39:56 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 35.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(35): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:40:40 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 35.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(35): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:41:06 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 35.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(35): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:42:24 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 35.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(35): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:45:30 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 47.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(47): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:46:05 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 47.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(47): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:46:09 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 47.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(47): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:47:52 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 47.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(47): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:48:01 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 47.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(47): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:48:56 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 47.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(47): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:49:21 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 47.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(47): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:52:28 --> Undefined variable $asset
+in APPPATH\Views\FFE\asset\details.php on line 1022.
+ 1 APPPATH\Views\FFE\asset\details.php(1022): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:52:37 --> Undefined variable $asset
+in APPPATH\Views\FFE\asset\details.php on line 1022.
+ 1 APPPATH\Views\FFE\asset\details.php(1022): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:52:52 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 47.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(47): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:54:49 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 47.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(47): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:57:24 --> Undefined variable $data
+in APPPATH\Views\FFE\summary\rrm_details.php on line 47.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(47): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:57:26 --> Undefined variable $data
+in APPPATH\Views\FFE\summary\rrm_details.php on line 47.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(47): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:57:26 --> Undefined variable $data
+in APPPATH\Views\FFE\summary\rrm_details.php on line 47.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(47): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:57:30 --> Undefined variable $data
+in APPPATH\Views\FFE\summary\rrm_details.php on line 47.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(47): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:59:05 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 67.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(67): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:59:25 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 80.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(80): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:59:37 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 89.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(89): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:59:57 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 98.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(98): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 02:59:59 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 98.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(98): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 03:00:18 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 109.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(109): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 03:00:28 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 118.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(118): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 03:00:39 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 127.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(127): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 03:00:54 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 138.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(138): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 03:01:06 --> Undefined variable $doctype_list
+in APPPATH\Views\FFE\summary\rrm_details.php on line 147.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(147): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 03:03:05 --> Undefined variable $document_list
+in APPPATH\Views\FFE\summary\rrm_details.php on line 160.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(160): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(45): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 03:27:02 --> Call to undefined function App\Controllers\FFE\alert_me()
+in APPPATH\Controllers\FFE\acquire_form.php on line 269.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->submit_details()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 03:54:33 --> Attempt to read property "code" on int
+in APPPATH\Views\FFE\list.php on line 118.
+ 1 APPPATH\Views\FFE\list.php(118): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_list.php(62): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 03:59:11 --> Undefined variable $myAsset_list
+in APPPATH\Views\FFE\list.php on line 142.
+ 1 APPPATH\Views\FFE\list.php(142): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_list.php(63): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 04:35:40 --> Attempt to read property "acquisition_cost" on null
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->get_ffe_info()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-09 04:42:34 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.dbo.tblrrm_attachment'.
+CRITICAL - 2025-06-09 04:42:34 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.dbo.tblrrm_attachment'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\RRMmodel.php(621): CodeIgniter\Database\BaseBuilder->insert()
+ 5 APPPATH\Controllers\FFE\rrm_list.php(203): App\Models\RRMmodel->insert_attachment()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->submit_details()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-09 04:45:08 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.dbo.tblrrm_attachment'.
+CRITICAL - 2025-06-09 04:45:08 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.dbo.tblrrm_attachment'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\RRMmodel.php(621): CodeIgniter\Database\BaseBuilder->insert()
+ 5 APPPATH\Controllers\FFE\rrm_list.php(203): App\Models\RRMmodel->insert_attachment()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->submit_details()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 04:45:12 --> Call to a member function isValid() on null
+in APPPATH\Controllers\FFE\rrm_list.php on line 195.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->submit_details()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 04:47:13 --> foreach() argument must be of type array|object, string given
+in APPPATH\Controllers\FFE\rrm_list.php on line 206.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(206): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->submit_details()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-09 04:49:18 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.dbo.tblrrm_documentlist'.
+CRITICAL - 2025-06-09 04:49:18 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.dbo.tblrrm_documentlist'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\RRMmodel.php(632): CodeIgniter\Database\BaseBuilder->insert()
+ 5 APPPATH\Controllers\FFE\rrm_list.php(208): App\Models\RRMmodel->insert_document_type()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->submit_details()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 04:49:30 --> Call to undefined function App\Controllers\FFE\alert_me()
+in APPPATH\Controllers\FFE\rrm_list.php on line 213.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->submit_details()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 05:27:45 --> Attempt to read property "id" on array
+in APPPATH\Views\FFE\summary\rrm_details.php on line 160.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(160): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(84): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 08:12:56 --> Call to a member function table() on null
+in APPPATH\Models\UsersModel.php on line 136.
+ 1 APPPATH\Controllers\Users.php(91): App\Models\UsersModel->listData()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Users->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 08:13:09 --> Call to a member function table() on null
+in APPPATH\Models\UsersModel.php on line 136.
+ 1 APPPATH\Controllers\Users.php(91): App\Models\UsersModel->listData()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Users->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 08:32:25 --> Attempt to read property "id" on null
+in APPPATH\Views\FFE\approval\details.php on line 24.
+ 1 APPPATH\Views\FFE\approval\details.php(24): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\approval\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\AcceptanceDetails.php(80): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AcceptanceDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 08:32:30 --> Attempt to read property "id" on null
+in APPPATH\Views\FFE\approval\details.php on line 24.
+ 1 APPPATH\Views\FFE\approval\details.php(24): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\approval\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\AcceptanceDetails.php(80): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AcceptanceDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-09 09:49:53 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'Admin User' to data type int.
+CRITICAL - 2025-06-09 09:49:53 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'Admin User' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AssetModels.php(507): CodeIgniter\Database\BaseBuilder->insert()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(502): App\Models\AssetModels->transfer_asset()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->transfer_asset()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 10:20:26 --> Call to undefined function App\Controllers\FFE\alert_me()
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 270.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->upload_image()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

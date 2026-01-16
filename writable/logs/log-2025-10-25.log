@@ -1,0 +1,93 @@
+ERROR - 2025-10-25 10:57:41 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'request_status'.
+ERROR - 2025-10-25 11:16:03 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'VAF-2025-000000001' to data type int.
+ERROR - 2025-10-25 11:19:59 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'VAF-2025-000000001' to data type int.
+ERROR - 2025-10-25 11:20:20 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'request_status'.
+ERROR - 2025-10-25 11:23:26 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'VAF-2025-000000001' to data type int.
+ERROR - 2025-10-25 11:28:24 --> [Microsoft][ODBC Driver 17 for SQL Server]COUNT field incorrect or syntax error
+CRITICAL - 2025-10-25 11:30:46 --> Unclosed '{' on line 293
+in APPPATH\Models\VendorModel.php on line 325.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(291): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(269): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 APPPATH\Controllers\FFE\vaApproval.php(26): CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\FFE\vaApproval->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-25 11:31:27 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'VAF-2025-000000001' to data type int.
+ERROR - 2025-10-25 11:32:20 --> [Microsoft][ODBC Driver 17 for SQL Server]COUNT field incorrect or syntax error
+ERROR - 2025-10-25 11:35:38 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'VAF-2025-000000001' to data type int.
+ERROR - 2025-10-25 11:36:43 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'VAF-2025-000000001' to data type int.
+ERROR - 2025-10-25 11:40:16 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'staatus'.
+CRITICAL - 2025-10-25 11:40:16 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'staatus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\VendorModel.php(248): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\vaApproval.php(73): App\Models\VendorModel->forApprovalList()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->listData()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-25 13:06:55 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'VAF-2025-000000002' to data type int.
+ERROR - 2025-10-25 13:07:57 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'VAF-2025-000000002' to data type int.
+ERROR - 2025-10-25 13:13:36 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'transactionID'.
+ERROR - 2025-10-25 13:13:52 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'transactionID'.
+ERROR - 2025-10-25 13:15:00 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'transactionID'.
+ERROR - 2025-10-25 13:17:01 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'transactionID'.
+ERROR - 2025-10-25 13:17:20 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'VAF-2025-000000002' to data type int.
+CRITICAL - 2025-10-25 13:28:08 --> Undefined property: stdClass::$remarks
+in APPPATH\Controllers\FFE\vaApproval.php on line 674.
+ 1 APPPATH\Controllers\FFE\vaApproval.php(674): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->listDataAc()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-25 13:30:30 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'holder'.
+CRITICAL - 2025-10-25 13:30:30 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'holder'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\VendorModel.php(312): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\vaApproval.php(664): App\Models\VendorModel->asset_for_acceptance()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->listDataAc()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-25 13:31:47 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'systemId'.
+CRITICAL - 2025-10-25 13:31:47 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'systemId'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\VendorModel.php(312): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\vaApproval.php(664): App\Models\VendorModel->asset_for_acceptance()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->listDataAc()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-25 13:31:59 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'systemID'.
+CRITICAL - 2025-10-25 13:31:59 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'systemID'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\VendorModel.php(312): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\vaApproval.php(664): App\Models\VendorModel->asset_for_acceptance()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->listDataAc()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-25 13:32:41 --> [Microsoft][ODBC Driver 17 for SQL Server]COUNT field incorrect or syntax error
+CRITICAL - 2025-10-25 13:32:41 --> [Microsoft][ODBC Driver 17 for SQL Server]COUNT field incorrect or syntax error
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\VendorModel.php(312): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\vaApproval.php(664): App\Models\VendorModel->asset_for_acceptance()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->listDataAc()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-25 14:15:38 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'VAF-2025-000000001' to data type int.
+ERROR - 2025-10-25 17:15:44 --> No requestor found for transaction VAF-2025-000000003
+ERROR - 2025-10-25 17:36:01 --> RTR failed: No requestor found for transaction VAF-2025-000000004
+ERROR - 2025-10-25 17:43:40 --> RTR failed: No requestor found for transaction VAF-2025-000000003
+ERROR - 2025-10-25 17:44:27 --> RTR failed: No requestor found for transaction VAF-2025-000000003

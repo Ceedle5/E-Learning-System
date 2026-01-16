@@ -1,0 +1,476 @@
+ERROR - 2025-11-14 13:40:24 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: No such host is known.
+ SQLSTATE: 08001, code: 11001
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 11001 in C:\DEALERSHIP_2\system\Database\SQLSRV\Connection.php:142
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\BaseConnection.php(391): CodeIgniter\Database\SQLSRV\Connection->connect()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\DEALERSHIP_2\app\Models\UsersModel.php(215): CodeIgniter\Database\BaseConnection->query()
+#3 C:\DEALERSHIP_2\app\Controllers\Login.php(47): App\Models\UsersModel->usersLogin()
+#4 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#5 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#7 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-11-14 13:40:24 --> Unable to connect to the database.
+Main connection [sqlsrv]: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: No such host is known.
+ SQLSTATE: 08001, code: 11001
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 11001
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\UsersModel.php(215): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH\Controllers\Login.php(47): App\Models\UsersModel->usersLogin()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-14 13:40:41 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: No such host is known.
+ SQLSTATE: 08001, code: 11001
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 11001 in C:\DEALERSHIP_2\system\Database\SQLSRV\Connection.php:142
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\BaseConnection.php(391): CodeIgniter\Database\SQLSRV\Connection->connect()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\DEALERSHIP_2\app\Models\UsersModel.php(215): CodeIgniter\Database\BaseConnection->query()
+#3 C:\DEALERSHIP_2\app\Controllers\Login.php(47): App\Models\UsersModel->usersLogin()
+#4 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#5 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#7 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-11-14 13:40:41 --> Unable to connect to the database.
+Main connection [sqlsrv]: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: No such host is known.
+ SQLSTATE: 08001, code: 11001
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 11001
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\UsersModel.php(215): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH\Controllers\Login.php(47): App\Models\UsersModel->usersLogin()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-14 13:41:11 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: No such host is known.
+ SQLSTATE: 08001, code: 11001
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 11001 in C:\DEALERSHIP_2\system\Database\SQLSRV\Connection.php:142
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\BaseConnection.php(391): CodeIgniter\Database\SQLSRV\Connection->connect()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\DEALERSHIP_2\app\Models\UsersModel.php(215): CodeIgniter\Database\BaseConnection->query()
+#3 C:\DEALERSHIP_2\app\Controllers\Login.php(47): App\Models\UsersModel->usersLogin()
+#4 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#5 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#7 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-11-14 13:41:11 --> Unable to connect to the database.
+Main connection [sqlsrv]: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: No such host is known.
+ SQLSTATE: 08001, code: 11001
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 11001
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\UsersModel.php(215): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH\Controllers\Login.php(47): App\Models\UsersModel->usersLogin()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-14 13:42:59 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: No such host is known.
+ SQLSTATE: 08001, code: 11001
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 11001 in C:\DEALERSHIP_2\system\Database\SQLSRV\Connection.php:142
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\BaseConnection.php(391): CodeIgniter\Database\SQLSRV\Connection->connect()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\DEALERSHIP_2\app\Models\UsersModel.php(215): CodeIgniter\Database\BaseConnection->query()
+#3 C:\DEALERSHIP_2\app\Controllers\Login.php(47): App\Models\UsersModel->usersLogin()
+#4 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#5 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#7 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-11-14 13:42:59 --> Unable to connect to the database.
+Main connection [sqlsrv]: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: No such host is known.
+ SQLSTATE: 08001, code: 11001
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 11001
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\UsersModel.php(215): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH\Controllers\Login.php(47): App\Models\UsersModel->usersLogin()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-14 13:43:28 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: No such host is known.
+ SQLSTATE: 08001, code: 11001
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 11001 in C:\DEALERSHIP_2\system\Database\SQLSRV\Connection.php:142
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\BaseConnection.php(391): CodeIgniter\Database\SQLSRV\Connection->connect()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\DEALERSHIP_2\app\Models\UsersModel.php(215): CodeIgniter\Database\BaseConnection->query()
+#3 C:\DEALERSHIP_2\app\Controllers\Login.php(47): App\Models\UsersModel->usersLogin()
+#4 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#5 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#7 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-11-14 13:43:28 --> Unable to connect to the database.
+Main connection [sqlsrv]: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: No such host is known.
+ SQLSTATE: 08001, code: 11001
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 11001
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\UsersModel.php(215): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH\Controllers\Login.php(47): App\Models\UsersModel->usersLogin()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-14 13:45:04 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: No such host is known.
+ SQLSTATE: 08001, code: 11001
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 11001 in C:\DEALERSHIP_2\system\Database\SQLSRV\Connection.php:142
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\BaseConnection.php(391): CodeIgniter\Database\SQLSRV\Connection->connect()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\DEALERSHIP_2\app\Models\UsersModel.php(215): CodeIgniter\Database\BaseConnection->query()
+#3 C:\DEALERSHIP_2\app\Controllers\Login.php(47): App\Models\UsersModel->usersLogin()
+#4 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#5 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#7 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-11-14 13:45:04 --> Unable to connect to the database.
+Main connection [sqlsrv]: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: No such host is known.
+ SQLSTATE: 08001, code: 11001
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 11001
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\UsersModel.php(215): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH\Controllers\Login.php(47): App\Models\UsersModel->usersLogin()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 13:51:43 --> [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: No such host is known.
+ SQLSTATE: 08001, code: 11001
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 11001
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 142.
+ 1 APPPATH\Controllers\Welcome.php(22): CodeIgniter\Database\SQLSRV\Connection->connect()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Welcome->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 13:52:01 --> [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: No such host is known.
+ SQLSTATE: 08001, code: 11001
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 11001
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 142.
+ 1 APPPATH\Controllers\Welcome.php(22): CodeIgniter\Database\SQLSRV\Connection->connect()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Welcome->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 13:53:38 --> [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: No such host is known.
+ SQLSTATE: 08001, code: 11001
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 11001
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 142.
+ 1 APPPATH\Controllers\Welcome.php(22): CodeIgniter\Database\SQLSRV\Connection->connect()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Welcome->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 13:55:28 --> [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 142.
+ 1 APPPATH\Controllers\Welcome.php(22): CodeIgniter\Database\SQLSRV\Connection->connect()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Welcome->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 14:01:21 --> [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: No such host is known.
+ SQLSTATE: 08001, code: 11001
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 11001
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 142.
+ 1 APPPATH\Controllers\Welcome.php(22): CodeIgniter\Database\SQLSRV\Connection->connect()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Welcome->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 14:02:54 --> [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: No such host is known.
+ SQLSTATE: 08001, code: 11001
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 11001
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 142.
+ 1 APPPATH\Controllers\Welcome.php(22): CodeIgniter\Database\SQLSRV\Connection->connect()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Welcome->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 14:05:36 --> [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: No such host is known.
+ SQLSTATE: 08001, code: 11001
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 11001
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 142.
+ 1 APPPATH\Controllers\Welcome.php(22): CodeIgniter\Database\SQLSRV\Connection->connect()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Welcome->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 14:07:35 --> You have not selected a database type to connect to.
+in SYSTEMPATH\Database\Database.php on line 52.
+ 1 SYSTEMPATH\Database\Config.php(81): CodeIgniter\Database\Database->load()
+ 2 APPPATH\Controllers\Welcome.php(15): CodeIgniter\Database\Config::connect()
+ 3 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\Welcome->__construct()
+ 4 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 14:09:06 --> You have not selected a database type to connect to.
+in SYSTEMPATH\Database\Database.php on line 52.
+ 1 SYSTEMPATH\Database\Config.php(81): CodeIgniter\Database\Database->load()
+ 2 APPPATH\Controllers\Welcome.php(15): CodeIgniter\Database\Config::connect()
+ 3 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\Welcome->__construct()
+ 4 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 14:09:08 --> You have not selected a database type to connect to.
+in SYSTEMPATH\Database\Database.php on line 52.
+ 1 SYSTEMPATH\Database\Config.php(81): CodeIgniter\Database\Database->load()
+ 2 APPPATH\Controllers\Welcome.php(15): CodeIgniter\Database\Config::connect()
+ 3 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\Welcome->__construct()
+ 4 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 14:09:08 --> You have not selected a database type to connect to.
+in SYSTEMPATH\Database\Database.php on line 52.
+ 1 SYSTEMPATH\Database\Config.php(81): CodeIgniter\Database\Database->load()
+ 2 APPPATH\Controllers\Welcome.php(15): CodeIgniter\Database\Config::connect()
+ 3 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\Welcome->__construct()
+ 4 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 14:09:49 --> You have not selected a database type to connect to.
+in SYSTEMPATH\Database\Database.php on line 52.
+ 1 SYSTEMPATH\Database\Config.php(81): CodeIgniter\Database\Database->load()
+ 2 APPPATH\Controllers\Welcome.php(15): CodeIgniter\Database\Config::connect()
+ 3 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\Welcome->__construct()
+ 4 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 14:10:22 --> [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: No such host is known.
+ SQLSTATE: 08001, code: 11001
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 11001
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 142.
+ 1 APPPATH\Controllers\Welcome.php(22): CodeIgniter\Database\SQLSRV\Connection->connect()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Welcome->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 14:10:37 --> [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: No such host is known.
+ SQLSTATE: 08001, code: 11001
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 11001
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 142.
+ 1 APPPATH\Controllers\Welcome.php(22): CodeIgniter\Database\SQLSRV\Connection->connect()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Welcome->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 14:11:42 --> You have not selected a database type to connect to.
+in SYSTEMPATH\Database\Database.php on line 52.
+ 1 SYSTEMPATH\Database\Config.php(81): CodeIgniter\Database\Database->load()
+ 2 APPPATH\Controllers\Welcome.php(17): CodeIgniter\Database\Config::connect()
+ 3 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\Welcome->__construct()
+ 4 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 14:12:59 --> You have not selected a database type to connect to.
+in SYSTEMPATH\Database\Database.php on line 52.
+ 1 SYSTEMPATH\Database\Config.php(81): CodeIgniter\Database\Database->load()
+ 2 APPPATH\Controllers\Welcome.php(17): CodeIgniter\Database\Config::connect()
+ 3 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\Welcome->__construct()
+ 4 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 14:16:10 --> You have not selected a database type to connect to.
+in SYSTEMPATH\Database\Database.php on line 52.
+ 1 SYSTEMPATH\Database\Config.php(81): CodeIgniter\Database\Database->load()
+ 2 APPPATH\Controllers\Welcome.php(17): CodeIgniter\Database\Config::connect()
+ 3 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\Welcome->__construct()
+ 4 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 14:16:14 --> You have not selected a database type to connect to.
+in SYSTEMPATH\Database\Database.php on line 52.
+ 1 SYSTEMPATH\Database\Config.php(81): CodeIgniter\Database\Database->load()
+ 2 APPPATH\Controllers\Welcome.php(17): CodeIgniter\Database\Config::connect()
+ 3 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\Welcome->__construct()
+ 4 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 14:16:20 --> You have not selected a database type to connect to.
+in SYSTEMPATH\Database\Database.php on line 52.
+ 1 SYSTEMPATH\Database\Config.php(81): CodeIgniter\Database\Database->load()
+ 2 APPPATH\Controllers\Welcome.php(17): CodeIgniter\Database\Config::connect()
+ 3 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\Welcome->__construct()
+ 4 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 14:16:21 --> You have not selected a database type to connect to.
+in SYSTEMPATH\Database\Database.php on line 52.
+ 1 SYSTEMPATH\Database\Config.php(81): CodeIgniter\Database\Database->load()
+ 2 APPPATH\Controllers\Welcome.php(17): CodeIgniter\Database\Config::connect()
+ 3 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\Welcome->__construct()
+ 4 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 14:19:47 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'sa'. SQLSTATE: 28000, code: 18456
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 142.
+ 1 APPPATH\Controllers\Welcome.php(25): CodeIgniter\Database\SQLSRV\Connection->connect()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Welcome->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 14:19:49 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'sa'. SQLSTATE: 28000, code: 18456
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 142.
+ 1 APPPATH\Controllers\Welcome.php(25): CodeIgniter\Database\SQLSRV\Connection->connect()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Welcome->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 14:19:51 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'sa'. SQLSTATE: 28000, code: 18456
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 142.
+ 1 APPPATH\Controllers\Welcome.php(25): CodeIgniter\Database\SQLSRV\Connection->connect()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Welcome->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-14 14:23:36 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:173
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(173): mysqli->real_connect()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\DEALERSHIP_2\app\Models\SystemMenusModel.php(84): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\Login.php(73): App\Models\SystemMenusModel->buildTree()
+#5 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#8 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\DEALERSHIP_2\app\Models\SystemMenusModel.php(84): CodeIgniter\Database\BaseConnection->query()
+#3 C:\DEALERSHIP_2\app\Controllers\Login.php(73): App\Models\SystemMenusModel->buildTree()
+#4 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#5 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#7 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-11-14 14:23:36 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\SystemMenusModel.php(84): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH\Controllers\Login.php(73): App\Models\SystemMenusModel->buildTree()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 14:25:12 --> No connection could be made because the target machine actively refused it
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 173.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(173): mysqli->real_connect()
+ 2 APPPATH\Controllers\Welcome.php(25): CodeIgniter\Database\MySQLi\Connection->connect()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Welcome->index()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-14 14:25:47 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:173
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(173): mysqli->real_connect()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\DEALERSHIP_2\app\Controllers\Settings\Products.php(142): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\settings\Products->carousel()
+#5 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#7 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\DEALERSHIP_2\app\Controllers\Settings\Products.php(142): CodeIgniter\Database\BaseConnection->query()
+#3 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\settings\Products->carousel()
+#4 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#5 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#6 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-11-14 14:25:47 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Controllers\Settings\Products.php(142): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\settings\Products->carousel()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-14 14:37:19 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:173
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(173): mysqli->real_connect()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\DEALERSHIP_2\app\Models\SystemMenusModel.php(84): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\Login.php(73): App\Models\SystemMenusModel->buildTree()
+#5 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#8 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\DEALERSHIP_2\app\Models\SystemMenusModel.php(84): CodeIgniter\Database\BaseConnection->query()
+#3 C:\DEALERSHIP_2\app\Controllers\Login.php(73): App\Models\SystemMenusModel->buildTree()
+#4 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#5 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#7 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-11-14 14:37:19 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\SystemMenusModel.php(84): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH\Controllers\Login.php(73): App\Models\SystemMenusModel->buildTree()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-14 14:51:12 --> Access denied for user 'root'@'localhost' (using password: YES)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 173.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(173): mysqli->real_connect()
+ 2 APPPATH\Controllers\Welcome.php(21): CodeIgniter\Database\MySQLi\Connection->connect()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Welcome->index()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

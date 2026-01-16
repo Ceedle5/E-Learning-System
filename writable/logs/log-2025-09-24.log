@@ -1,0 +1,32 @@
+CRITICAL - 2025-09-24 09:38:59 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\Dashboard.php on line 52.
+ 1 APPPATH\Controllers\Dashboard.php(52): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-24 09:39:01 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\FFE\rrm_list.php on line 70.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(70): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-24 10:35:38 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.tblrrm_approvers'.
+ERROR - 2025-09-24 10:35:38 --> [submitApproval] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.tblrrm_approvers'.
+ERROR - 2025-09-24 10:35:48 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.tblrrm_approvers'.
+ERROR - 2025-09-24 10:35:48 --> [submitApproval] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.tblrrm_approvers'.
+ERROR - 2025-09-24 10:54:13 --> [submitApproval] Call to a member function query() on null
+CRITICAL - 2025-09-24 11:08:54 --> unlink(C:\Users\DEALERSHIP_2\writable\debugbar/debugbar_1758683154.719075.json): No such file or directory
+in SYSTEMPATH\Debug\Toolbar\Collectors\History.php on line 76.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar\Collectors\History.php(76): unlink()
+ 3 SYSTEMPATH\Debug\Toolbar.php(495): CodeIgniter\Debug\Toolbar\Collectors\History->setFiles()
+ 4 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 5 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 6 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 7 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-24 11:34:44 --> [submitApproval] Call to undefined method App\Models\RRMmodel::getMaxApproverSeq
+ERROR - 2025-09-24 11:34:55 --> [submitApproval] Call to undefined method App\Models\RRMmodel::getMaxApproverSeq
+ERROR - 2025-09-24 11:35:26 --> [submitApproval] Object of class stdClass could not be converted to int

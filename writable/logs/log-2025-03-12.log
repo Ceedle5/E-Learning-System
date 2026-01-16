@@ -1,0 +1,125 @@
+ERROR - 2025-03-12 00:49:52 --> mysqli_sql_exception: Column 'lto_system' cannot be null in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\lto\PNPC_Receipt.php(115): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\SITES\DEALERSHIP_2\app\Controllers\lto\PNPC_Receipt.php(64): App\Controllers\lto\PNPC_Receipt->insertOrUpdate()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-12 00:49:52 --> Column 'lto_system' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\lto\PNPC_Receipt.php(115): CodeIgniter\Database\BaseBuilder->insert()
+ 6 APPPATH\Controllers\lto\PNPC_Receipt.php(64): App\Controllers\lto\PNPC_Receipt->insertOrUpdate()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-12 07:10:01 --> mysqli_sql_exception: Column 'lto_system' cannot be null in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\lto\PNPC_Receipt.php(115): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\SITES\DEALERSHIP_2\app\Controllers\lto\PNPC_Receipt.php(64): App\Controllers\lto\PNPC_Receipt->insertOrUpdate()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-12 07:10:01 --> Column 'lto_system' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\lto\PNPC_Receipt.php(115): CodeIgniter\Database\BaseBuilder->insert()
+ 6 APPPATH\Controllers\lto\PNPC_Receipt.php(64): App\Controllers\lto\PNPC_Receipt->insertOrUpdate()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-12 07:10:06 --> mysqli_sql_exception: Column 'lto_system' cannot be null in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\lto\PNPC_Receipt.php(115): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\SITES\DEALERSHIP_2\app\Controllers\lto\PNPC_Receipt.php(64): App\Controllers\lto\PNPC_Receipt->insertOrUpdate()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-12 07:10:06 --> Column 'lto_system' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\lto\PNPC_Receipt.php(115): CodeIgniter\Database\BaseBuilder->insert()
+ 6 APPPATH\Controllers\lto\PNPC_Receipt.php(64): App\Controllers\lto\PNPC_Receipt->insertOrUpdate()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-12 07:10:06 --> mysqli_sql_exception: Column 'lto_system' cannot be null in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\lto\PNPC_Receipt.php(115): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\SITES\DEALERSHIP_2\app\Controllers\lto\PNPC_Receipt.php(64): App\Controllers\lto\PNPC_Receipt->insertOrUpdate()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-12 07:10:06 --> Column 'lto_system' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\lto\PNPC_Receipt.php(115): CodeIgniter\Database\BaseBuilder->insert()
+ 6 APPPATH\Controllers\lto\PNPC_Receipt.php(64): App\Controllers\lto\PNPC_Receipt->insertOrUpdate()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-12 07:10:07 --> mysqli_sql_exception: Column 'lto_system' cannot be null in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\lto\PNPC_Receipt.php(115): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\SITES\DEALERSHIP_2\app\Controllers\lto\PNPC_Receipt.php(64): App\Controllers\lto\PNPC_Receipt->insertOrUpdate()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-12 07:10:07 --> Column 'lto_system' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\lto\PNPC_Receipt.php(115): CodeIgniter\Database\BaseBuilder->insert()
+ 6 APPPATH\Controllers\lto\PNPC_Receipt.php(64): App\Controllers\lto\PNPC_Receipt->insertOrUpdate()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

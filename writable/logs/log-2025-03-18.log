@@ -1,0 +1,64 @@
+CRITICAL - 2025-03-18 05:55:14 --> Undefined variable $records
+in APPPATH\Views\lto\PNPC_Receipt_view.php on line 178.
+ 1 APPPATH\Views\lto\PNPC_Receipt_view.php(178): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\SITES\\DEALERSHIP_2\\app\\Views\\lto\\PNPC_Receipt_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\lto\PNPC_Receipt.php(29): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-18 05:56:00 --> syntax error, unexpected token "endforeach", expecting end of file
+in APPPATH\Views\lto\PNPC_Receipt_view.php on line 207.
+ 1 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\lto\PNPC_Receipt.php(29): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-18 05:56:11 --> Undefined variable $row
+in APPPATH\Views\lto\PNPC_Receipt_view.php on line 180.
+ 1 APPPATH\Views\lto\PNPC_Receipt_view.php(180): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\SITES\\DEALERSHIP_2\\app\\Views\\lto\\PNPC_Receipt_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\lto\PNPC_Receipt.php(29): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-18 05:56:31 --> Undefined variable $records
+in APPPATH\Views\lto\PNPC_Receipt_view.php on line 178.
+ 1 APPPATH\Views\lto\PNPC_Receipt_view.php(178): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\SITES\\DEALERSHIP_2\\app\\Views\\lto\\PNPC_Receipt_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\lto\PNPC_Receipt.php(29): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-18 06:05:37 --> Undefined variable $records
+in APPPATH\Views\lto\PNPC_Receipt_view.php on line 178.
+ 1 APPPATH\Views\lto\PNPC_Receipt_view.php(178): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\SITES\\DEALERSHIP_2\\app\\Views\\lto\\PNPC_Receipt_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\lto\PNPC_Receipt.php(29): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-18 06:05:38 --> Undefined variable $records
+in APPPATH\Views\lto\PNPC_Receipt_view.php on line 178.
+ 1 APPPATH\Views\lto\PNPC_Receipt_view.php(178): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\SITES\\DEALERSHIP_2\\app\\Views\\lto\\PNPC_Receipt_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\lto\PNPC_Receipt.php(29): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

@@ -1,0 +1,170 @@
+ERROR - 2025-06-12 10:23:38 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near the keyword 'THEN'.
+CRITICAL - 2025-06-12 10:23:38 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near the keyword 'THEN'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\AcquireModel.php(176): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\approval_list.php(44): App\Models\AcquireModel->approval_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-12 10:34:46 --> Call to undefined method App\Models\AcquireModel::porcessflow_nopresident
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Views\FFE\acquire\approval_list.php(41): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\approval_list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\approval_list.php(50): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-12 10:53:31 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\approval_list.php on line 44.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-12 10:54:23 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 10:54:26 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 10:55:24 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 10:55:26 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 10:55:32 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 10:56:09 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 11:00:23 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 11:00:25 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 11:00:28 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 11:00:39 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 11:00:42 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 11:00:47 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 11:01:02 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 11:01:04 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 11:01:08 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 11:01:09 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 11:12:48 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 11:12:51 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 11:12:54 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 11:12:56 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 11:12:56 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 11:14:57 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 11:15:00 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 11:31:39 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 11:35:11 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 11:39:06 --> Invalid user info from get_users_info()
+ERROR - 2025-06-12 11:42:24 --> Invalid user info from get_users_info()
+CRITICAL - 2025-06-12 11:45:40 --> Undefined property: CodeIgniter\View\View::$acquireModel
+in APPPATH\Views\FFE\acquire\approval_list.php on line 41.
+ 1 APPPATH\Views\FFE\acquire\approval_list.php(41): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\approval_list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\approval_list.php(56): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-12 11:53:54 --> Undefined property: CodeIgniter\View\View::$acquireModel
+in APPPATH\Views\FFE\acquire\approval_list.php on line 41.
+ 1 APPPATH\Views\FFE\acquire\approval_list.php(41): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\approval_list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\approval_list.php(56): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-12 11:54:09 --> Undefined property: CodeIgniter\View\View::$acquireModel
+in APPPATH\Views\FFE\acquire\approval_list.php on line 41.
+ 1 APPPATH\Views\FFE\acquire\approval_list.php(41): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\approval_list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\approval_list.php(56): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-12 12:03:05 --> Undefined property: CodeIgniter\View\View::$acquireModel
+in APPPATH\Views\FFE\acquire\approval_list.php on line 41.
+ 1 APPPATH\Views\FFE\acquire\approval_list.php(41): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\approval_list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\approval_list.php(56): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-12 12:04:48 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\approval_list.php on line 56.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-12 12:05:17 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\approval_list.php on line 55.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-12 12:59:25 --> Call to a member function details() on null
+in APPPATH\Controllers\FFE\ApprovalDetails.php on line 82.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ApprovalDetails->view_request()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-12 16:15:08 --> Object of class CodeIgniter\HTTP\IncomingRequest could not be converted to string
+in APPPATH\Controllers\FFE\Approval_listDetails.php on line 91.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Approval_listDetails->submit_approval()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-12 16:17:06 --> Attempt to read property "id" on null
+in APPPATH\Controllers\FFE\Approval_listDetails.php on line 97.
+ 1 APPPATH\Controllers\FFE\Approval_listDetails.php(97): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Approval_listDetails->submit_approval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-12 16:20:31 --> Attempt to read property "id" on null
+in APPPATH\Controllers\FFE\Approval_listDetails.php on line 97.
+ 1 APPPATH\Controllers\FFE\Approval_listDetails.php(97): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Approval_listDetails->submit_approval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-12 16:31:10 --> count(): Argument #1 ($value) must be of type Countable|array, stdClass given
+in APPPATH\Controllers\FFE\Approval_listDetails.php on line 141.
+ 1 APPPATH\Controllers\FFE\Approval_listDetails.php(141): count()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Approval_listDetails->submit_approval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-12 16:33:44 --> Attempt to read property "seq" on array
+in APPPATH\Controllers\FFE\Approval_listDetails.php on line 142.
+ 1 APPPATH\Controllers\FFE\Approval_listDetails.php(142): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Approval_listDetails->submit_approval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-12 16:34:21 --> Call to a member function getRow() on true
+in APPPATH\Models\AcquireModel.php on line 597.
+ 1 APPPATH\Controllers\FFE\Approval_listDetails.php(170): App\Models\AcquireModel->del_acquire_current_approver()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Approval_listDetails->submit_approval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-12 16:36:11 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.dbo.process_flow'.
+CRITICAL - 2025-06-12 16:36:11 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.dbo.process_flow'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\RRMmodel.php(970): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\Approval_listDetails.php(171): App\Models\RRMmodel->getProcessflowUser()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Approval_listDetails->submit_approval()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

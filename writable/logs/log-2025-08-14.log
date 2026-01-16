@@ -1,0 +1,867 @@
+ERROR - 2025-08-14 09:05:56 --> mysqli_sql_exception: Table 'dealership2.tbl_ere_config' doesn't exist in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\app\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-08-14 09:05:56 --> Table 'dealership2.tbl_ere_config' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 09:05:59 --> mysqli_sql_exception: Table 'dealership2.tbl_ere_config' doesn't exist in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\app\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-08-14 09:05:59 --> Table 'dealership2.tbl_ere_config' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 09:06:01 --> mysqli_sql_exception: Table 'dealership2.tbl_ere_config' doesn't exist in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\app\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-08-14 09:06:01 --> Table 'dealership2.tbl_ere_config' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 09:08:57 --> mysqli_sql_exception: Table 'dealership2.tbl_ere_config' doesn't exist in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\app\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-08-14 09:08:57 --> Table 'dealership2.tbl_ere_config' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 09:09:06 --> mysqli_sql_exception: Table 'dealership2.tbl_ere_config' doesn't exist in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\app\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-08-14 09:09:06 --> Table 'dealership2.tbl_ere_config' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 09:36:57 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near the keyword 'IS'.
+CRITICAL - 2025-08-14 09:36:57 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near the keyword 'IS'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(41): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(375): App\Models\EmployeeModel->fetchEmployeesByDept()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getByDept()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 09:38:45 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near the keyword 'IS'.
+CRITICAL - 2025-08-14 09:38:45 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near the keyword 'IS'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(41): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(375): App\Models\EmployeeModel->fetchEmployeesByDept()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getByDept()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 09:42:45 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near the keyword 'IS'.
+CRITICAL - 2025-08-14 09:42:45 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near the keyword 'IS'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(43): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(375): App\Models\EmployeeModel->fetchEmployeesByDept()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getByDept()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 09:42:47 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near the keyword 'IS'.
+CRITICAL - 2025-08-14 09:42:47 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near the keyword 'IS'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(43): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(375): App\Models\EmployeeModel->fetchEmployeesByDept()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getByDept()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 09:44:26 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near the keyword 'IS'.
+CRITICAL - 2025-08-14 09:44:26 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near the keyword 'IS'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(43): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(375): App\Models\EmployeeModel->fetchEmployeesByDept()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getByDept()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 09:51:56 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.tbl_ere_config'.
+CRITICAL - 2025-08-14 09:51:56 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.tbl_ere_config'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(39): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(357): App\Models\EmployeeModel->fetchEmployeesByDeptLogic()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getByDept()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 09:52:04 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.tbl_ere_config'.
+CRITICAL - 2025-08-14 09:52:04 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.tbl_ere_config'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(39): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(357): App\Models\EmployeeModel->fetchEmployeesByDeptLogic()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getByDept()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 09:52:10 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.tbl_ere_config'.
+CRITICAL - 2025-08-14 09:52:10 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.tbl_ere_config'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(39): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(357): App\Models\EmployeeModel->fetchEmployeesByDeptLogic()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getByDept()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 09:54:25 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ')'.
+CRITICAL - 2025-08-14 09:54:25 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ')'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(56): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(357): App\Models\EmployeeModel->fetchEmployeesByDeptLogic()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getByDept()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 09:54:31 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ')'.
+CRITICAL - 2025-08-14 09:54:31 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ')'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(56): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(357): App\Models\EmployeeModel->fetchEmployeesByDeptLogic()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getByDept()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 09:55:28 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.DRC_Employee'.
+CRITICAL - 2025-08-14 09:55:28 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.DRC_Employee'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(56): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(357): App\Models\EmployeeModel->fetchEmployeesByDeptLogic()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getByDept()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 09:55:32 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.DRC_Employee'.
+CRITICAL - 2025-08-14 09:55:32 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.DRC_Employee'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(56): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(357): App\Models\EmployeeModel->fetchEmployeesByDeptLogic()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getByDept()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-14 10:17:47 --> You must set the database table to be used with your query.
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 APPPATH\Models\EmployeeModel.php(68): CodeIgniter\Database\BaseConnection->table()
+ 2 APPPATH\Controllers\FFE\acquire_form.php(410): App\Models\EmployeeModel->getAllRatings()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreRatings()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 10:18:58 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.tbl_ere_rating'.
+CRITICAL - 2025-08-14 10:18:58 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.tbl_ere_rating'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(71): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(411): App\Models\EmployeeModel->getAllRatings()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreRatings()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-14 10:49:43 --> Undefined variable $employeeModel
+in APPPATH\Controllers\FFE\acquire_form.php on line 425.
+ 1 APPPATH\Controllers\FFE\acquire_form.php(425): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 10:52:18 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'varchar, X.RatingDate, 23) AS rate_date,
+                CONCAT(R.Rate, ' - ', ' at line 3 in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\app\Models\EmployeeModel.php(93): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#8 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-08-14 10:52:18 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'varchar, X.RatingDate, 23) AS rate_date,
+                CONCAT(R.Rate, ' - ', ' at line 3
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\EmployeeModel.php(93): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 10:52:59 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'varchar, X.RatingDate, 23) AS rate_date,
+                CONCAT(R.Rate, ' - ', ' at line 3 in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\app\Models\EmployeeModel.php(93): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#8 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-08-14 10:52:59 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'varchar, X.RatingDate, 23) AS rate_date,
+                CONCAT(R.Rate, ' - ', ' at line 3
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\EmployeeModel.php(93): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 10:53:59 --> mysqli_sql_exception: Table 'dealership2.tbl_ere' doesn't exist in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\app\Models\EmployeeModel.php(94): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#8 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-08-14 10:53:59 --> Table 'dealership2.tbl_ere' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\EmployeeModel.php(94): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 10:57:49 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'DATE_FORMAT' is not a recognized built-in function name.
+CRITICAL - 2025-08-14 10:57:49 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'DATE_FORMAT' is not a recognized built-in function name.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(90): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 10:59:21 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'DATE_FORMAT' is not a recognized built-in function name.
+CRITICAL - 2025-08-14 10:59:21 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'DATE_FORMAT' is not a recognized built-in function name.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(90): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:00:44 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'DATE_FORMAT' is not a recognized built-in function name.
+CRITICAL - 2025-08-14 11:00:44 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'DATE_FORMAT' is not a recognized built-in function name.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(90): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:02:11 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'DATE_FORMAT' is not a recognized built-in function name.
+CRITICAL - 2025-08-14 11:02:11 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'DATE_FORMAT' is not a recognized built-in function name.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(90): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:02:33 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'DATE_FORMAT' is not a recognized built-in function name.
+CRITICAL - 2025-08-14 11:02:33 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'DATE_FORMAT' is not a recognized built-in function name.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(90): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:02:50 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'DATE_FORMAT' is not a recognized built-in function name.
+CRITICAL - 2025-08-14 11:02:50 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'DATE_FORMAT' is not a recognized built-in function name.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(90): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:06:03 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'DATE_FORMAT' is not a recognized built-in function name.
+CRITICAL - 2025-08-14 11:06:03 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'DATE_FORMAT' is not a recognized built-in function name.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(90): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:08:09 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+CRITICAL - 2025-08-14 11:08:09 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(93): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:14:57 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+CRITICAL - 2025-08-14 11:14:57 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(93): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:21:06 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+CRITICAL - 2025-08-14 11:21:06 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(93): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:22:25 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+CRITICAL - 2025-08-14 11:22:25 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(93): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:22:29 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+CRITICAL - 2025-08-14 11:22:29 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(93): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:24:08 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+CRITICAL - 2025-08-14 11:24:08 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(93): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:25:03 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+CRITICAL - 2025-08-14 11:25:03 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(93): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:25:06 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+CRITICAL - 2025-08-14 11:25:06 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(93): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:25:16 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+CRITICAL - 2025-08-14 11:25:16 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(93): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:28:42 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+CRITICAL - 2025-08-14 11:28:42 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(93): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(425): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:32:38 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+CRITICAL - 2025-08-14 11:32:38 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(94): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(426): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:33:26 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+CRITICAL - 2025-08-14 11:33:26 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(94): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(426): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:36:25 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+CRITICAL - 2025-08-14 11:36:25 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(94): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(426): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:41:16 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+CRITICAL - 2025-08-14 11:41:16 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tbl_ere'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(94): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(426): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:46:44 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+CRITICAL - 2025-08-14 11:46:44 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(94): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(429): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:50:36 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+CRITICAL - 2025-08-14 11:50:36 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(94): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(429): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:51:56 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+CRITICAL - 2025-08-14 11:51:56 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(94): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(429): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:52:56 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+CRITICAL - 2025-08-14 11:52:56 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(94): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(429): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:56:43 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+CRITICAL - 2025-08-14 11:56:43 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(94): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(431): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 11:58:12 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+CRITICAL - 2025-08-14 11:58:12 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(94): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(433): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 12:01:09 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+CRITICAL - 2025-08-14 12:01:09 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(94): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(433): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 12:04:58 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+CRITICAL - 2025-08-14 12:04:58 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(94): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(432): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 12:05:47 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+CRITICAL - 2025-08-14 12:05:47 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(94): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(432): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 12:07:52 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+CRITICAL - 2025-08-14 12:07:52 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(94): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(432): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 12:10:38 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+CRITICAL - 2025-08-14 12:10:38 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(94): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(428): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 12:47:42 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+CRITICAL - 2025-08-14 12:47:42 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(94): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(428): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 12:58:43 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+CRITICAL - 2025-08-14 12:58:43 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'DRC_Employee'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(94): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(428): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-14 13:05:07 --> Invalid file: "ffe/ffe/ere.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\ere.php(73): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-14 13:05:13 --> Invalid file: "ffe/ere.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\ere.php(73): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 13:09:04 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'system_acccounts'.
+CRITICAL - 2025-08-14 13:09:04 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'system_acccounts'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(99): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(428): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 13:09:40 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'system_acccounts'.
+CRITICAL - 2025-08-14 13:09:40 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'system_acccounts'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(99): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(428): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 13:19:09 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'employeeName'.
+CRITICAL - 2025-08-14 13:19:09 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'employeeName'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(99): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(428): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 13:22:04 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'employeeName'.
+CRITICAL - 2025-08-14 13:22:04 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'employeeName'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(99): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(428): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEreResult()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 13:59:30 --> Validation failed. EmployeeNo, dept_id, rating_period, or data is missing.
+CRITICAL - 2025-08-14 14:22:52 --> Undefined property: stdClass::$department_id
+in APPPATH\Controllers\Login.php on line 56.
+ 1 APPPATH\Controllers\Login.php(56): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 14:27:41 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Could not find stored procedure 'SAVE_ERE'.
+CRITICAL - 2025-08-14 14:27:41 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Could not find stored procedure 'SAVE_ERE'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(50): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\ere.php(123): App\Models\EmployeeModel->saveEreRecord()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->saveEre()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 14:42:49 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Could not find stored procedure 'SAVE_ERE'.
+CRITICAL - 2025-08-14 14:42:49 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Could not find stored procedure 'SAVE_ERE'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(50): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\ere.php(123): App\Models\EmployeeModel->saveEreRecord()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->saveEre()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-14 15:00:03 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Could not find stored procedure 'SAVE_ERE'.
+CRITICAL - 2025-08-14 15:00:03 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Could not find stored procedure 'SAVE_ERE'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(50): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\ere.php(123): App\Models\EmployeeModel->saveEreRecord()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->saveEre()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-14 17:41:20 --> Call to undefined method App\Models\RRMmodel::users_info
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\Tag.php(77): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Tag->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-14 17:41:36 --> Call to undefined method App\Models\RRMmodel::users_info
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\Tag.php(77): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Tag->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

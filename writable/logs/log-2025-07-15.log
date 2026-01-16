@@ -1,0 +1,41 @@
+ERROR - 2025-07-15 10:39:06 --> ❌ JSON Decode Error: Syntax error
+ERROR - 2025-07-15 11:10:45 --> ❌ SubmitDetails Error: Call to undefined method App\Models\TagModel::save_spec_item
+#0 C:\Users\DEALERSHIP_2\app\Controllers\FFE\Tag.php(233): CodeIgniter\Model->__call()
+#1 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\Tag->submitDetails()
+#2 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#3 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#4 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-07-15 14:53:08 --> Undefined variable $ffestatus_list
+in APPPATH\Views\my_asset\details.php on line 944.
+ 1 APPPATH\Views\my_asset\details.php(944): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\my_asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\TagDetails.php(64): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\TagDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-15 14:53:18 --> Undefined variable $ffestatus_list
+in APPPATH\Views\my_asset\details.php on line 944.
+ 1 APPPATH\Views\my_asset\details.php(944): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\my_asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\TagDetails.php(64): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\TagDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-15 14:55:35 --> Undefined variable $ffestatus_list
+in APPPATH\Views\my_asset\details.php on line 944.
+ 1 APPPATH\Views\my_asset\details.php(944): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\my_asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\TagDetails.php(64): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\TagDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

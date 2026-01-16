@@ -1,0 +1,589 @@
+CRITICAL - 2025-07-09 09:34:22 --> Attempt to read property "acquisition_cost" on null
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 09:56:35 --> Undefined property: stdClass::$ffe_type
+in APPPATH\Views\FFE\list.php on line 394.
+ 1 APPPATH\Views\FFE\list.php(394): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_list.php(64): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 09:57:00 --> Undefined property: stdClass::$ffe_desc
+in APPPATH\Views\FFE\list.php on line 394.
+ 1 APPPATH\Views\FFE\list.php(394): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_list.php(64): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 10:27:50 --> Attempt to read property "acquisition_cost" on null
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 10:27:56 --> Attempt to read property "acquisition_cost" on null
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 10:28:40 --> Attempt to read property "acquisition_cost" on null
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 10:30:10 --> Attempt to read property "acquisition_cost" on null
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 10:30:15 --> Attempt to read property "acquisition_cost" on null
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 10:31:10 --> Attempt to read property "acquisition_cost" on null
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 10:31:13 --> Attempt to read property "acquisition_cost" on null
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-07-09 10:32:41 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '='.
+CRITICAL - 2025-07-09 10:32:41 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '='.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\RRMmodel.php(570): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\rrm_list.php(74): App\Models\RRMmodel->getFFEInfo()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-07-09 10:32:49 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '='.
+CRITICAL - 2025-07-09 10:32:49 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '='.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\RRMmodel.php(570): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\rrm_list.php(74): App\Models\RRMmodel->getFFEInfo()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:09:30 --> Undefined property: stdClass::$ffe_type
+in APPPATH\Views\FFE\list.php on line 401.
+ 1 APPPATH\Views\FFE\list.php(401): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_list.php(64): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:11:12 --> Attempt to read property "acquisition_cost" on null
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:13:16 --> Attempt to read property "acquisition_cost" on null
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:13:20 --> Attempt to read property "acquisition_cost" on null
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:13:31 --> Attempt to read property "acquisition_cost" on null
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:15:05 --> Attempt to read property "acquisition_cost" on null
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:26:57 --> Undefined property: stdClass::$acquisition_cost
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:27:02 --> Undefined property: stdClass::$acquisition_cost
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:31:29 --> Attempt to read property "acquisition_cost" on null
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:31:32 --> Undefined property: stdClass::$acquisition_cost
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:31:42 --> Undefined property: stdClass::$acquisition_cost
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:34:27 --> Undefined property: stdClass::$acquisition_cost
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:34:30 --> Attempt to read property "acquisition_cost" on null
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:34:34 --> Undefined property: stdClass::$acquisition_cost
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:37:31 --> Undefined property: stdClass::$acquisition_cost
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:37:33 --> Attempt to read property "acquisition_cost" on null
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:37:33 --> Attempt to read property "acquisition_cost" on null
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:39:58 --> Undefined property: stdClass::$ffe_type
+in APPPATH\Views\FFE\list.php on line 401.
+ 1 APPPATH\Views\FFE\list.php(401): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_list.php(64): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:42:40 --> Undefined property: stdClass::$acquisition_cost
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:42:40 --> Undefined property: stdClass::$acquisition_cost
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:42:47 --> Undefined property: stdClass::$acquisition_cost
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:42:47 --> Undefined property: stdClass::$acquisition_cost
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:43:21 --> Undefined property: stdClass::$acquisition_cost
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:43:21 --> Undefined property: stdClass::$acquisition_cost
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:43:21 --> Undefined property: stdClass::$acquisition_cost
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 11:43:21 --> Undefined property: stdClass::$acquisition_cost
+in APPPATH\Controllers\FFE\rrm_list.php on line 77.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(77): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 12:29:13 --> Undefined variable $ffe_list
+in APPPATH\Views\FFE\list.php on line 398.
+ 1 APPPATH\Views\FFE\list.php(398): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_list.php(64): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-07-09 12:32:46 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '='.
+CRITICAL - 2025-07-09 12:32:46 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '='.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\RRMmodel.php(618): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\rrm_list.php(74): App\Models\RRMmodel->getFFEInfo()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 13:04:23 --> Undefined property: stdClass::$ffe_id
+in APPPATH\Views\FFE\list.php on line 407.
+ 1 APPPATH\Views\FFE\list.php(407): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_list.php(64): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 13:25:21 --> Call to undefined method App\Models\RRMmodel::getFFEInfo
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(74): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 13:25:21 --> Call to undefined method App\Models\RRMmodel::getFFEInfo
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(74): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 13:25:43 --> Call to undefined method App\Models\RRMmodel::getFFEInfo
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(74): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 13:25:43 --> Call to undefined method App\Models\RRMmodel::getFFEInfo
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(74): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 13:26:59 --> Call to undefined method App\Models\RRMmodel::getFFEItems
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(74): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 13:26:59 --> Call to undefined method App\Models\RRMmodel::getFFEItems
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(74): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 13:27:30 --> Call to undefined method App\Models\RRMmodel::getFFEItems
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(74): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 13:27:30 --> Call to undefined method App\Models\RRMmodel::getFFEItems
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(74): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 13:35:57 --> Undefined property: stdClass::$item_specifications_json
+in APPPATH\Views\FFE\list.php on line 399.
+ 1 APPPATH\Views\FFE\list.php(399): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_list.php(64): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 13:37:28 --> foreach() argument must be of type array|object, null given
+in APPPATH\Views\FFE\list.php on line 400.
+ 1 APPPATH\Views\FFE\list.php(400): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_list.php(64): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 13:38:05 --> Undefined property: stdClass::$item_specifications_json
+in APPPATH\Views\FFE\list.php on line 399.
+ 1 APPPATH\Views\FFE\list.php(399): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_list.php(64): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 13:38:36 --> foreach() argument must be of type array|object, null given
+in APPPATH\Views\FFE\list.php on line 400.
+ 1 APPPATH\Views\FFE\list.php(400): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_list.php(64): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 13:40:27 --> foreach() argument must be of type array|object, null given
+in APPPATH\Views\FFE\list.php on line 400.
+ 1 APPPATH\Views\FFE\list.php(400): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_list.php(64): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-07-09 13:40:45 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'LAPTOP' to data type int.
+CRITICAL - 2025-07-09 13:40:45 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'LAPTOP' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\RRMmodel.php(627): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\rrm_list.php(75): App\Models\RRMmodel->getFFEInfo()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-07-09 13:40:45 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'ALARM SYSTEM' to data type int.
+CRITICAL - 2025-07-09 13:40:45 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'ALARM SYSTEM' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\RRMmodel.php(627): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\rrm_list.php(75): App\Models\RRMmodel->getFFEInfo()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->getFFEInfo()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 13:44:17 --> Undefined variable $myAsset_list
+in APPPATH\Views\FFE\list.php on line 187.
+ 1 APPPATH\Views\FFE\list.php(187): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_list.php(66): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 13:44:48 --> Too few arguments to function App\Models\RRMmodel::getFFEInfo(), 0 passed in C:\Users\DEALERSHIP_2\app\Controllers\FFE\rrm_list.php on line 60 and exactly 1 expected
+in APPPATH\Models\RRMmodel.php on line 599.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(60): App\Models\RRMmodel->getFFEInfo()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 13:46:15 --> Undefined variable $ffe_id
+in APPPATH\Controllers\FFE\rrm_list.php on line 60.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(60): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 15:59:25 --> Attempt to read property "amount" on string
+in APPPATH\Views\FFE\rrm\approval_details.php on line 146.
+ 1 APPPATH\Views\FFE\rrm\approval_details.php(146): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\rrm\\approval_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_approvalDetails.php(56): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 16:01:14 --> Attempt to read property "asset_id" on null
+in APPPATH\Controllers\FFE\rrm_approvalDetails.php on line 53.
+ 1 APPPATH\Controllers\FFE\rrm_approvalDetails.php(53): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 16:02:06 --> Cannot access offset of type string on string
+in APPPATH\Views\FFE\rrm\approval_details.php on line 146.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\rrm_approvalDetails.php(56): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 16:02:33 --> Attempt to read property "amount" on string
+in APPPATH\Views\FFE\rrm\approval_details.php on line 146.
+ 1 APPPATH\Views\FFE\rrm\approval_details.php(146): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\rrm\\approval_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_approvalDetails.php(56): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 16:02:49 --> Attempt to read property "amount" on string
+in APPPATH\Views\FFE\rrm\approval_details.php on line 146.
+ 1 APPPATH\Views\FFE\rrm\approval_details.php(146): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\rrm\\approval_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_approvalDetails.php(56): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 16:02:58 --> Attempt to read property "amount" on string
+in APPPATH\Views\FFE\rrm\approval_details.php on line 146.
+ 1 APPPATH\Views\FFE\rrm\approval_details.php(146): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\rrm\\approval_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_approvalDetails.php(56): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 16:03:02 --> Attempt to read property "amount" on string
+in APPPATH\Views\FFE\rrm\approval_details.php on line 146.
+ 1 APPPATH\Views\FFE\rrm\approval_details.php(146): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\rrm\\approval_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_approvalDetails.php(56): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 16:03:06 --> Attempt to read property "asset_id" on null
+in APPPATH\Controllers\FFE\rrm_approvalDetails.php on line 53.
+ 1 APPPATH\Controllers\FFE\rrm_approvalDetails.php(53): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 16:03:33 --> Attempt to read property "amount" on string
+in APPPATH\Views\FFE\rrm\approval_details.php on line 146.
+ 1 APPPATH\Views\FFE\rrm\approval_details.php(146): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\rrm\\approval_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_approvalDetails.php(56): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 16:03:50 --> Attempt to read property "asset_id" on null
+in APPPATH\Controllers\FFE\rrm_approvalDetails.php on line 53.
+ 1 APPPATH\Controllers\FFE\rrm_approvalDetails.php(53): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-09 16:03:56 --> Attempt to read property "amount" on string
+in APPPATH\Views\FFE\rrm\approval_details.php on line 146.
+ 1 APPPATH\Views\FFE\rrm\approval_details.php(146): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\rrm\\approval_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_approvalDetails.php(56): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

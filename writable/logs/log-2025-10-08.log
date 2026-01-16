@@ -1,0 +1,57 @@
+CRITICAL - 2025-10-08 14:15:10 --> Unsupported operand types: string + string
+in APPPATH\Views\lambretta.php on line 1254.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\Lambretta.php(34): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Lambretta->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-08 14:15:18 --> Unsupported operand types: string + string
+in APPPATH\Views\lambretta.php on line 1254.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\Lambretta.php(34): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Lambretta->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-08 14:48:37 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'V200 Limited - LAM-V200-S-VXR' to data type int.
+CRITICAL - 2025-10-08 14:48:37 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'V200 Limited - LAM-V200-S-VXR' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 4 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(782): CodeIgniter\Model->doInsert()
+ 6 SYSTEMPATH\Model.php(730): CodeIgniter\BaseModel->insert()
+ 7 APPPATH\Controllers\lambretta.php(173): CodeIgniter\Model->insert()
+ 8 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lambretta->saveInquiry()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-08 15:09:24 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'LAM-V200-S -VXN - LAM-V200-S -VXN' to data type int.
+CRITICAL - 2025-10-08 15:09:24 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'LAM-V200-S -VXN - LAM-V200-S -VXN' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 4 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(782): CodeIgniter\Model->doInsert()
+ 6 SYSTEMPATH\Model.php(730): CodeIgniter\BaseModel->insert()
+ 7 APPPATH\Controllers\lambretta.php(171): CodeIgniter\Model->insert()
+ 8 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lambretta->saveInquiry()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-08 16:56:44 --> Invalid file: "models/v125.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\ModelsController.php(11): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ModelsController->v125()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

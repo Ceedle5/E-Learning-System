@@ -1,0 +1,68 @@
+ERROR - 2025-09-02 09:38:46 --> No result found for FFE ID: 11471
+CRITICAL - 2025-09-02 14:27:57 --> Call to a member function setJSON() on null
+in APPPATH\Models\EreConfigModel.php on line 88.
+ 1 APPPATH\Controllers\FFE\ereconfig.php(265): App\Models\EreConfigModel->getDepartments()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Ereconfig->departments()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-02 14:29:34 --> Call to a member function setJSON() on null
+in APPPATH\Models\EreConfigModel.php on line 88.
+ 1 APPPATH\Controllers\FFE\ereconfig.php(265): App\Models\EreConfigModel->getDepartments()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Ereconfig->departments()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-02 14:29:53 --> Call to a member function setJSON() on null
+in APPPATH\Models\EreConfigModel.php on line 88.
+ 1 APPPATH\Controllers\FFE\ereconfig.php(265): App\Models\EreConfigModel->getDepartments()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Ereconfig->departments()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-02 14:30:07 --> Call to a member function setJSON() on null
+in APPPATH\Models\EreConfigModel.php on line 88.
+ 1 APPPATH\Controllers\FFE\ereconfig.php(265): App\Models\EreConfigModel->getDepartments()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Ereconfig->departments()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-02 14:30:12 --> Call to a member function setJSON() on null
+in APPPATH\Models\EreConfigModel.php on line 88.
+ 1 APPPATH\Controllers\FFE\ereconfig.php(265): App\Models\EreConfigModel->getDepartments()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Ereconfig->departments()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-02 14:37:23 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH\Model.php on line 391.
+ 1 SYSTEMPATH\BaseModel.php(943): CodeIgniter\Model->doUpdate()
+ 2 SYSTEMPATH\Model.php(756): CodeIgniter\BaseModel->update()
+ 3 APPPATH\Controllers\FFE\ereconfig.php(253): CodeIgniter\Model->update()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Ereconfig->updateConfig()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-02 15:00:09 --> No result found for FFE ID: 11471
+ERROR - 2025-09-02 15:04:01 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'undefined' to data type int.
+CRITICAL - 2025-09-02 15:04:01 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'undefined' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\ereconfig.php(287): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Ereconfig->update()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-02 15:13:35 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'undefined' to data type int.
+CRITICAL - 2025-09-02 15:13:35 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'undefined' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\ereconfig.php(287): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Ereconfig->update()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

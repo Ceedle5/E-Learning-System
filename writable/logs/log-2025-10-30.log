@@ -1,0 +1,128 @@
+CRITICAL - 2025-10-30 09:41:50 --> unlink(C:\Users\DEALERSHIP_2\writable\debugbar/debugbar_1761788437.867860.json): No such file or directory
+in SYSTEMPATH\Debug\Toolbar\Collectors\History.php on line 76.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar\Collectors\History.php(76): unlink()
+ 3 SYSTEMPATH\Debug\Toolbar.php(495): CodeIgniter\Debug\Toolbar\Collectors\History->setFiles()
+ 4 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 5 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 6 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 7 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-30 11:13:21 --> Call to a member function table() on null
+in APPPATH\Models\UsersModel.php on line 136.
+ 1 APPPATH\Controllers\Users.php(91): App\Models\UsersModel->listData()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Users->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-30 11:22:49 --> Invalid file: "admin/approval_sequence.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\ApprovalSequence.php(30): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ApprovalSequence->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-30 11:22:57 --> Invalid file: "admin/approval_sequence.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\ApprovalSequence.php(30): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ApprovalSequence->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-30 11:23:22 --> Invalid file: "ffe/approval_sequence.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\ApprovalSequence.php(30): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ApprovalSequence->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-30 13:11:38 --> foreach() argument must be of type array|object, null given
+in APPPATH\Controllers\FFE\ApprovalSequence.php on line 83.
+ 1 APPPATH\Controllers\FFE\ApprovalSequence.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ApprovalSequence->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-30 13:18:56 --> foreach() argument must be of type array|object, null given
+in APPPATH\Controllers\FFE\ApprovalSequence.php on line 83.
+ 1 APPPATH\Controllers\FFE\ApprovalSequence.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ApprovalSequence->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-30 14:27:11 --> foreach() argument must be of type array|object, null given
+in APPPATH\Controllers\FFE\ApprovalSequence.php on line 83.
+ 1 APPPATH\Controllers\FFE\ApprovalSequence.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ApprovalSequence->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-30 14:32:12 --> foreach() argument must be of type array|object, null given
+in APPPATH\Controllers\FFE\ApprovalSequence.php on line 83.
+ 1 APPPATH\Controllers\FFE\ApprovalSequence.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ApprovalSequence->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-30 14:32:24 --> foreach() argument must be of type array|object, null given
+in APPPATH\Controllers\FFE\ApprovalSequence.php on line 83.
+ 1 APPPATH\Controllers\FFE\ApprovalSequence.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ApprovalSequence->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-30 14:37:55 --> foreach() argument must be of type array|object, null given
+in APPPATH\Controllers\FFE\ApprovalSequence.php on line 83.
+ 1 APPPATH\Controllers\FFE\ApprovalSequence.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ApprovalSequence->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-30 14:52:16 --> foreach() argument must be of type array|object, null given
+in APPPATH\Controllers\FFE\ApprovalSequence.php on line 83.
+ 1 APPPATH\Controllers\FFE\ApprovalSequence.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ApprovalSequence->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-30 15:20:41 --> foreach() argument must be of type array|object, null given
+in APPPATH\Controllers\FFE\ApprovalSequence.php on line 83.
+ 1 APPPATH\Controllers\FFE\ApprovalSequence.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ApprovalSequence->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-30 15:23:29 --> Undefined property: stdClass::$accountName
+in APPPATH\Controllers\FFE\ApprovalSequence.php on line 86.
+ 1 APPPATH\Controllers\FFE\ApprovalSequence.php(86): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ApprovalSequence->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-30 15:24:26 --> Undefined property: stdClass::$accountNumber
+in APPPATH\Controllers\FFE\ApprovalSequence.php on line 88.
+ 1 APPPATH\Controllers\FFE\ApprovalSequence.php(88): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ApprovalSequence->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-30 18:25:29 --> Call to undefined method App\Models\VendorModel::apgroup
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\ApprovalSequence.php(132): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ApprovalSequence->getApprovalGroup()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-30 18:32:32 --> Call to a member function query() on null
+in APPPATH\Models\VendorModel.php on line 254.
+ 1 APPPATH\Controllers\FFE\ApprovalSequence.php(132): App\Models\VendorModel->apgroup()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ApprovalSequence->getApprovalGroup()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

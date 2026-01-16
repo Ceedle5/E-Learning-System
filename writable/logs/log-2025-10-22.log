@@ -1,0 +1,251 @@
+CRITICAL - 2025-10-22 09:59:13 --> Undefined array key "transactionID"
+in APPPATH\Controllers\FFE\vaApproval.php on line 174.
+ 1 APPPATH\Controllers\FFE\vaApproval.php(174): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->submitApproval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-22 10:04:51 --> mysqli_sql_exception: Table 'dealership2.tbl_vendor_accreditation' doesn't exist in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Controllers\FFE\vaApproval.php(191): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->submitApproval()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#8 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-10-22 10:04:51 --> Table 'dealership2.tbl_vendor_accreditation' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\FFE\vaApproval.php(191): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->submitApproval()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-22 10:43:30 --> Undefined property: stdClass::$systemId
+in APPPATH\Controllers\FFE\vaApproval.php on line 428.
+ 1 APPPATH\Controllers\FFE\vaApproval.php(428): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->submitApproval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-22 13:42:09 --> Attempt to read property "id" on null
+in APPPATH\Views\FFE\approval\details.php on line 24.
+ 1 APPPATH\Views\FFE\approval\details.php(24): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\approval\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\ApprovalDetails.php(73): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ApprovalDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-22 14:52:09 --> Call to undefined method App\Models\VendorModel::decision_list
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\vaApproval.php(47): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-22 14:52:26 --> Call to undefined method App\Models\VendorModel::decision_list
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\vaApproval.php(47): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-22 14:52:29 --> Call to undefined method App\Models\VendorModel::decision_list
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\vaApproval.php(47): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-22 14:52:41 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.tbl_users'.
+CRITICAL - 2025-10-22 14:52:41 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.tbl_users'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\VendorModel.php(337): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\vaApproval.php(47): App\Models\VendorModel->decision_list()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-22 14:53:51 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'holder'.
+CRITICAL - 2025-10-22 14:53:51 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'holder'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\VendorModel.php(337): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\vaApproval.php(47): App\Models\VendorModel->decision_list()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-22 14:55:55 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'decisionDate'.
+CRITICAL - 2025-10-22 14:55:55 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'decisionDate'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\VendorModel.php(337): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\vaApproval.php(47): App\Models\VendorModel->decision_list()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-22 14:57:50 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'systemId'.
+CRITICAL - 2025-10-22 14:57:50 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'systemId'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\VendorModel.php(337): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\vaApproval.php(47): App\Models\VendorModel->decision_list()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-22 14:58:06 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'systemID'.
+CRITICAL - 2025-10-22 14:58:06 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'systemID'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\VendorModel.php(337): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\vaApproval.php(47): App\Models\VendorModel->decision_list()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-22 14:58:31 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'id'.
+CRITICAL - 2025-10-22 14:58:31 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'id'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\VendorModel.php(337): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\vaApproval.php(47): App\Models\VendorModel->decision_list()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-22 15:25:40 --> Attempt to read property "id" on null
+in APPPATH\Views\FFE\approval\details.php on line 24.
+ 1 APPPATH\Views\FFE\approval\details.php(24): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\approval\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\ApprovalDetails.php(73): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ApprovalDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-22 15:37:03 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'formType'.
+ERROR - 2025-10-22 15:37:03 --> [VendorModel::saveForm] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'formType'.
+ERROR - 2025-10-22 15:37:49 --> [VendorModel::saveForm] Undefined array key "formType"
+ERROR - 2025-10-22 15:38:36 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'formType'.
+CRITICAL - 2025-10-22 15:38:36 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'formType'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\VendorModel.php(299): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\vaApproval.php(73): App\Models\VendorModel->forApprovalList()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->listData()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-22 15:39:40 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'formType'.
+CRITICAL - 2025-10-22 15:39:40 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'formType'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\VendorModel.php(299): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\vaApproval.php(73): App\Models\VendorModel->forApprovalList()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->listData()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-22 17:48:04 --> [VendorModel::saveForm] Undefined array key "tradeName"
+ERROR - 2025-10-22 17:48:49 --> [VendorModel::saveForm] Undefined array key "address"
+ERROR - 2025-10-22 17:49:03 --> [VendorModel::saveForm] Undefined array key "empEmail"
+ERROR - 2025-10-22 17:49:14 --> [VendorModel::saveForm] Undefined array key "employeeName"
+ERROR - 2025-10-22 17:49:30 --> [VendorModel::saveForm] Undefined array key "empType"
+ERROR - 2025-10-22 17:49:38 --> [VendorModel::saveForm] Undefined array key "idUpload"
+ERROR - 2025-10-22 17:49:44 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'contactNumber'.
+ERROR - 2025-10-22 17:49:44 --> [VendorModel::saveForm] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'contactNumber'.
+ERROR - 2025-10-22 17:52:23 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'address'.
+CRITICAL - 2025-10-22 17:52:23 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'address'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\VendorModel.php(270): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\vaApproval.php(73): App\Models\VendorModel->forApprovalList()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->listData()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-22 17:53:21 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'position'.
+CRITICAL - 2025-10-22 17:53:21 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'position'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\VendorModel.php(268): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\vaApproval.php(73): App\Models\VendorModel->forApprovalList()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->listData()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-22 17:53:34 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'contactNumber'.
+CRITICAL - 2025-10-22 17:53:34 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'contactNumber'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\VendorModel.php(267): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\vaApproval.php(73): App\Models\VendorModel->forApprovalList()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->listData()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-22 17:53:51 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'idUpload'.
+CRITICAL - 2025-10-22 17:53:51 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'idUpload'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\VendorModel.php(266): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\vaApproval.php(73): App\Models\VendorModel->forApprovalList()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->listData()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-22 17:54:02 --> Undefined property: stdClass::$tradeName
+in APPPATH\Controllers\FFE\vaApproval.php on line 82.
+ 1 APPPATH\Controllers\FFE\vaApproval.php(82): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-22 17:55:47 --> Undefined property: stdClass::$tradeName
+in APPPATH\Controllers\FFE\vaApproval.php on line 82.
+ 1 APPPATH\Controllers\FFE\vaApproval.php(82): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-22 18:07:31 --> [VendorModel::saveForm] Undefined array key "companyEmployee"
+CRITICAL - 2025-10-22 18:09:32 --> Undefined variable $db
+in APPPATH\Controllers\FFE\vaApproval.php on line 329.
+ 1 APPPATH\Controllers\FFE\vaApproval.php(329): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->submitApproval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

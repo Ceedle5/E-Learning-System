@@ -1,0 +1,31 @@
+ERROR - 2025-08-27 16:03:08 --> No result found for FFE ID: 10395
+CRITICAL - 2025-08-27 17:24:54 --> Undefined property: stdClass::$id
+in APPPATH\Controllers\FFE\AssetRegister.php on line 81.
+ 1 APPPATH\Controllers\FFE\AssetRegister.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 [internal function]: App\Controllers\FFE\AssetRegister->App\Controllers\FFE\{closure}()
+ 3 APPPATH\Controllers\FFE\AssetRegister.php(80): array_map()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(160): App\Controllers\FFE\AssetRegister->mapDropdown()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->getBranch()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-27 17:27:22 --> unlink(C:\Users\DEALERSHIP_2\writable\debugbar/debugbar_1756286694.328446.json): No such file or directory
+in SYSTEMPATH\Debug\Toolbar\Collectors\History.php on line 76.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar\Collectors\History.php(76): unlink()
+ 3 SYSTEMPATH\Debug\Toolbar.php(495): CodeIgniter\Debug\Toolbar\Collectors\History->setFiles()
+ 4 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 5 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 6 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 7 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-27 17:27:24 --> unlink(C:\Users\DEALERSHIP_2\writable\debugbar/debugbar_1756286694.611168.json): No such file or directory
+in SYSTEMPATH\Debug\Toolbar\Collectors\History.php on line 76.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar\Collectors\History.php(76): unlink()
+ 3 SYSTEMPATH\Debug\Toolbar.php(495): CodeIgniter\Debug\Toolbar\Collectors\History->setFiles()
+ 4 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 5 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 6 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 7 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

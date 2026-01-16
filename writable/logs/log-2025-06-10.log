@@ -1,0 +1,658 @@
+CRITICAL - 2025-06-10 01:27:25 --> Call to a member function table() on null
+in APPPATH\Models\UsersModel.php on line 136.
+ 1 APPPATH\Controllers\Users.php(91): App\Models\UsersModel->listData()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Users->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 01:31:43 --> Call to a member function table() on null
+in APPPATH\Models\UsersModel.php on line 136.
+ 1 APPPATH\Controllers\Users.php(91): App\Models\UsersModel->listData()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Users->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 01:35:14 --> Undefined property: App\Controllers\MenuRole::$db
+in APPPATH\Controllers\MenuRole.php on line 104.
+ 1 APPPATH\Controllers\MenuRole.php(104): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\MenuRole->dropdown()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-10 01:35:32 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'ifnull' is not a recognized built-in function name.
+CRITICAL - 2025-06-10 01:35:32 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'ifnull' is not a recognized built-in function name.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Controllers\MenuRole.php(164): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\MenuRole.php(139): App\Controllers\MenuRole->getMenuRole()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\MenuRole->getMenus()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 01:35:59 --> Call to a member function table() on null
+in APPPATH\Models\UsersModel.php on line 136.
+ 1 APPPATH\Controllers\Users.php(91): App\Models\UsersModel->listData()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Users->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-10 01:36:11 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'ifnull' is not a recognized built-in function name.
+CRITICAL - 2025-06-10 01:36:11 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'ifnull' is not a recognized built-in function name.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Controllers\MenuRole.php(164): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\MenuRole.php(139): App\Controllers\MenuRole->getMenuRole()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\MenuRole->getMenus()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-10 01:38:32 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'ifnull' is not a recognized built-in function name.
+CRITICAL - 2025-06-10 01:38:32 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'ifnull' is not a recognized built-in function name.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Controllers\MenuRole.php(164): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\MenuRole.php(139): App\Controllers\MenuRole->getMenuRole()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\MenuRole->getMenus()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-10 01:38:34 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'ifnull' is not a recognized built-in function name.
+CRITICAL - 2025-06-10 01:38:34 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'ifnull' is not a recognized built-in function name.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Controllers\MenuRole.php(164): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\MenuRole.php(139): App\Controllers\MenuRole->getMenuRole()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\MenuRole->getMenus()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 01:39:05 --> Call to a member function table() on null
+in APPPATH\Models\UsersModel.php on line 136.
+ 1 APPPATH\Controllers\Users.php(91): App\Models\UsersModel->listData()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Users->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-10 01:39:23 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'ifnull' is not a recognized built-in function name.
+CRITICAL - 2025-06-10 01:39:23 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'ifnull' is not a recognized built-in function name.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Controllers\MenuRole.php(164): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\MenuRole.php(139): App\Controllers\MenuRole->getMenuRole()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\MenuRole->getMenus()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-10 01:39:26 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'ifnull' is not a recognized built-in function name.
+CRITICAL - 2025-06-10 01:39:26 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]'ifnull' is not a recognized built-in function name.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Controllers\MenuRole.php(164): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\MenuRole.php(139): App\Controllers\MenuRole->getMenuRole()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\MenuRole->getMenus()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 01:47:44 --> Call to a member function table() on null
+in APPPATH\Models\UsersModel.php on line 136.
+ 1 APPPATH\Controllers\Users.php(91): App\Models\UsersModel->listData()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Users->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 01:52:32 --> Attempt to read property "front_view" on null
+in APPPATH\Views\FFE\asset\details.php on line 633.
+ 1 APPPATH\Views\FFE\asset\details.php(633): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 01:59:36 --> Attempt to read property "upper_view" on null
+in APPPATH\Views\FFE\asset\details.php on line 661.
+ 1 APPPATH\Views\FFE\asset\details.php(661): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 02:00:54 --> Attempt to read property "upper_view" on null
+in APPPATH\Views\FFE\asset\details.php on line 671.
+ 1 APPPATH\Views\FFE\asset\details.php(671): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 02:01:40 --> Attempt to read property "upper_view" on null
+in APPPATH\Views\FFE\asset\details.php on line 671.
+ 1 APPPATH\Views\FFE\asset\details.php(671): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 02:02:07 --> Attempt to read property "rear_view" on null
+in APPPATH\Views\FFE\asset\details.php on line 694.
+ 1 APPPATH\Views\FFE\asset\details.php(694): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 02:03:20 --> Attempt to read property "left_view" on null
+in APPPATH\Views\FFE\asset\details.php on line 724.
+ 1 APPPATH\Views\FFE\asset\details.php(724): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 02:07:59 --> Attempt to read property "right_view" on null
+in APPPATH\Views\FFE\asset\details.php on line 758.
+ 1 APPPATH\Views\FFE\asset\details.php(758): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 02:11:18 --> Attempt to read property "proof_ownership" on null
+in APPPATH\Views\FFE\asset\details.php on line 847.
+ 1 APPPATH\Views\FFE\asset\details.php(847): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 02:12:36 --> Undefined constant "img_details"
+in APPPATH\Views\FFE\asset\details.php on line 858.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-10 02:12:59 --> Upload failed: Invalid document type: front_view
+ERROR - 2025-06-10 02:13:38 --> Upload failed: Invalid document type: front_view
+ERROR - 2025-06-10 02:14:00 --> Upload failed: Invalid document type: proof_ownership
+CRITICAL - 2025-06-10 02:15:24 --> Call to undefined function App\Controllers\FFE\alert_me()
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 435.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->delete_attachment()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-10 03:01:36 --> Upload failed: Invalid document type: front_view
+ERROR - 2025-06-10 03:02:03 --> Upload failed: Invalid document type: front_view
+CRITICAL - 2025-06-10 03:19:31 --> Undefined variable $info
+in APPPATH\Views\my_asset\rrm_details.php on line 29.
+ 1 APPPATH\Views\my_asset\rrm_details.php(29): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\my_asset\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_rrmDetails.php(61): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_rrmDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 03:19:38 --> Undefined variable $info
+in APPPATH\Views\my_asset\rrm_details.php on line 29.
+ 1 APPPATH\Views\my_asset\rrm_details.php(29): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\my_asset\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_rrmDetails.php(61): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_rrmDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 11:42:14 --> Attempt to read property "front_view" on null
+in APPPATH\Views\FFE\approval\details.php on line 530.
+ 1 APPPATH\Views\FFE\approval\details.php(530): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\approval\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\AcceptanceDetails.php(80): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AcceptanceDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 11:45:31 --> Attempt to read property "upper_view" on null
+in APPPATH\Views\FFE\approval\details.php on line 559.
+ 1 APPPATH\Views\FFE\approval\details.php(559): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\approval\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\AcceptanceDetails.php(80): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AcceptanceDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 11:51:39 --> Undefined variable $empty
+in APPPATH\Views\FFE\approval\details.php on line 743.
+ 1 APPPATH\Views\FFE\approval\details.php(743): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\approval\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\AcceptanceDetails.php(80): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AcceptanceDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-10 13:19:46 --> Upload failed: Invalid document type: front_view
+ERROR - 2025-06-10 13:20:07 --> Upload failed: Invalid document type: upper_view
+CRITICAL - 2025-06-10 13:29:33 --> Attempt to read property "id" on null
+in APPPATH\Views\FFE\asset\details.php on line 35.
+ 1 APPPATH\Views\FFE\asset\details.php(35): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 13:29:49 --> Attempt to read property "id" on null
+in APPPATH\Views\FFE\asset\details.php on line 35.
+ 1 APPPATH\Views\FFE\asset\details.php(35): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 13:31:50 --> Attempt to read property "id" on null
+in APPPATH\Views\FFE\approval\details.php on line 24.
+ 1 APPPATH\Views\FFE\approval\details.php(24): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\approval\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\ApprovalDetails.php(67): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ApprovalDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 13:41:55 --> Call to undefined function core_datechange()
+in APPPATH\Views\FFE\asset\details.php on line 633.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\TagDetails.php(57): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\TagDetails->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-10 13:42:08 --> [Microsoft][ODBC Driver 17 for SQL Server]COUNT field incorrect or syntax error
+CRITICAL - 2025-06-10 13:42:08 --> [Microsoft][ODBC Driver 17 for SQL Server]COUNT field incorrect or syntax error
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\AssetModels.php(312): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\my_assets.php(415): App\Models\AssetModels->delet_asset_movingByDate()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 13:53:22 --> Call to a member function getResult() on true
+in APPPATH\Models\AssetModels.php on line 312.
+ 1 APPPATH\Controllers\FFE\my_assets.php(418): App\Models\AssetModels->delet_asset_movingByDate()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-10 13:53:52 --> [Microsoft][ODBC Driver 17 for SQL Server]COUNT field incorrect or syntax error
+CRITICAL - 2025-06-10 13:53:52 --> [Microsoft][ODBC Driver 17 for SQL Server]COUNT field incorrect or syntax error
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\AssetModels.php(312): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\my_assets.php(418): App\Models\AssetModels->delet_asset_movingByDate()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-10 13:53:57 --> [Microsoft][ODBC Driver 17 for SQL Server]COUNT field incorrect or syntax error
+CRITICAL - 2025-06-10 13:53:57 --> [Microsoft][ODBC Driver 17 for SQL Server]COUNT field incorrect or syntax error
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\AssetModels.php(312): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\my_assets.php(418): App\Models\AssetModels->delet_asset_movingByDate()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 13:58:55 --> Call to undefined method App\Models\AssetModels::asset_depreciation_details
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(421): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 13:59:40 --> Call to undefined method App\Models\AssetModels::asset_depreciation_details
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(421): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 14:00:24 --> Call to undefined method App\Models\AssetModels::delet_asset_movingByDate
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(418): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 14:01:11 --> Call to undefined method App\Models\AssetModels::delet_asset_movingByDate
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(418): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-10 14:04:54 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '='.
+CRITICAL - 2025-06-10 14:04:54 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '='.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\AssetModels.php(323): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\my_assets.php(421): App\Models\AssetModels->asset_depreciation_details()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-10 14:05:20 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '='.
+CRITICAL - 2025-06-10 14:05:20 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '='.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\AssetModels.php(323): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\my_assets.php(421): App\Models\AssetModels->asset_depreciation_details()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 14:06:15 --> Cannot use object of type CodeIgniter\Database\SQLSRV\Result as array
+in APPPATH\Controllers\FFE\my_assets.php on line 438.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 14:07:11 --> Call to undefined method App\Models\AssetModels::insert_asset_moving
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(450): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-10 14:08:54 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'ffe_id', table 'ffe.dbo.tblffe_moving'; column does not allow nulls. INSERT fails.
+CRITICAL - 2025-06-10 14:08:54 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'ffe_id', table 'ffe.dbo.tblffe_moving'; column does not allow nulls. INSERT fails.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AssetModels.php(346): CodeIgniter\Database\BaseBuilder->insert()
+ 5 APPPATH\Controllers\FFE\my_assets.php(450): App\Models\AssetModels->insert_asset_moving()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 14:11:26 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assets.php on line 438.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-10 14:11:32 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'ffe_id', table 'ffe.dbo.tblffe_moving'; column does not allow nulls. INSERT fails.
+CRITICAL - 2025-06-10 14:11:32 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'ffe_id', table 'ffe.dbo.tblffe_moving'; column does not allow nulls. INSERT fails.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AssetModels.php(346): CodeIgniter\Database\BaseBuilder->insert()
+ 5 APPPATH\Controllers\FFE\my_assets.php(450): App\Models\AssetModels->insert_asset_moving()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 14:15:40 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assets.php on line 438.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 14:15:44 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assets.php on line 438.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-10 14:15:47 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'ffe_id', table 'ffe.dbo.tblffe_moving'; column does not allow nulls. INSERT fails.
+CRITICAL - 2025-06-10 14:15:47 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'ffe_id', table 'ffe.dbo.tblffe_moving'; column does not allow nulls. INSERT fails.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AssetModels.php(346): CodeIgniter\Database\BaseBuilder->insert()
+ 5 APPPATH\Controllers\FFE\my_assets.php(450): App\Models\AssetModels->insert_asset_moving()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 14:16:09 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assets.php on line 438.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 14:16:10 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assets.php on line 438.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-10 14:16:18 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'ffe_id', table 'ffe.dbo.tblffe_moving'; column does not allow nulls. INSERT fails.
+CRITICAL - 2025-06-10 14:16:18 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'ffe_id', table 'ffe.dbo.tblffe_moving'; column does not allow nulls. INSERT fails.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AssetModels.php(346): CodeIgniter\Database\BaseBuilder->insert()
+ 5 APPPATH\Controllers\FFE\my_assets.php(450): App\Models\AssetModels->insert_asset_moving()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-10 14:18:57 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'ffe_id', table 'ffe.dbo.tblffe_moving'; column does not allow nulls. INSERT fails.
+CRITICAL - 2025-06-10 14:18:57 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'ffe_id', table 'ffe.dbo.tblffe_moving'; column does not allow nulls. INSERT fails.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AssetModels.php(346): CodeIgniter\Database\BaseBuilder->insert()
+ 5 APPPATH\Controllers\FFE\my_assets.php(453): App\Models\AssetModels->insert_asset_moving()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 14:19:01 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assets.php on line 441.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-10 14:19:04 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'ffe_id', table 'ffe.dbo.tblffe_moving'; column does not allow nulls. INSERT fails.
+CRITICAL - 2025-06-10 14:19:04 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'ffe_id', table 'ffe.dbo.tblffe_moving'; column does not allow nulls. INSERT fails.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AssetModels.php(346): CodeIgniter\Database\BaseBuilder->insert()
+ 5 APPPATH\Controllers\FFE\my_assets.php(453): App\Models\AssetModels->insert_asset_moving()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 14:22:49 --> Attempt to read property "acquire_no" on null
+in APPPATH\Views\FFE\acquire\details.php on line 23.
+ 1 APPPATH\Views\FFE\acquire\details.php(23): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\acquire_formDetails.php(63): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_formDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-10 14:30:29 --> Upload failed: Invalid document type: front_view
+ERROR - 2025-06-10 15:10:51 --> mysqli_sql_exception: Unknown database 'dbo' in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\app\Models\ApprovalModel.php(31): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Controllers\FFE\Approval.php(44): App\Models\ApprovalModel->forapproval_list()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\Approval->index()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#8 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-06-10 15:10:51 --> Unknown database 'dbo'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\ApprovalModel.php(31): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\FFE\Approval.php(44): App\Models\ApprovalModel->forapproval_list()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Approval->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 15:35:45 --> Call to undefined function core_datechange()
+in APPPATH\Views\FFE\approval\home.php on line 50.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\Approval.php(61): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Approval->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 15:35:58 --> Call to undefined function core_datechange()
+in APPPATH\Views\FFE\approval\home.php on line 50.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\Approval.php(61): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Approval->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 15:36:27 --> Call to undefined function core_datechange()
+in APPPATH\Views\FFE\approval\home.php on line 50.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\Approval.php(61): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Approval->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 15:38:01 --> Undefined variable $r
+in APPPATH\Views\FFE\approval\home.php on line 50.
+ 1 APPPATH\Views\FFE\approval\home.php(50): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\approval\\home.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Approval.php(61): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Approval->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 15:53:27 --> Call to undefined function App\Controllers\FFE\alert_me()
+in APPPATH\Controllers\FFE\ApprovalDetails.php on line 189.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ApprovalDetails->submit_decision()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 16:49:28 --> Invalid file: "FFE/approval.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\ApprovalDetails.php(212): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ApprovalDetails->foa()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 16:50:38 --> Invalid file: "FFE/approval/home/.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\ApprovalDetails.php(212): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ApprovalDetails->foa()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 18:09:28 --> Undefined array key "code"
+in APPPATH\Controllers\FFE\rrm_approval.php on line 72.
+ 1 APPPATH\Controllers\FFE\rrm_approval.php(72): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approval->view_request()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 18:11:25 --> Undefined variable $info
+in APPPATH\Views\FFE\rrm\list.php on line 34.
+ 1 APPPATH\Views\FFE\rrm\list.php(34): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\rrm\\list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Tag.php(82): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Tag->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 18:37:50 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assets.php on line 441.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-10 18:50:29 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assets.php on line 441.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->submit_depreciation()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

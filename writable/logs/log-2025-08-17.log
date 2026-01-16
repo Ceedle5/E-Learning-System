@@ -1,0 +1,120 @@
+CRITICAL - 2025-08-17 08:30:59 --> Undefined property: stdClass::$id
+in APPPATH\Controllers\FFE\AssetRegister.php on line 81.
+ 1 APPPATH\Controllers\FFE\AssetRegister.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 [internal function]: App\Controllers\FFE\AssetRegister->App\Controllers\FFE\{closure}()
+ 3 APPPATH\Controllers\FFE\AssetRegister.php(80): array_map()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(160): App\Controllers\FFE\AssetRegister->mapDropdown()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->getBranch()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-17 08:32:06 --> Undefined property: stdClass::$id
+in APPPATH\Controllers\FFE\AssetRegister.php on line 81.
+ 1 APPPATH\Controllers\FFE\AssetRegister.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 [internal function]: App\Controllers\FFE\AssetRegister->App\Controllers\FFE\{closure}()
+ 3 APPPATH\Controllers\FFE\AssetRegister.php(80): array_map()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(160): App\Controllers\FFE\AssetRegister->mapDropdown()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->getBranch()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-17 08:33:48 --> Undefined property: stdClass::$id
+in APPPATH\Controllers\FFE\AssetRegister.php on line 81.
+ 1 APPPATH\Controllers\FFE\AssetRegister.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 [internal function]: App\Controllers\FFE\AssetRegister->App\Controllers\FFE\{closure}()
+ 3 APPPATH\Controllers\FFE\AssetRegister.php(80): array_map()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(160): App\Controllers\FFE\AssetRegister->mapDropdown()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->getBranch()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-17 08:34:50 --> Undefined property: stdClass::$id
+in APPPATH\Controllers\FFE\AssetRegister.php on line 81.
+ 1 APPPATH\Controllers\FFE\AssetRegister.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 [internal function]: App\Controllers\FFE\AssetRegister->App\Controllers\FFE\{closure}()
+ 3 APPPATH\Controllers\FFE\AssetRegister.php(80): array_map()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(160): App\Controllers\FFE\AssetRegister->mapDropdown()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->getBranch()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-17 08:35:29 --> Undefined property: stdClass::$id
+in APPPATH\Controllers\FFE\AssetRegister.php on line 81.
+ 1 APPPATH\Controllers\FFE\AssetRegister.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 [internal function]: App\Controllers\FFE\AssetRegister->App\Controllers\FFE\{closure}()
+ 3 APPPATH\Controllers\FFE\AssetRegister.php(80): array_map()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(160): App\Controllers\FFE\AssetRegister->mapDropdown()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->getBranch()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-17 08:37:08 --> Undefined property: stdClass::$id
+in APPPATH\Controllers\FFE\AssetRegister.php on line 81.
+ 1 APPPATH\Controllers\FFE\AssetRegister.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 [internal function]: App\Controllers\FFE\AssetRegister->App\Controllers\FFE\{closure}()
+ 3 APPPATH\Controllers\FFE\AssetRegister.php(80): array_map()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(160): App\Controllers\FFE\AssetRegister->mapDropdown()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->getBranch()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-17 08:37:34 --> Undefined property: stdClass::$id
+in APPPATH\Controllers\FFE\AssetRegister.php on line 81.
+ 1 APPPATH\Controllers\FFE\AssetRegister.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 [internal function]: App\Controllers\FFE\AssetRegister->App\Controllers\FFE\{closure}()
+ 3 APPPATH\Controllers\FFE\AssetRegister.php(80): array_map()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(160): App\Controllers\FFE\AssetRegister->mapDropdown()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->getBranch()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-17 08:40:54 --> Undefined property: stdClass::$id
+in APPPATH\Controllers\FFE\AssetRegister.php on line 81.
+ 1 APPPATH\Controllers\FFE\AssetRegister.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 [internal function]: App\Controllers\FFE\AssetRegister->App\Controllers\FFE\{closure}()
+ 3 APPPATH\Controllers\FFE\AssetRegister.php(80): array_map()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(160): App\Controllers\FFE\AssetRegister->mapDropdown()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->getBranch()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-17 08:41:24 --> Undefined property: stdClass::$id
+in APPPATH\Controllers\FFE\AssetRegister.php on line 81.
+ 1 APPPATH\Controllers\FFE\AssetRegister.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 [internal function]: App\Controllers\FFE\AssetRegister->App\Controllers\FFE\{closure}()
+ 3 APPPATH\Controllers\FFE\AssetRegister.php(80): array_map()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(160): App\Controllers\FFE\AssetRegister->mapDropdown()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->getBranch()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-17 08:42:40 --> Undefined property: stdClass::$id
+in APPPATH\Controllers\FFE\AssetRegister.php on line 81.
+ 1 APPPATH\Controllers\FFE\AssetRegister.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 [internal function]: App\Controllers\FFE\AssetRegister->App\Controllers\FFE\{closure}()
+ 3 APPPATH\Controllers\FFE\AssetRegister.php(80): array_map()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(160): App\Controllers\FFE\AssetRegister->mapDropdown()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->getBranch()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-17 08:44:18 --> Undefined property: stdClass::$id
+in APPPATH\Controllers\FFE\AssetRegister.php on line 81.
+ 1 APPPATH\Controllers\FFE\AssetRegister.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 [internal function]: App\Controllers\FFE\AssetRegister->App\Controllers\FFE\{closure}()
+ 3 APPPATH\Controllers\FFE\AssetRegister.php(80): array_map()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(160): App\Controllers\FFE\AssetRegister->mapDropdown()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->getBranch()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-17 08:44:48 --> Undefined property: stdClass::$id
+in APPPATH\Controllers\FFE\AssetRegister.php on line 81.
+ 1 APPPATH\Controllers\FFE\AssetRegister.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 [internal function]: App\Controllers\FFE\AssetRegister->App\Controllers\FFE\{closure}()
+ 3 APPPATH\Controllers\FFE\AssetRegister.php(80): array_map()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(160): App\Controllers\FFE\AssetRegister->mapDropdown()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->getBranch()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

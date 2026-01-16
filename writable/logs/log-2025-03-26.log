@@ -1,0 +1,88 @@
+ERROR - 2025-03-26 02:52:19 --> mysqli_sql_exception: Duplicate entry '0' for key 'dealer_allocation.PRIMARY' in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\Inventory\DealerAllocation.php(60): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\SITES\DEALERSHIP_2\app\Controllers\Inventory\DealerAllocation.php(39): App\Controllers\Inventory\DealerAllocation->insertOrUpdate()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Inventory\DealerAllocation->save()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-26 02:52:19 --> Duplicate entry '0' for key 'dealer_allocation.PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\Inventory\DealerAllocation.php(60): CodeIgniter\Database\BaseBuilder->update()
+ 6 APPPATH\Controllers\Inventory\DealerAllocation.php(39): App\Controllers\Inventory\DealerAllocation->insertOrUpdate()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Inventory\DealerAllocation->save()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-26 04:02:00 --> unlink(C:\SITES\DEALERSHIP_2\writable\debugbar/debugbar_1742959688.283311.json): No such file or directory
+in SYSTEMPATH\Debug\Toolbar\Collectors\History.php on line 76.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar\Collectors\History.php(76): unlink()
+ 3 SYSTEMPATH\Debug\Toolbar.php(495): CodeIgniter\Debug\Toolbar\Collectors\History->setFiles()
+ 4 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 5 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 6 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 7 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-26 07:29:22 --> mysqli_sql_exception: Duplicate entry '2' for key 'dealerspayables_records.PRIMARY' in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\PayablesAndPayments\DealersPayables.php(237): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\SITES\DEALERSHIP_2\app\Controllers\PayablesAndPayments\DealersPayables.php(64): App\Controllers\PayablesAndPayments\DealersPayables->insertOrUpdate()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->save()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-26 07:29:22 --> Duplicate entry '2' for key 'dealerspayables_records.PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(237): CodeIgniter\Database\BaseBuilder->insert()
+ 6 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(64): App\Controllers\PayablesAndPayments\DealersPayables->insertOrUpdate()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->save()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-26 07:35:18 --> Cannot redeclare App\Controllers\PayablesAndPayments\DealersPayables::storeDocument()
+in APPPATH\Controllers\PayablesAndPayments\DealersPayables.php on line 98.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2025-03-26 10:35:56 --> mysqli_sql_exception: Duplicate entry '8' for key 'dealerspayables_records.PRIMARY' in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\PayablesAndPayments\DealersPayables.php(205): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\SITES\DEALERSHIP_2\app\Controllers\PayablesAndPayments\DealersPayables.php(53): App\Controllers\PayablesAndPayments\DealersPayables->insertOrUpdate()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->save()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-26 10:35:56 --> Duplicate entry '8' for key 'dealerspayables_records.PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(205): CodeIgniter\Database\BaseBuilder->insert()
+ 6 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(53): App\Controllers\PayablesAndPayments\DealersPayables->insertOrUpdate()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->save()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

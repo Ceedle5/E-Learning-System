@@ -1,0 +1,210 @@
+CRITICAL - 2025-08-07 09:30:14 --> Attempt to read property "code" on null
+in APPPATH\Views\FFE\asset\details.php on line 645.
+ 1 APPPATH\Views\FFE\asset\details.php(645): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(61): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-07 09:31:24 --> Attempt to read property "code" on null
+in APPPATH\Views\FFE\asset\details.php on line 645.
+ 1 APPPATH\Views\FFE\asset\details.php(645): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(61): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-07 09:31:26 --> Attempt to read property "code" on null
+in APPPATH\Views\FFE\asset\details.php on line 645.
+ 1 APPPATH\Views\FFE\asset\details.php(645): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(61): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-07 09:32:52 --> view(): Argument #2 ($data) must be of type array, CodeIgniter\HTTP\RedirectResponse given, called in C:\Users\DEALERSHIP_2\app\Controllers\FFE\my_assetsDetails.php on line 61
+in SYSTEMPATH\Common.php on line 1164.
+ 1 APPPATH\Controllers\FFE\my_assetsDetails.php(61): view()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-07 09:37:33 --> view(): Argument #2 ($data) must be of type array, null given, called in C:\Users\DEALERSHIP_2\app\Controllers\FFE\my_assetsDetails.php on line 62
+in SYSTEMPATH\Common.php on line 1164.
+ 1 APPPATH\Controllers\FFE\my_assetsDetails.php(62): view()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-07 09:45:25 --> Undefined variable $info
+in APPPATH\Views\FFE\asset\details.php on line 645.
+ 1 APPPATH\Views\FFE\asset\details.php(645): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(62): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-07 09:45:49 --> Undefined variable $info
+in APPPATH\Views\FFE\asset\details.php on line 645.
+ 1 APPPATH\Views\FFE\asset\details.php(645): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(62): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-07 09:45:53 --> Undefined variable $info
+in APPPATH\Views\FFE\asset\details.php on line 645.
+ 1 APPPATH\Views\FFE\asset\details.php(645): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(62): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-07 09:46:24 --> Undefined variable $info
+in APPPATH\Views\FFE\asset\details.php on line 645.
+ 1 APPPATH\Views\FFE\asset\details.php(645): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(62): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-07 09:46:30 --> Undefined variable $DETAILS
+in APPPATH\Views\FFE\asset\details.php on line 645.
+ 1 APPPATH\Views\FFE\asset\details.php(645): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(62): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-07 09:52:38 --> Undefined variable $info
+in APPPATH\Views\FFE\asset\details.php on line 645.
+ 1 APPPATH\Views\FFE\asset\details.php(645): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(61): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-07 09:56:05 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'INVALID' to data type int.
+CRITICAL - 2025-08-07 09:56:05 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'INVALID' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\TagModel.php(764): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\Tag.php(388): App\Models\TagModel->ffedesc_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Tag->getFFEDesc()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-07 10:07:40 --> No result found for FFE ID: 10285
+ERROR - 2025-08-07 10:07:46 --> No result found for FFE ID: 10292
+ERROR - 2025-08-07 10:08:01 --> No result found for FFE ID: 10292
+ERROR - 2025-08-07 10:12:44 --> No result found for FFE ID: 10292
+ERROR - 2025-08-07 10:16:49 --> No result found for FFE ID: 10292
+ERROR - 2025-08-07 10:17:01 --> No result found for FFE ID: 10292
+ERROR - 2025-08-07 10:17:23 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'INVALID'.
+CRITICAL - 2025-08-07 10:17:23 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'INVALID'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\AssetModels.php(502): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\my_assetsDetails.php(253): App\Models\AssetModels->get_attachment_path()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->uploadImage()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-07 10:17:31 --> No result found for FFE ID: 10292
+ERROR - 2025-08-07 10:17:47 --> No result found for FFE ID: 10292
+ERROR - 2025-08-07 10:17:52 --> No result found for FFE ID: 10292
+ERROR - 2025-08-07 10:18:02 --> No result found for FFE ID: 10292
+ERROR - 2025-08-07 10:18:19 --> No result found for FFE ID: 10292
+ERROR - 2025-08-07 10:18:37 --> No result found for FFE ID: 10292
+ERROR - 2025-08-07 10:18:49 --> No result found for FFE ID: 10292
+ERROR - 2025-08-07 10:18:55 --> No result found for FFE ID: 10292
+ERROR - 2025-08-07 10:32:34 --> No result found for FFE ID: 10226
+ERROR - 2025-08-07 10:38:29 --> No result found for FFE ID: 11422
+CRITICAL - 2025-08-07 11:30:18 --> The HTML code size is larger than pcre.backtrack_limit 1000000. You should use WriteHTML() with smaller string lengths. Pass your HTML in smaller chunks.
+in VENDORPATH\mpdf\mpdf\src\Mpdf.php on line 27078.
+ 1 VENDORPATH\mpdf\mpdf\src\Mpdf.php(13437): Mpdf\Mpdf->AdjustHTML()
+ 2 APPPATH\Controllers\FFE\my_assets.php(410): Mpdf\Mpdf->WriteHTML()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generateMultipleQR()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-07 11:34:40 --> The HTML code size is larger than pcre.backtrack_limit 1000000. You should use WriteHTML() with smaller string lengths. Pass your HTML in smaller chunks.
+in VENDORPATH\mpdf\mpdf\src\Mpdf.php on line 27078.
+ 1 VENDORPATH\mpdf\mpdf\src\Mpdf.php(13437): Mpdf\Mpdf->AdjustHTML()
+ 2 APPPATH\Controllers\FFE\my_assets.php(410): Mpdf\Mpdf->WriteHTML()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generateMultipleQR()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-07 11:38:45 --> The HTML code size is larger than pcre.backtrack_limit 1000000. You should use WriteHTML() with smaller string lengths. Pass your HTML in smaller chunks.
+in VENDORPATH\mpdf\mpdf\src\Mpdf.php on line 27078.
+ 1 VENDORPATH\mpdf\mpdf\src\Mpdf.php(13437): Mpdf\Mpdf->AdjustHTML()
+ 2 APPPATH\Controllers\FFE\my_assets.php(410): Mpdf\Mpdf->WriteHTML()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generateMultipleQR()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-07 13:05:39 --> Undefined variable $details
+in APPPATH\Views\FFE\asset\my_assets.php on line 67.
+ 1 APPPATH\Views\FFE\asset\my_assets.php(67): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\my_assets.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assets.php(95): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-07 13:20:41 --> Undefined variable $info
+in APPPATH\Views\FFE\asset\details.php on line 645.
+ 1 APPPATH\Views\FFE\asset\details.php(645): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(61): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-07 13:33:00 --> Call to undefined method Mpdf\Mpdf::deletePage()
+in VENDORPATH\mpdf\mpdf\src\Strict.php on line 15.
+ 1 APPPATH\Controllers\FFE\my_assets.php(536): Mpdf\Mpdf->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->download_forms()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-07 13:44:05 --> Too few arguments to function App\Controllers\FFE\my_assets::download_form(), 0 passed in C:\Users\DEALERSHIP_2\system\CodeIgniter.php on line 932 and exactly 1 expected
+in APPPATH\Controllers\FFE\my_assets.php on line 481.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->download_form()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

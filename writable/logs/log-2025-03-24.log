@@ -1,0 +1,32 @@
+CRITICAL - 2025-03-24 01:41:13 --> Undefined array key "company"
+in APPPATH\Controllers\Sales\SellIn.php on line 44.
+ 1 APPPATH\Controllers\Sales\SellIn.php(44): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Controllers\Sales\SellIn.php(35): App\Controllers\Sales\SellIn->insertOrUpdate()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Sales\SellIn->save()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-24 05:48:48 --> Undefined array key "lotserial_no"
+in APPPATH\Controllers\PayablesAndPayments\DealersPayables.php on line 153.
+ 1 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(153): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(184): App\Controllers\PayablesAndPayments\DealersPayables->insertOrUpdate()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->saveSecond()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-24 05:50:07 --> Undefined array key "amount_due"
+in APPPATH\Controllers\PayablesAndPayments\DealersPayables.php on line 153.
+ 1 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(153): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(184): App\Controllers\PayablesAndPayments\DealersPayables->insertOrUpdate()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->saveSecond()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-24 05:50:45 --> Undefined array key "lotserial_no"
+in APPPATH\Controllers\PayablesAndPayments\DealersPayables.php on line 153.
+ 1 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(153): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(184): App\Controllers\PayablesAndPayments\DealersPayables->insertOrUpdate()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->saveSecond()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

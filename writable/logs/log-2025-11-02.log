@@ -1,0 +1,109 @@
+ERROR - 2025-11-02 11:47:30 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]There is insufficient system memory in resource pool 'internal' to run this query. SQLSTATE: 42000, code: 701 in C:\Users\DEALERSHIP_2\system\Database\SQLSRV\Connection.php:142
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(391): CodeIgniter\Database\SQLSRV\Connection->connect()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\DEALERSHIP_2\app\Models\VendorModel.php(469): CodeIgniter\Database\BaseConnection->query()
+#3 C:\Users\DEALERSHIP_2\app\Controllers\FFE\VAFrequest.php(72): App\Models\VendorModel->requested()
+#4 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\VAFrequest->listData()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#7 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-11-02 11:47:30 --> Unable to connect to the database.
+Main connection [sqlsrv]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]There is insufficient system memory in resource pool 'internal' to run this query. SQLSTATE: 42000, code: 701
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\VendorModel.php(469): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH\Controllers\FFE\VAFrequest.php(72): App\Models\VendorModel->requested()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\VAFrequest->listData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-02 15:23:19 --> Trying to access array offset on int
+in APPPATH\Models\VendorModel.php on line 769.
+ 1 APPPATH\Models\VendorModel.php(769): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Models\VendorModel.php(684): App\Models\VendorModel->markAsCompleted()
+ 3 APPPATH\Controllers\FFE\vaApproval.php(189): App\Models\VendorModel->handleApproval()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->submitApproval()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-02 15:25:00 --> Trying to access array offset on int
+in APPPATH\Models\VendorModel.php on line 769.
+ 1 APPPATH\Models\VendorModel.php(769): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Models\VendorModel.php(684): App\Models\VendorModel->markAsCompleted()
+ 3 APPPATH\Controllers\FFE\vaApproval.php(189): App\Models\VendorModel->handleApproval()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->submitApproval()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-02 15:30:39 --> Trying to access array offset on int
+in APPPATH\Models\VendorModel.php on line 767.
+ 1 APPPATH\Models\VendorModel.php(767): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Models\VendorModel.php(684): App\Models\VendorModel->markAsCompleted()
+ 3 APPPATH\Controllers\FFE\vaApproval.php(190): App\Models\VendorModel->handleApproval()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->submitApproval()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-02 15:34:51 --> App\Models\VendorModel::markAsCompleted(): Argument #2 ($data) must be of type array, int given, called in C:\Users\DEALERSHIP_2\app\Models\VendorModel.php on line 684
+in APPPATH\Models\VendorModel.php on line 744.
+ 1 APPPATH\Models\VendorModel.php(684): App\Models\VendorModel->markAsCompleted()
+ 2 APPPATH\Controllers\FFE\vaApproval.php(190): App\Models\VendorModel->handleApproval()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->submitApproval()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-02 15:35:20 --> App\Models\VendorModel::markAsCompleted(): Argument #2 ($data) must be of type array, int given, called in C:\Users\DEALERSHIP_2\app\Models\VendorModel.php on line 684
+in APPPATH\Models\VendorModel.php on line 744.
+ 1 APPPATH\Models\VendorModel.php(684): App\Models\VendorModel->markAsCompleted()
+ 2 APPPATH\Controllers\FFE\vaApproval.php(190): App\Models\VendorModel->handleApproval()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->submitApproval()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-02 17:45:30 --> fwrite(): Write of 7430 bytes failed with errno=28 No space left on device
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 203.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(203): fwrite()
+ 3 [internal function]: CodeIgniter\Session\Handlers\FileHandler->write()
+ 4 SYSTEMPATH\Session\Session.php(415): session_regenerate_id()
+ 5 SYSTEMPATH\Session\Session.php(259): CodeIgniter\Session\Session->regenerate()
+ 6 SYSTEMPATH\Config\Services.php(678): CodeIgniter\Session\Session->start()
+ 7 SYSTEMPATH\Config\BaseService.php(252): CodeIgniter\Config\Services::session()
+ 8 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\BaseService::__callStatic()
+ 9 SYSTEMPATH\Config\Services.php(645): CodeIgniter\Config\BaseService::getSharedInstance()
+10 SYSTEMPATH\Config\BaseService.php(252): CodeIgniter\Config\Services::session()
+11 SYSTEMPATH\Common.php(984): CodeIgniter\Config\BaseService::__callStatic()
+12 APPPATH\Filters\SessionCheck.php(13): session()
+13 SYSTEMPATH\Filters\Filters.php(173): App\Filters\SessionCheck->before()
+14 SYSTEMPATH\CodeIgniter.php(471): CodeIgniter\Filters\Filters->run()
+15 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+16 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-11-02 17:48:22 --> fwrite(): Write of 34 bytes failed with errno=28 No space left on device
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 203.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(203): fwrite()
+ 3 [internal function]: CodeIgniter\Session\Handlers\FileHandler->write()
+ 4 [internal function]: session_write_close()
+CRITICAL - 2025-11-02 17:48:23 --> Undefined variable $totalTime
+in SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php on line 40.
+ 1 SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar.php(511): include('C:\\Users\\DEALERSHIP_2\\system\\Debug\\Toolbar\\Views\\toolbar.tpl.php')
+ 3 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 4 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 5 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 6 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-02 18:44:17 --> [VaForm::saveForm] Undefined array key "transactionID"
+ERROR - 2025-11-02 18:44:30 --> [VaForm::saveForm] Undefined array key "transactionID"
+ERROR - 2025-11-02 18:57:47 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'assets' to data type int.
+CRITICAL - 2025-11-02 18:57:47 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'assets' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Controllers\FFE\VAFrequestDetails.php(55): CodeIgniter\Database\BaseConnection->query()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\VAFrequestDetails->get_attachment()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

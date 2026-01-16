@@ -1,0 +1,14 @@
+CRITICAL - 2025-08-10 17:19:50 --> count(): Argument #1 ($value) must be of type Countable|array, null given
+in APPPATH\Controllers\Dashboard.php on line 46.
+ 1 APPPATH\Controllers\Dashboard.php(46): count()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-10 17:19:57 --> count(): Argument #1 ($value) must be of type Countable|array, null given
+in APPPATH\Controllers\Dashboard.php on line 46.
+ 1 APPPATH\Controllers\Dashboard.php(46): count()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

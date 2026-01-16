@@ -1,0 +1,15 @@
+CRITICAL - 2025-03-17 03:44:02 --> Class "App\Controllers\Settings\DealersPayables" does not exist
+in SYSTEMPATH\Commands\Utilities\Routes\ControllerMethodReader.php on line 43.
+ 1 SYSTEMPATH\Commands\Utilities\Routes\ControllerMethodReader.php(43): ReflectionClass->__construct()
+ 2 SYSTEMPATH\Commands\Utilities\Routes\AutoRouteCollector.php(49): CodeIgniter\Commands\Utilities\Routes\ControllerMethodReader->read()
+ 3 SYSTEMPATH\Commands\Utilities\Routes.php(147): CodeIgniter\Commands\Utilities\Routes\AutoRouteCollector->get()
+ 4 SYSTEMPATH\CLI\Commands.php(65): CodeIgniter\Commands\Utilities\Routes->run()
+ 5 SYSTEMPATH\CLI\Console.php(37): CodeIgniter\CLI\Commands->run()
+ 6 ROOTPATH\spark(97): CodeIgniter\CLI\Console->run()
+CRITICAL - 2025-03-17 07:17:36 --> Undefined variable $builder
+in APPPATH\Controllers\Settings\DealersPayables.php on line 170.
+ 1 APPPATH\Controllers\Settings\DealersPayables.php(170): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\settings\DealersPayables->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

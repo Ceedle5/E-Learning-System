@@ -1,0 +1,14 @@
+CRITICAL - 2025-12-29 10:09:22 --> Call to a member function table() on null
+in APPPATH\Models\UsersModel.php on line 136.
+ 1 APPPATH\Controllers\Users.php(91): App\Models\UsersModel->listData()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Users->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-29 10:11:11 --> Call to a member function table() on null
+in APPPATH\Models\UsersModel.php on line 136.
+ 1 APPPATH\Controllers\Users.php(91): App\Models\UsersModel->listData()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Users->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

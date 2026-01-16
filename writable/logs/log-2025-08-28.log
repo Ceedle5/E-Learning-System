@@ -1,0 +1,66 @@
+ERROR - 2025-08-28 10:01:21 --> [submitApproval] Attempt to read property "employee_id" on null
+ERROR - 2025-08-28 11:10:13 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The multi-part identifier "i.label" could not be bound.
+CRITICAL - 2025-08-28 11:10:13 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The multi-part identifier "i.label" could not be bound.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\RRMmodel.php(499): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\rrm_approval.php(52): App\Models\RRMmodel->approval_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approval->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-28 14:41:35 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'approveremployee_id'.
+CRITICAL - 2025-08-28 14:41:35 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'approveremployee_id'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\RRMmodel.php(568): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\rrm_approval.php(52): App\Models\RRMmodel->approval_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approval->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-28 14:48:20 --> [Microsoft][ODBC Driver 17 for SQL Server]COUNT field incorrect or syntax error
+CRITICAL - 2025-08-28 14:48:20 --> [Microsoft][ODBC Driver 17 for SQL Server]COUNT field incorrect or syntax error
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\RRMmodel.php(568): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\rrm_approval.php(52): App\Models\RRMmodel->approval_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approval->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-28 14:50:42 --> [submitApproval] Attempt to read property "employee_id" on null
+CRITICAL - 2025-08-28 15:28:02 --> count(): Argument #1 ($value) must be of type Countable|array, null given
+in APPPATH\Controllers\DashboardN.php on line 46.
+ 1 APPPATH\Controllers\DashboardN.php(46): count()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\DashboardN->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-28 15:28:02 --> count(): Argument #1 ($value) must be of type Countable|array, null given
+in APPPATH\Controllers\DashboardN.php on line 46.
+ 1 APPPATH\Controllers\DashboardN.php(46): count()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\DashboardN->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-28 15:28:05 --> count(): Argument #1 ($value) must be of type Countable|array, null given
+in APPPATH\Controllers\DashboardN.php on line 46.
+ 1 APPPATH\Controllers\DashboardN.php(46): count()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\DashboardN->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-28 15:28:17 --> count(): Argument #1 ($value) must be of type Countable|array, null given
+in APPPATH\Controllers\DashboardN.php on line 46.
+ 1 APPPATH\Controllers\DashboardN.php(46): count()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\DashboardN->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-28 15:33:37 --> [submitApproval] Undefined variable $sql
+ERROR - 2025-08-28 15:33:43 --> [submitApproval] Undefined variable $sql
+ERROR - 2025-08-28 15:33:56 --> [submitApproval] Undefined variable $sql

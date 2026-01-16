@@ -1,0 +1,14 @@
+CRITICAL - 2025-03-08 01:48:21 --> Undefined array key "pnpc_file_path"
+in APPPATH\Controllers\lto\PNPC_Receipt.php on line 52.
+ 1 APPPATH\Controllers\lto\PNPC_Receipt.php(52): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-08 01:50:09 --> Undefined array key "pnpc_file_path"
+in APPPATH\Controllers\lto\PNPC_Receipt.php on line 52.
+ 1 APPPATH\Controllers\lto\PNPC_Receipt.php(52): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

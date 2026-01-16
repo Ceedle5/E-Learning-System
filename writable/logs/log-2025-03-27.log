@@ -1,0 +1,207 @@
+ERROR - 2025-03-27 02:48:14 --> mysqli_sql_exception: Duplicate entry '0' for key 'dealer_allocation.PRIMARY' in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\Inventory\DealerAllocation.php(60): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\SITES\DEALERSHIP_2\app\Controllers\Inventory\DealerAllocation.php(39): App\Controllers\Inventory\DealerAllocation->insertOrUpdate()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Inventory\DealerAllocation->save()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-27 02:48:14 --> Duplicate entry '0' for key 'dealer_allocation.PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\Inventory\DealerAllocation.php(60): CodeIgniter\Database\BaseBuilder->update()
+ 6 APPPATH\Controllers\Inventory\DealerAllocation.php(39): App\Controllers\Inventory\DealerAllocation->insertOrUpdate()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Inventory\DealerAllocation->save()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-27 08:57:01 --> mysqli_sql_exception: Duplicate entry '0' for key 'dealer_allocation.PRIMARY' in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\Inventory\DealerAllocation.php(60): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\SITES\DEALERSHIP_2\app\Controllers\Inventory\DealerAllocation.php(39): App\Controllers\Inventory\DealerAllocation->insertOrUpdate()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Inventory\DealerAllocation->save()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-27 08:57:01 --> Duplicate entry '0' for key 'dealer_allocation.PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\Inventory\DealerAllocation.php(60): CodeIgniter\Database\BaseBuilder->update()
+ 6 APPPATH\Controllers\Inventory\DealerAllocation.php(39): App\Controllers\Inventory\DealerAllocation->insertOrUpdate()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Inventory\DealerAllocation->save()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-27 09:40:56 --> mysqli_sql_exception: Unknown column 'colors' in 'field list' in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\Settings\Products.php(90): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\SITES\DEALERSHIP_2\app\Controllers\Settings\Products.php(63): App\Controllers\settings\Products->insertOrUpdate()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\settings\Products->save()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-27 09:40:56 --> Unknown column 'colors' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\Settings\Products.php(90): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Settings\Products.php(63): App\Controllers\settings\Products->insertOrUpdate()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\settings\Products->save()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-27 09:48:12 --> mysqli_sql_exception: Unknown column 'colors' in 'field list' in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\Settings\Products.php(119): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\SITES\DEALERSHIP_2\app\Controllers\Settings\Products.php(71): App\Controllers\settings\Products->insertOrUpdate()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\settings\Products->save()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-27 09:48:12 --> Unknown column 'colors' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\Settings\Products.php(119): CodeIgniter\Database\BaseBuilder->insert()
+ 6 APPPATH\Controllers\Settings\Products.php(71): App\Controllers\settings\Products->insertOrUpdate()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\settings\Products->save()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-27 09:54:18 --> mysqli_sql_exception: Unknown column 'color' in 'field list' in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\Settings\Products.php(119): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\SITES\DEALERSHIP_2\app\Controllers\Settings\Products.php(71): App\Controllers\settings\Products->insertOrUpdate()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\settings\Products->save()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-27 09:54:18 --> Unknown column 'color' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\Settings\Products.php(119): CodeIgniter\Database\BaseBuilder->insert()
+ 6 APPPATH\Controllers\Settings\Products.php(71): App\Controllers\settings\Products->insertOrUpdate()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\settings\Products->save()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-27 09:56:29 --> array_map(): Argument #2 ($array) must be of type array, string given
+in APPPATH\Controllers\Settings\Products.php on line 63.
+ 1 APPPATH\Controllers\Settings\Products.php(63): array_map()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\settings\Products->save()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-27 09:57:55 --> mysqli_sql_exception: Unknown column 'colors' in 'field list' in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\Settings\Products.php(120): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\SITES\DEALERSHIP_2\app\Controllers\Settings\Products.php(71): App\Controllers\settings\Products->insertOrUpdate()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\settings\Products->save()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-27 09:57:55 --> Unknown column 'colors' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\Settings\Products.php(120): CodeIgniter\Database\BaseBuilder->insert()
+ 6 APPPATH\Controllers\Settings\Products.php(71): App\Controllers\settings\Products->insertOrUpdate()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\settings\Products->save()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-27 09:59:07 --> mysqli_sql_exception: Unknown column 'colors' in 'field list' in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\Settings\Products.php(128): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\SITES\DEALERSHIP_2\app\Controllers\Settings\Products.php(78): App\Controllers\settings\Products->insertOrUpdate()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\settings\Products->save()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-27 09:59:07 --> Unknown column 'colors' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\Settings\Products.php(128): CodeIgniter\Database\BaseBuilder->insert()
+ 6 APPPATH\Controllers\Settings\Products.php(78): App\Controllers\settings\Products->insertOrUpdate()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\settings\Products->save()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-27 10:00:14 --> mysqli_sql_exception: Unknown column 'color' in 'field list' in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\Settings\Products.php(128): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\SITES\DEALERSHIP_2\app\Controllers\Settings\Products.php(78): App\Controllers\settings\Products->insertOrUpdate()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\settings\Products->save()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-27 10:00:14 --> Unknown column 'color' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\Settings\Products.php(128): CodeIgniter\Database\BaseBuilder->insert()
+ 6 APPPATH\Controllers\Settings\Products.php(78): App\Controllers\settings\Products->insertOrUpdate()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\settings\Products->save()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

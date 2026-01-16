@@ -1,0 +1,583 @@
+<?php
+
+namespace App\Models\OAS;
+
+use CodeIgniter\Model;
+use App\Models\MessagingModel;
+class CustomerModel extends Model
+{
+
+	protected $db;
+	protected $paccss;
+    protected $session;
+	protected $helper;
+	
+    protected $table = 'customer_basic_profile';
+    protected $primaryKey = 'customerid';
+    protected $returnType = 'array';
+    protected $useAutoIncrement = true;
+    protected $allowedFields = ['firstname', 'middlename', 'lastname', 'suffix', 'alias', 'cp_number', 'bday', 'marital_status', 'branch_id'];
+	
+
+    public function __construct(){
+		$this->db = \Config\Database::connect();
+		$this->paccss = \Config\Database::connect('paccss');
+        $this->session = \Config\Services::session();
+		helper('utility');
+    }
+
+    // Transaction function for insertion
+    public function insertCustomer($data)
+    {
+       // $this->db->transBegin();
+
+        try {
+			
+			$builder = $this->paccss->table('customer_basic_profile');
+			$builder->set('makerdate', 'GETDATE()', false);
+			$builder->insert($data['basic_profile']);
+			
+            $customerId = $this->paccss->insertID();
+
+			$builder = $this->paccss->table('crf');
+			$data['crf']['customerid_link'] = $customerId;
+			
+			$builder->set('makerdate', 'GETDATE()', false);
+			$builder->insert($data['crf']);
+
+
+            $this->paccss->table('customer_age_province')->insert([
+                'customerid' => $customerId,
+                'age' => $data['age'],
+            ]);
+
+            $this->paccss->table('customer_place_origin')->insert([
+                'customerid' => $customerId,
+                'city' => $data['place']['city'],
+                'province' => $data['place']['province'],
+            ]);
+
+            $this->paccss->table('customer_id_details')->insert([
+                'customerid' => $customerId,
+                'nationality' => $data['nationality'],
+            ]);
+
+            if (!empty($data['spouse'])) {
+                $this->paccss->table('customer_spouse')->insert([
+                    'customerid' => $customerId,
+                    'lastname' => $data['spouse']['lastname'],
+                    'cp_number' => $data['spouse']['cp_number'],
+                ]);
+            }
+
+           // $this->db->transCommit();
+            return $customerId;
+        } catch (\Exception $e) {
+           // $this->db->transRollback();
+            return false;
+        }
+    }
+
+    // Transaction function for updating
+    public function updateCustomer($customerId, $data)
+    {
+        $this->paccss->transBegin();
+
+        try {
+            $this->paccss->table('customer_basic_profile')
+                ->where('customerid', $customerId)
+                ->update($data['basic_profile']);
+
+            $this->paccss->table('customer_age_province')
+                ->where('customerid', $customerId)
+                ->update(['age' => $data['age']]);
+
+            $this->paccss->table('customer_place_origin')
+                ->where('customerid', $customerId)
+                ->update([
+                    'city' => $data['place']['city'],
+                    'province' => $data['place']['province'],
+                ]);
+
+            $this->paccss->table('customer_id_details')
+                ->where('customerid', $customerId)
+                ->update(['nationality' => $data['nationality']]);
+
+            if (!empty($data['spouse'])) {
+                $this->paccss->table('customer_spouse')
+                    ->where('customerid', $customerId)
+                    ->update([
+                        'lastname' => $data['spouse']['lastname'],
+                        'cp_number' => $data['spouse']['cp_number'],
+                    ]);
+            }
+
+            $this->paccss->transCommit();
+            
+			return $customerId;
+			
+        } catch (\Exception $e) {
+            $this->paccss->transRollback();
+            return false;
+        }
+    }
+
+	public function getBasicInfo($customerID){
+		
+		$str = "SELECT top 1 cp.firstName,cp.middleName,cp.lastName,cp.Suffix,cp.cp_number mobileNo
+					,cp.bday birthDate,cp.marital_status civilStatus,cp.gender,cp.branch_id branchId
+					,ap.age,po.province place_of_birth_province ,po.city place_of_birth_city
+					,sp.firstname spouse_first_name,sp.lastname spouse_lastname, sp.cp_number spouse_mobile_no
+				FROM customer_basic_profile cp
+				LEFT JOIN customer_age_province ap ON cp.customerid = ap.customerid
+				LEFT JOIN customer_place_origin po ON CP.customerid = PO.customerid
+				LEFT JOIN customer_spouse sp ON CP.customerid = sp.customerid
+				WHERE cp.CustomerID = ?";
+		
+		$query = $paccss->query($str,[$customerID]);
+		
+		$result = $query->getRow();
+		
+		return $result;
+	}
+
+    public function insert_address_details($data)
+    {
+        // Set the 'perm' fields to 'pre' fields if the same address is checked
+        if ($data['isSameAddress'] == "true") {
+            $data['permProv'] = $data['provincePre'];
+            $data['permCity'] = $data['cityPre'];
+            $data['permBrgy'] = $data['barangayPre'];
+            $data['permHouseNo'] = $data['house_noPre'];
+            $data['permStreet'] = $data['streetPre'];
+            $data['permLandmark'] = $data['landmarkPre'];
+            $data['permLng'] = $data['CurAddrLang'];
+            $data['permLat'] = $data['CurAddrLat'];
+        }
+
+        $this->db->transStart();
+
+        // Queries to run
+        $phoneQuery = "MERGE INTO customer_other_cp AS target
+                        USING (VALUES (?, ?)) AS source(customerid, sec_cp)
+                        ON target.customerid = source.customerid
+                        WHEN MATCHED THEN
+                            UPDATE SET sec_cp = source.sec_cp
+                        WHEN NOT MATCHED THEN
+                            INSERT (customerid, sec_cp) VALUES (source.customerid, source.sec_cp);";
+
+        $basicProfileQuery = "UPDATE customer_basic_profile 
+                              SET province = ?, city = ?, barangay = ?, street = ?, house_no = ?, landmark = ?, email = ?,
+								CurAddrLat = ?, CurAddrLng = ?
+                              WHERE customerid = ?";
+
+        $presentAddQuery = "MERGE INTO customer_place_kasalukuyan AS target
+                            USING (VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)) AS source(customerid, province, city, barangay, street, house_no, landmark, CurAddrLat, CurAddrLng)
+                            ON target.customerid = source.customerid
+                            WHEN MATCHED THEN
+                                UPDATE SET province = source.province, city = source.city, barangay = source.barangay, street = source.street, house_no = source.house_no, landmark = source.landmark, CurAddrLat = source.CurAddrLat, CurAddrLng = source.CurAddrLng
+                            WHEN NOT MATCHED THEN
+                                INSERT (customerid, province, city, barangay, street, house_no, landmark, CurAddrLat, CurAddrLng)
+                                VALUES (source.customerid, source.province, source.city, source.barangay, source.street, source.house_no, source.landmark, source.CurAddrLat, source.CurAddrLng);";
+
+        $permanentAddQuery = "MERGE INTO customer_place_other AS target
+                              USING (VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)) AS source(customerid, province, city, barangay, street, house_no, landmark, latitude, longitude)
+                              ON target.customerid = source.customerid
+                              WHEN MATCHED THEN
+                                  UPDATE SET province = source.province, city = source.city, barangay = source.barangay, street = source.street, house_no = source.house_no, landmark = source.landmark, latitude = source.latitude, longitude = source.longitude
+                              WHEN NOT MATCHED THEN
+                                  INSERT (customerid, province, city, barangay, street, house_no, landmark, latitude, longitude)
+                                  VALUES (source.customerid, source.province, source.city, source.barangay, source.street, source.house_no, source.landmark, source.latitude, source.longitude);";
+
+        $houseQuery = "MERGE INTO customer_house AS target
+                       USING (VALUES (?, ?, ?)) AS source(customerid, h_owned_by, len_add)
+                       ON target.customerid = source.customerid
+                       WHEN MATCHED THEN
+                           UPDATE SET h_owned_by = source.h_owned_by, len_add = source.len_add
+                       WHEN NOT MATCHED THEN
+                           INSERT (customerid, h_owned_by, len_add) VALUES (source.customerid, source.h_owned_by, source.len_add);";
+						   
+		if(!empty($data['sec_cp'])){
+			$this->paccss->query($phoneQuery, [$data['customerid'], $data['sec_cp']]);			
+		}
+		
+        $this->paccss->query($basicProfileQuery, [$data['provincePre'], $data['cityPre'], $data['barangayPre'], $data['streetPre'], $data['house_noPre'], $data['landmarkPre'], $data['emailAdd'],$data['CurAddrLat'], $data['CurAddrLang'], $data['customerid']]);
+		
+        $this->paccss->query($presentAddQuery, [$data['customerid'], $data['provincePre'], $data['cityPre'], $data['barangayPre'], $data['streetPre'], $data['house_noPre'], $data['landmarkPre'], $data['CurAddrLat'], $data['CurAddrLang']]);
+		
+        $this->paccss->query($permanentAddQuery, [$data['customerid'], $data['permProv'], $data['permCity'], $data['permBrgy'], $data['permStreet'], $data['permHouseNo'], $data['permLandmark'], $data['permLat'], $data['permLng']]);
+		
+        $this->paccss->query($houseQuery, [$data['customerid'], $data['h_owned_byPre'], $data['len_add']]);
+
+        $this->paccss->transComplete();
+
+        if ($this->paccss->transStatus() === false) {
+            return ['status' => 'ERROR', 'msg' => 'Error occurred while saving details.'];
+        }
+
+        return ['status' => 'SUCCESS', 'msg' => 'Successfully saved.', 'customerid' => $data['customerid']];
+    }
+
+	public function getAddressDetails($customerID){
+		
+		$str = "SELECT 
+				cbp.customerid,cbp.province AS basic_province,cbp.city AS basic_city,cbp.barangay AS basic_barangay,cbp.street AS basic_street,
+				cbp.house_no AS basic_house_no,cbp.landmark AS basic_landmark,cbp.email,cbp.CurAddrLat AS current_latitude,
+				cbp.CurAddrLng AS current_longitude,cop.sec_cp,cpk.province AS present_province,cpk.city AS present_city,
+				cpk.barangay AS present_barangay,cpk.street AS present_street,cpk.house_no AS present_house_no,cpk.landmark AS present_landmark,
+				cpk.CurAddrLat AS present_latitude,cpk.CurAddrLng AS present_longitude,cpo.province AS permanent_province,
+				cpo.city AS permanent_city,cpo.barangay AS permanent_barangay,cpo.street AS permanent_street,cpo.house_no AS permanent_house_no,
+				cpo.landmark AS permanent_landmark,cpo.latitude AS permanent_latitude,cpo.longitude AS permanent_longitude,ch.h_owned_by,ch.len_add
+			FROM 
+				customer_basic_profile cbp
+			LEFT JOIN 
+				customer_other_cp cop ON cbp.customerid = cop.customerid
+			LEFT JOIN 
+				customer_place_kasalukuyan cpk ON cbp.customerid = cpk.customerid
+			LEFT JOIN 
+				customer_place_other cpo ON cbp.customerid = cpo.customerid
+			LEFT JOIN 
+				customer_house ch ON cbp.customerid = ch.customerid
+			WHERE 
+				cbp.customerid = ?;
+			";
+		
+		$query = $paccss->query($str,[$customerID]);
+		
+		$result = $query->getRow();
+		
+		return $result;
+	}
+
+	public function insertUpdateCharacterReferences($data){
+		
+		$builder = $this->paccss->table('customer_other_details');
+		$builder->select('customerid');
+		$builder->where('customerid', $data['customerid']);
+		$query = $builder->get();
+
+		if ($query->getNumRows() > 0) {
+			
+			$existingRecord = $query->getRow();
+			$customerid = $existingRecord->customerid; 
+
+			$builder->where('customerid', $data['customerid']);
+			//$builder->set('DateUploaded', 'GETDATE()', false);
+			$builder->update($data);
+			
+		}else{
+			//$builder->set('DateUploaded', 'GETDATE()', false);
+			$builder->insert($data);
+
+		}		
+		
+		if ($this->paccss->affectedRows() > 0) {
+			return ['status' => 'SUCCESS', 'msg' => 'Successfully saved.', 'customerid' => $data['customerid']];
+		} else {
+			$error = $this->paccss->error();
+			return ['status' => 'ERROR', 'msg' => $error['message'], 'customerid' => $data['customerid']];
+
+		}		
+	}
+
+	public function getCharacterReference($customerID){
+		
+		$str = "SELECT customerid,reference1_name,reference1_relation,ref1_cp,ref1_provins,ref1_city,ref1_brgy,
+					reference2_name,reference2_relation,ref2_cp,ref2_provins,ref2_city,ref2_brgy,reference3_name,
+					reference3_relation,ref3_cp,ref3_provins,ref3_city,ref3_brgy
+				FROM customer_other_details
+				WHERE customerid = ?;
+			";
+		
+		$query = $paccss->query($str,[$customerID]);
+		
+		$result = $query->getRow();
+		
+		return $result;
+	}
+
+	public function saveFamilySize($customerID,$data){
+				
+		$builder = $this->paccss->table('customer_basic_profile');
+		$builder->select('customerid');
+		$builder->where('customerid', $customerID);
+		
+		$query = $builder->get();
+
+		if ($query->getNumRows() > 0) {
+			 
+			$builder->where('customerid', $customerID);
+			$builder->update($data);
+		}
+		return ['status' => 'SUCCESS', 'msg' => 'Successfully saved!', 'customerid' => $customerID];
+	}
+
+	public function saveCreditHistory($customerID,$data){
+				
+		$builder = $this->paccss->table('customer_basic_profile');
+		$builder->where('customerid', $customerID);
+		
+		$query = $builder->get();
+
+		if ($query->getNumRows() > 0) {
+			
+			$builder->where('customerid', $customerID);
+			$builder->update($data);
+			
+		}
+		return ['status' => 'SUCCESS', 'msg' => 'Successfully saved!', 'customerid' => $customerID];
+	}
+	
+	public function saveCustomerDocuments($customerID, $data) {
+		$builder = $this->paccss->table('customer_media_documents');
+
+		$builder->select('Id');
+		$builder->where('customerid', $customerID);
+		$builder->where('DocumentType', $data['DocumentType']);
+		
+		// If it's a PRIMARY_ID or SECONDARY_ID, match by IdentityCardType as well
+		if ($data['DocumentType'] == 'PRIMARY_ID' || $data['DocumentType'] == 'SECONDARY_ID') {
+			$builder->where('IdentityCardType', $data['IdentityCardType']);
+		}
+
+		$query = $builder->get();
+
+		// If the document already exists, perform an update
+		if ($query->getNumRows() > 0) {
+			$record = $query->getRow();
+			$id = $record->Id;
+
+			$builder->where('Id', $id);
+			$builder->update($data);
+			
+			if ($data['DocumentType'] == 'PRIMARY_ID' || $data['DocumentType'] == 'SECONDARY_ID') {
+				$this->saveCustomerProfileChecker($customerID,'ID');
+				$this->paccss->query("UPDATE CustomerProfilePicture SET IDStorage = 'DISK' WHERE CustomerID = ?", [$customerID]);	
+			}
+						
+		} else {
+			$builder->insert($data);
+
+			if ($data['DocumentType'] == 'PRIMARY_ID' || $data['DocumentType'] == 'SECONDARY_ID') {
+				$this->saveCustomerProfileChecker($customerID,'ID');
+				$this->paccss->query("UPDATE CustomerProfilePicture SET IDStorage = 'DISK' WHERE CustomerID = ?", [$customerID]);	
+			}			
+		}
+
+		return ['status' => 'SUCCESS', 'customerid' => $customerID];
+	}
+
+	public function saveCustomerProfilePicture($customerID, $profilePic) {
+		$builder = $this->paccss->table('CustomerProfilePicture');
+
+		$builder->select('profileId');
+		$builder->where('CustomerId', $customerID);
+		
+		$query = $builder->get();
+
+		if ($query->getNumRows() > 0) {
+			$record = $query->getRow();
+			$id = $record->profileId;
+
+			$builder->where('profileId', $id);
+			$builder->update(['ProfilePic' => $profilePic]);
+			
+			$this->saveCustomerProfileChecker($customerID,'PICTURE');
+			
+		} else {
+			$builder->insert(['CustomerId' => $customerID, 'ProfilePic' => $profilePic]);
+			$this->saveCustomerProfileChecker($customerID,'PICTURE');
+		}
+
+		return ['status' => 'SUCCESS', 'customerid' => $customerID];
+	}
+
+	public function saveCustomerProfileChecker($customerID,$docType) {
+		$builder = $this->paccss->table('CustomerProfilePicture_Checker');
+
+		$builder->select('CustomerId');
+		$builder->where('CustomerId', $customerID);
+		
+		$query = $builder->get();
+
+		if ($query->getNumRows() > 0) {
+			$record = $query->getRow();
+			$id = $record->CustomerId;
+
+			$builder->where('CustomerId', $id);
+			
+			if($docType == 'ID'){
+				
+				$data = ['IsIDUploaded' => 1];
+				
+			}else if($docType == 'PICTURE') {
+				$data = ['IsPictureUploaded' => 1];
+			}
+			$builder->update($data);
+		} else {
+			if($docType == 'ID'){
+				$data = ['CustomerId' => $customerID, 'IsIDUploaded' => 1];
+			}else if($docType == 'PICTURE') {
+				$data = ['CustomerId' => $customerID, 'IsPictureUploaded' => 1];
+			}
+
+			$builder->insert($data);
+		}
+
+		return ['status' => 'SUCCESS', 'customerid' => $customerID];
+	}
+	
+	public function saveCrmStage($customerID,$data){
+				
+		$builder = $this->paccss->table('customer_crm_stages');
+		$builder->select('RecID');
+		$builder->where('CustomerID', $customerID);
+		$builder->where('Action', 'CURRENT');
+		
+		$query = $builder->get();
+
+		if ($query->getNumRows() > 0) {
+			
+			$existingRecord = $query->getRow();
+			$recID = $existingRecord->RecID;
+			
+			$builder->where('RecID', $recID);
+			$builder->set('CreatedAt', 'GETDATE()', false);
+			$builder->update($data);
+			
+		}else{
+			$builder->set('CreatedAt', 'GETDATE()', false);
+			$builder->insert($data);
+		}
+		return ['status' => 'SUCCESS', 'CustomerID' => $customerID];
+	}	
+	
+	public function getCrmStage($mobile){
+				
+		$str = "SELECT CONCAT('onboarding/page',CASE WHEN Section >= 9 THEN 10 ELSE Section + 1 END)[page], 
+					ccs.customerID, ccs.leadCode,ccs.mobile,ccs.agent,'CURRENT' [action], 
+					CASE WHEN Section >= 9 THEN 10 ELSE Section + 1 END [section]
+				FROM customer_crm_stages ccs
+				INNER JOIN (
+					SELECT MAX(RecID)RecID, Mobile FROM customer_crm_stages WHERE Action != 'CURRENT'
+					GROUP BY Mobile
+				)ls ON ccs.RecID = LS.RecID
+				WHERE ccs.Mobile = ?";
+
+		$query = $this->paccss->query($str, [$mobile]);
+
+		if ($query) {
+			$row = $query->getRow();
+
+			return ['message' => 'success', 'data' => $row];
+			
+		} else {
+			return ['message' => 'error'];
+		}
+	}
+	
+	public function countFinancialRecord($customerId)
+	{
+		$str = "SELECT COUNT(F.fin_id)recordCount
+				FROM (
+					select fin_id from customer_financials where customerid = ?
+					union all
+					select sfin_id from customer_spouse_financials where customerid = ?
+				)F";
+
+
+			$query = $this->paccss->query($str, [$customerId,$customerId]);
+
+			// Check if the query returned any rows
+			if ($query && $query->getNumRows() > 0) {
+				$result = $query->getRow();
+				return $result->recordCount ?? 0; // Return recordCount if available, otherwise 0
+			}
+
+			// No rows found
+			return 0;
+	}
+
+	public function countProfilePic($customerId)
+	{
+		$str = "select count(1)recordCount from CustomerProfilePicture where customerid = ?";
+
+
+			$query = $this->paccss->query($str, [$customerId]);
+
+			// Check if the query returned any rows
+			if ($query && $query->getNumRows() > 0) {
+				$result = $query->getRow();
+				return $result->recordCount ?? 0; // Return recordCount if available, otherwise 0
+			}
+
+			// No rows found
+			return 0;
+	}
+
+	public function checkHouseholdSize($customerId)
+	{
+		$str = "select count(1)recordCount from customer_basic_profile where customerid = ? and household_size is not null";
+
+
+			$query = $this->paccss->query($str, [$customerId]);
+
+			// Check if the query returned any rows
+			if ($query && $query->getNumRows() > 0) {
+				$result = $query->getRow();
+				return $result->recordCount ?? 0; // Return recordCount if available, otherwise 0
+			}
+
+			// No rows found
+			return 0;
+	}
+
+	public function checkPresentAddress($customerId)
+	{
+		$str = "select count(1)recordCount from customer_place_kasalukuyan where customerid = ?";
+
+		$query = $this->paccss->query($str, [$customerId]);
+
+		// Check if the query returned any rows
+		if ($query && $query->getNumRows() > 0) {
+			$result = $query->getRow();
+			return $result->recordCount ?? 0; // Return recordCount if available, otherwise 0
+		}
+
+		// No rows found
+		return 0;
+	}	
+
+	public function checkPermanentAddress($customerId)
+	{
+		$str = "select count(1)recordCount from customer_place_other where customerid = ?";
+
+		$query = $this->paccss->query($str, [$customerId]);
+
+		// Check if the query returned any rows
+		if ($query && $query->getNumRows() > 0) {
+			$result = $query->getRow();
+			return $result->recordCount ?? 0; // Return recordCount if available, otherwise 0
+		}
+
+		// No rows found
+		return 0;
+	}	
+
+	public function checkCharacterReferences($customerId)
+	{
+		$str = "select count(1)recordCount from customer_other_details where customerid = ?";
+
+		$query = $this->paccss->query($str, [$customerId]);
+
+		// Check if the query returned any rows
+		if ($query && $query->getNumRows() > 0) {
+			$result = $query->getRow();
+			return $result->recordCount ?? 0; // Return recordCount if available, otherwise 0
+		}
+
+		// No rows found
+		return 0;
+	}	
+		
+}

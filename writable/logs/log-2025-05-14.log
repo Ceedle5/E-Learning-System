@@ -1,0 +1,1481 @@
+CRITICAL - 2025-05-14 01:04:45 --> Cannot use object of type stdClass as array
+in APPPATH\Views\FFE\asset\acceptance.php on line 137.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\acceptance_list.php(34): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 01:04:51 --> Cannot use object of type stdClass as array
+in APPPATH\Views\FFE\asset\acceptance.php on line 137.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\acceptance_list.php(34): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 01:06:14 --> Cannot use object of type stdClass as array
+in APPPATH\Views\FFE\asset\acceptance.php on line 139.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\acceptance_list.php(34): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 01:06:17 --> Cannot use object of type stdClass as array
+in APPPATH\Views\FFE\asset\acceptance.php on line 139.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\acceptance_list.php(34): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 01:07:00 --> Cannot use object of type stdClass as array
+in APPPATH\Views\FFE\asset\acceptance.php on line 141.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\acceptance_list.php(34): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 01:10:34 --> Undefined property: stdClass::$assigned_date
+in APPPATH\Views\FFE\asset\acceptance.php on line 139.
+ 1 APPPATH\Views\FFE\asset\acceptance.php(139): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\acceptance.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\acceptance_list.php(34): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 01:32:44 --> Undefined property: stdClass::$foaa_no
+in APPPATH\Views\FFE\asset\acceptance.php on line 137.
+ 1 APPPATH\Views\FFE\asset\acceptance.php(137): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\acceptance.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\acceptance_list.php(34): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 01:38:49 --> Cannot use object of type stdClass as array
+in APPPATH\Views\FFE\asset\acceptance.php on line 137.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\acceptance_list.php(34): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 01:42:35 --> Cannot use object of type stdClass as array
+in APPPATH\Views\FFE\asset\acceptance.php on line 139.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\acceptance_list.php(34): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 01:44:58 --> Cannot use object of type stdClass as array
+in APPPATH\Views\FFE\asset\acceptance.php on line 137.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\acceptance_list.php(34): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 01:47:11 --> Cannot use object of type stdClass as array
+in APPPATH\Views\FFE\asset\acceptance.php on line 137.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\acceptance_list.php(34): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 01:57:37 --> Cannot use object of type stdClass as array
+in APPPATH\Views\FFE\asset\acceptance.php on line 137.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\acceptance_list.php(34): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 02:03:35 --> Cannot use object of type stdClass as array
+in APPPATH\Views\FFE\asset\acceptance.php on line 137.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\acceptance_list.php(34): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 02:18:03 --> Undefined variable $acceptance_list
+in APPPATH\Views\FFE\asset\acceptance.php on line 137.
+ 1 APPPATH\Views\FFE\asset\acceptance.php(137): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\acceptance.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\acceptance_list.php(34): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 02:18:18 --> Undefined property: stdClass::$foaa_number
+in APPPATH\Views\FFE\asset\acceptance.php on line 139.
+ 1 APPPATH\Views\FFE\asset\acceptance.php(139): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\acceptance.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\acceptance_list.php(34): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 02:19:50 --> Call to undefined function core_datechange()
+in APPPATH\Views\FFE\asset\acceptance.php on line 139.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\acceptance_list.php(34): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 02:21:41 --> Undefined property: stdClass::$ffe_id
+in APPPATH\Views\FFE\asset\acceptance.php on line 145.
+ 1 APPPATH\Views\FFE\asset\acceptance.php(145): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\acceptance.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\acceptance_list.php(34): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 02:22:02 --> Undefined property: stdClass::$ffe_id
+in APPPATH\Views\FFE\asset\acceptance.php on line 145.
+ 1 APPPATH\Views\FFE\asset\acceptance.php(145): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\acceptance.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\acceptance_list.php(34): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 02:31:53 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near 'd'.
+CRITICAL - 2025-05-14 02:31:53 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near 'd'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\ListModel.php(119): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acceptance_list.php(33): App\Models\ListModel->asset_for_acceptance()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 02:34:26 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Must declare the scalar variable "@employee_id".
+CRITICAL - 2025-05-14 02:34:26 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Must declare the scalar variable "@employee_id".
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\ListModel.php(118): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acceptance_list.php(33): App\Models\ListModel->asset_for_acceptance()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 02:34:48 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near 'd'.
+CRITICAL - 2025-05-14 02:34:48 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near 'd'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\ListModel.php(119): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acceptance_list.php(33): App\Models\ListModel->asset_for_acceptance()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 02:35:06 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'acquisition'.
+CRITICAL - 2025-05-14 02:35:06 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'acquisition'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\ListModel.php(119): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acceptance_list.php(33): App\Models\ListModel->asset_for_acceptance()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 02:37:13 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'acquisition'.
+CRITICAL - 2025-05-14 02:37:13 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'acquisition'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\ListModel.php(119): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acceptance_list.php(33): App\Models\ListModel->asset_for_acceptance()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 02:37:38 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'acquisition'.
+CRITICAL - 2025-05-14 02:37:38 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'acquisition'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\ListModel.php(119): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acceptance_list.php(33): App\Models\ListModel->asset_for_acceptance()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 02:38:12 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'acquisition'.
+CRITICAL - 2025-05-14 02:38:12 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'acquisition'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\ListModel.php(114): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acceptance_list.php(33): App\Models\ListModel->asset_for_acceptance()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 02:38:19 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'acquisition'.
+CRITICAL - 2025-05-14 02:38:19 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'acquisition'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\ListModel.php(114): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acceptance_list.php(33): App\Models\ListModel->asset_for_acceptance()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 02:48:25 --> Undefined variable $rrm_list
+in APPPATH\Views\my_asset\rrm_home.php on line 90.
+ 1 APPPATH\Views\my_asset\rrm_home.php(90): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\my_asset\\rrm_home.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_rrm.php(32): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_rrm->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 02:54:36 --> Call to a member function get_query() on null
+in APPPATH\Models\RRMmodel.php on line 62.
+ 1 APPPATH\Controllers\FFE\my_rrm.php(34): App\Models\RRMmodel->myrrm_list()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_rrm->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 02:55:36 --> Call to a member function query() on null
+in APPPATH\Models\RRMmodel.php on line 62.
+ 1 APPPATH\Controllers\FFE\my_rrm.php(34): App\Models\RRMmodel->myrrm_list()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_rrm->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 02:57:44 --> Call to a member function query() on null
+in APPPATH\Models\RRMmodel.php on line 62.
+ 1 APPPATH\Controllers\FFE\my_rrm.php(34): App\Models\RRMmodel->myrrm_list()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_rrm->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 02:59:26 --> Invalid file: "FFE/asset/rrm_home.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_rrm.php(40): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_rrm->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:00:55 --> Invalid file: "FFE/my_asset/rrm_home.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_rrm.php(40): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_rrm->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:01:15 --> Invalid file: "ffe/my_asset/rrm_home.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_rrm.php(40): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_rrm->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:02:25 --> Invalid file: "ffe/my_asset/rrm_home.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_rrm.php(40): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_rrm->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:03:25 --> Cannot use object of type stdClass as array
+in APPPATH\Views\my_asset\rrm_home.php on line 93.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\my_rrm.php(40): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_rrm->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:06:46 --> Undefined property: stdClass::$rrm_no
+in APPPATH\Views\my_asset\rrm_home.php on line 93.
+ 1 APPPATH\Views\my_asset\rrm_home.php(93): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\my_asset\\rrm_home.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_rrm.php(40): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_rrm->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:21:51 --> Call to undefined method App\Models\AssetModel::getFfeDataByEmployee
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(43): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:22:32 --> Call to undefined method App\Models\AssetModel::myacquire_list
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(43): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:22:35 --> Call to undefined method App\Models\AssetModel::myacquire_list
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(43): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:23:21 --> Call to undefined method App\Models\AssetModel::myacquire_list
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(43): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:23:23 --> Call to undefined method App\Models\AssetModel::myacquire_list
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(43): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:28:30 --> Call to a member function get_query() on null
+in APPPATH\Models\AcquireModel.php on line 56.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(43): App\Models\AcquireModel->myacquire_list()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:41:31 --> Call to undefined method App\Models\AcquireModel::getPurposes
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\acquire_form.php(85): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getPurposes()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:41:32 --> Call to undefined method App\Models\AcquireModel::searchBranches
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\acquire_form.php(57): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getBranches()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:41:32 --> Call to undefined method App\Models\AcquireModel::getTypes
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\acquire_form.php(65): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getTypes()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:42:52 --> Call to undefined method App\Models\AcquireModel::searchBranches
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\acquire_form.php(57): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getBranches()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:42:52 --> Call to undefined method App\Models\AcquireModel::getTypes
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\acquire_form.php(65): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getTypes()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:42:53 --> Call to undefined method App\Models\AcquireModel::getPurposes
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\acquire_form.php(85): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getPurposes()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:55:37 --> Call to a member function request_list() on null
+in APPPATH\Controllers\FFE\acquire_form.php on line 36.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:56:04 --> Call to a member function request_list() on null
+in APPPATH\Controllers\FFE\acquire_form.php on line 36.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:56:29 --> Call to a member function request_list() on null
+in APPPATH\Controllers\FFE\acquire_form.php on line 36.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:58:07 --> Call to a member function myacquire_list() on null
+in APPPATH\Controllers\FFE\acquire_form.php on line 36.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:58:48 --> Call to a member function myacquire_list() on null
+in APPPATH\Controllers\FFE\acquire_form.php on line 36.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 03:59:38 --> Call to a member function myacquire_list() on null
+in APPPATH\Controllers\FFE\acquire_form.php on line 36.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 04:00:12 --> Call to a member function myacquire_list() on null
+in APPPATH\Controllers\FFE\acquire_form.php on line 36.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 04:00:14 --> Call to a member function myacquire_list() on null
+in APPPATH\Controllers\FFE\acquire_form.php on line 36.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 04:00:14 --> Call to a member function myacquire_list() on null
+in APPPATH\Controllers\FFE\acquire_form.php on line 36.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 04:00:15 --> Call to a member function myacquire_list() on null
+in APPPATH\Controllers\FFE\acquire_form.php on line 36.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 04:00:51 --> Call to a member function request_list() on null
+in APPPATH\Controllers\FFE\acquire_form.php on line 36.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 04:04:18 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'cffcFFE.dbo.tblacquire_masterfile'.
+CRITICAL - 2025-05-14 04:04:18 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'cffcFFE.dbo.tblacquire_masterfile'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\AcquireModel.php(99): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(37): App\Models\AcquireModel->request_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 04:04:41 --> Undefined variable $acquire_list
+in APPPATH\Views\my_asset\acquire_home.php on line 49.
+ 1 APPPATH\Views\my_asset\acquire_home.php(49): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\my_asset\\acquire_home.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(43): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 04:06:36 --> Undefined variable $acquire_list
+in APPPATH\Views\my_asset\acquire_home.php on line 49.
+ 1 APPPATH\Views\my_asset\acquire_home.php(49): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\my_asset\\acquire_home.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(43): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 04:10:17 --> Call to undefined method App\Models\RRMmodel::countForApproved
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Dashboard.php(36): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 04:11:14 --> Call to undefined method App\Models\RRMmodel::getAssetsWithFallback
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(30): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 04:36:55 --> Call to undefined method App\Models\RRMmodel::getAssetsWithFallback
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(30): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 04:37:23 --> Call to undefined method App\Models\RRMmodel::getAssetsWithFallback
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(30): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 04:40:44 --> Call to undefined method App\Models\RRMmodel::getFfeDataByEmployee
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(35): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 04:42:32 --> Call to a member function get_query() on null
+in APPPATH\Models\RRMmodel.php on line 101.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(35): App\Models\RRMmodel->request_list()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 04:48:15 --> Call to a member function get_query() on null
+in APPPATH\Models\RRMmodel.php on line 101.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(35): App\Models\RRMmodel->request_list()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 04:48:17 --> Call to a member function get_query() on null
+in APPPATH\Models\RRMmodel.php on line 101.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(35): App\Models\RRMmodel->request_list()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 04:49:02 --> Call to a member function get_query() on null
+in APPPATH\Models\RRMmodel.php on line 101.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(35): App\Models\RRMmodel->request_list()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 04:49:04 --> Call to a member function get_query() on null
+in APPPATH\Models\RRMmodel.php on line 101.
+ 1 APPPATH\Controllers\FFE\rrm_list.php(35): App\Models\RRMmodel->request_list()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 04:49:31 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'cffcFFE.dbo.tblrrm_masterfile'.
+CRITICAL - 2025-05-14 04:49:31 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'cffcFFE.dbo.tblrrm_masterfile'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\RRMmodel.php(101): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\rrm_list.php(35): App\Models\RRMmodel->request_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 04:49:50 --> Cannot use object of type stdClass as array
+in APPPATH\Views\FFE\list.php on line 137.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\rrm_list.php(41): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 04:51:12 --> Cannot use object of type stdClass as array
+in APPPATH\Views\FFE\list.php on line 138.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\rrm_list.php(41): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 04:52:20 --> Cannot use object of type stdClass as array
+in APPPATH\Views\FFE\list.php on line 145.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\rrm_list.php(41): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_list->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 05:01:02 --> Undefined property: App\Controllers\FFE\Approval::$listModel
+in APPPATH\Controllers\FFE\Approval.php on line 32.
+ 1 APPPATH\Controllers\FFE\Approval.php(32): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Approval->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 05:12:00 --> mysqli_sql_exception: Unknown database 'dbo' in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\app\Models\ApprovalModel.php(29): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Controllers\FFE\Approval.php(34): App\Models\ApprovalModel->forapproval_list()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\Approval->index()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#8 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-05-14 05:12:00 --> Unknown database 'dbo'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\ApprovalModel.php(29): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\FFE\Approval.php(34): App\Models\ApprovalModel->forapproval_list()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Approval->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 05:13:40 --> mysqli_sql_exception: Unknown database 'dbo' in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\app\Models\ApprovalModel.php(29): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Controllers\FFE\Approval.php(34): App\Models\ApprovalModel->forapproval_list()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\Approval->index()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#8 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-05-14 05:13:40 --> Unknown database 'dbo'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\ApprovalModel.php(29): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\FFE\Approval.php(34): App\Models\ApprovalModel->forapproval_list()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Approval->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 05:13:41 --> mysqli_sql_exception: Unknown database 'dbo' in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\app\Models\ApprovalModel.php(29): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Controllers\FFE\Approval.php(34): App\Models\ApprovalModel->forapproval_list()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\Approval->index()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#8 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-05-14 05:13:41 --> Unknown database 'dbo'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\ApprovalModel.php(29): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\FFE\Approval.php(34): App\Models\ApprovalModel->forapproval_list()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Approval->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 05:15:02 --> mysqli_sql_exception: Unknown database 'dbo' in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\app\Models\ApprovalModel.php(29): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Controllers\FFE\Approval.php(34): App\Models\ApprovalModel->forapproval_list()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\Approval->index()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#8 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-05-14 05:15:02 --> Unknown database 'dbo'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\ApprovalModel.php(29): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\FFE\Approval.php(34): App\Models\ApprovalModel->forapproval_list()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Approval->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 05:49:45 --> Undefined variable $request_rrm
+in APPPATH\Views\FFE\summary\rrm_list.php on line 31.
+ 1 APPPATH\Views\FFE\summary\rrm_list.php(31): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_approval.php(54): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approval->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 05:53:42 --> Call to undefined method App\Models\ListModel::approval_list
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\rrm_approval.php(48): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approval->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 05:54:16 --> Call to undefined method App\Models\ListModel::approval_list
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\rrm_approval.php(48): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approval->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 05:54:18 --> Call to undefined method App\Models\ListModel::approval_list
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\rrm_approval.php(48): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approval->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 05:56:50 --> Call to undefined method App\Models\RRMmodel::countForApproved
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Dashboard.php(36): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 05:57:02 --> Undefined property: App\Controllers\FFE\rrm_approval::$rrmModel
+in APPPATH\Controllers\FFE\rrm_approval.php on line 48.
+ 1 APPPATH\Controllers\FFE\rrm_approval.php(48): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approval->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 06:05:09 --> Undefined property: App\Controllers\FFE\approval_list::$rrmModel
+in APPPATH\Controllers\FFE\approval_list.php on line 38.
+ 1 APPPATH\Controllers\FFE\approval_list.php(38): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 06:12:25 --> Call to undefined method App\Models\RRMmodel::countForApproved
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Dashboard.php(36): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 06:13:19 --> Call to undefined method App\Models\RRMmodel::countForApproved
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Dashboard.php(36): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 06:32:56 --> Too few arguments to function App\Models\AcceptanceModel::countForApproval(), 0 passed in C:\Users\DEALERSHIP_2\app\Controllers\Dashboard.php on line 32 and exactly 1 expected
+in APPPATH\Models\AcceptanceModel.php on line 48.
+ 1 APPPATH\Controllers\Dashboard.php(32): App\Models\AcceptanceModel->countForApproval()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 06:33:21 --> Too few arguments to function App\Models\AcceptanceModel::countForApproval(), 0 passed in C:\Users\DEALERSHIP_2\app\Controllers\Dashboard.php on line 32 and exactly 1 expected
+in APPPATH\Models\AcceptanceModel.php on line 48.
+ 1 APPPATH\Controllers\Dashboard.php(32): App\Models\AcceptanceModel->countForApproval()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 06:33:41 --> Too few arguments to function App\Models\AcceptanceModel::countForApproval(), 0 passed in C:\Users\DEALERSHIP_2\app\Controllers\Dashboard.php on line 32 and exactly 1 expected
+in APPPATH\Models\AcceptanceModel.php on line 48.
+ 1 APPPATH\Controllers\Dashboard.php(32): App\Models\AcceptanceModel->countForApproval()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 06:44:34 --> Array to string conversion
+in APPPATH\Views\dashboard_view.php on line 62.
+ 1 APPPATH\Views\dashboard_view.php(62): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\dashboard_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\Dashboard.php(62): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 07:01:19 --> Call to undefined method App\Models\AcceptanceModel::countForAcceptance
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Dashboard.php(40): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 07:06:38 --> Undefined variable $employee_id
+in APPPATH\Controllers\Dashboard.php on line 41.
+ 1 APPPATH\Controllers\Dashboard.php(41): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 07:34:27 --> Call to undefined method App\Models\AcceptanceModel::countForAcceptance
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Dashboard.php(41): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 07:35:12 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+CRITICAL - 2025-05-14 07:35:12 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\AcceptanceModel.php(95): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\Dashboard.php(41): App\Models\AcceptanceModel->countForAcceptance()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 07:35:51 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+CRITICAL - 2025-05-14 07:35:51 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\AcceptanceModel.php(94): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\Dashboard.php(41): App\Models\AcceptanceModel->countForAcceptance()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 07:36:53 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+CRITICAL - 2025-05-14 07:36:53 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near ':'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\AcceptanceModel.php(94): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\Dashboard.php(41): App\Models\AcceptanceModel->countForAcceptance()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 07:44:29 --> Call to undefined method App\Models\AcceptanceModel::countForApproval
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Dashboard.php(41): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 07:48:46 --> Undefined variable $foa_for_acceptance_count
+in APPPATH\Controllers\Dashboard.php on line 56.
+ 1 APPPATH\Controllers\Dashboard.php(56): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 07:52:06 --> Call to undefined method App\Models\AcceptanceModel::countForApproval
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Dashboard.php(36): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 07:55:30 --> Undefined variable $foa_for_approval_count
+in APPPATH\Views\dashboard_view.php on line 62.
+ 1 APPPATH\Views\dashboard_view.php(62): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\dashboard_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\Dashboard.php(52): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 07:56:13 --> Undefined variable $foa_for_approval_count
+in APPPATH\Views\dashboard_view.php on line 62.
+ 1 APPPATH\Views\dashboard_view.php(62): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\dashboard_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\Dashboard.php(51): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 07:56:15 --> Undefined variable $foa_for_approval_count
+in APPPATH\Views\dashboard_view.php on line 62.
+ 1 APPPATH\Views\dashboard_view.php(62): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\dashboard_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\Dashboard.php(51): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 07:58:50 --> Undefined variable $foa_approved_count
+in APPPATH\Views\dashboard_view.php on line 83.
+ 1 APPPATH\Views\dashboard_view.php(83): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\dashboard_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\Dashboard.php(52): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 08:00:07 --> Cannot redeclare App\Models\AcceptanceModel::countForApproved()
+in APPPATH\Models\AcceptanceModel.php on line 83.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-14 08:01:53 --> Call to undefined method App\Models\AcceptanceModel::getApprovalsCount
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Dashboard.php(36): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 08:02:26 --> Call to undefined method App\Models\AcceptanceModel::getApprovalsCount
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Dashboard.php(36): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 08:02:43 --> Call to undefined method App\Models\AcceptanceModel::getApprovalsCount
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Dashboard.php(36): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:17:00 --> Invalid file: "ffe/my_asset/rrm_details.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_rrm.php(54): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_rrm->rrm_details()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:17:20 --> Invalid file: "ffe/my_asset/rrm_details.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_rrm.php(54): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_rrm->rrm_details()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:17:38 --> Invalid file: "ffe/my_asset/rrm_details.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_rrm.php(54): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_rrm->rrm_details()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:20:30 --> Invalid file: "ffe/my_asset/rrm_details.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_rrm.php(54): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_rrm->rrm_details()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:20:32 --> Invalid file: "ffe/my_asset/rrm_details.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_rrm.php(54): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_rrm->rrm_details()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:21:53 --> Invalid file: "ffe/my_asset/rrm_details.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_rrm.php(54): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_rrm->rrm_details()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:21:55 --> Invalid file: "ffe/my_asset/rrm_details.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\FFE\my_rrm.php(54): view()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_rrm->rrm_details()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:21:59 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 32.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(32): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(288): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->rrm_details()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:29:40 --> Undefined property: App\Controllers\FFE\my_assets::$rm
+in APPPATH\Controllers\FFE\my_assets.php on line 52.
+ 1 APPPATH\Controllers\FFE\my_assets.php(52): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:34:40 --> Call to undefined method App\Models\UsersModel::get_users_info
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(57): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:38:08 --> Call to undefined method App\Models\UsersModel::get_users_info
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(57): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:38:10 --> Call to undefined method App\Models\UsersModel::get_users_info
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(57): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:50:29 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(293): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(64): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:52:26 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(297): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(64): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:52:28 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(297): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(64): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:52:31 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(297): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(64): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:53:12 --> Call to undefined method App\Models\UsersModel::getFirstRow
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Models\UsersModel.php(297): CodeIgniter\Model->__call()
+ 2 APPPATH\Controllers\FFE\my_assets.php(64): App\Models\UsersModel->getUserById()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:53:20 --> Call to undefined method App\Models\UsersModel::getFirstRow
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Models\UsersModel.php(297): CodeIgniter\Model->__call()
+ 2 APPPATH\Controllers\FFE\my_assets.php(64): App\Models\UsersModel->getUserById()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:54:13 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(297): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(64): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:54:23 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(297): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(64): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:54:30 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(297): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(64): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:56:17 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(294): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(64): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:59:59 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(294): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(64): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:00:06 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(294): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(64): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:01:33 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(294): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(64): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:04:41 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(294): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(64): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:04:49 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(294): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(64): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:06:58 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(305): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(70): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:08:18 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(304): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(70): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:08:39 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(304): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(70): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:10:36 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(306): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(70): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:14:39 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(304): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(70): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:14:41 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(304): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(70): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:14:41 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(304): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(70): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:16:19 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(304): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(70): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:16:21 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(304): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(70): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:16:21 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(304): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(70): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:16:23 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(304): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(70): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:16:33 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(304): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(70): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:22:25 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 32.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(32): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(288): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->rrm_details()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:22:29 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(309): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(70): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:22:35 --> Undefined variable $info
+in APPPATH\Views\FFE\summary\rrm_details.php on line 32.
+ 1 APPPATH\Views\FFE\summary\rrm_details.php(32): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\summary\\rrm_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\Summary.php(288): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Summary->rrm_details()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:22:46 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(309): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(70): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:25:32 --> Call to undefined method App\Models\AssetModel::details
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(90): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:27:03 --> Call to undefined method App\Models\AssetModel::details
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(90): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:27:50 --> Call to undefined method App\Models\AssetModel::details
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(90): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:27:51 --> Call to undefined method App\Models\AssetModel::details
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(90): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:27:51 --> Call to undefined method App\Models\AssetModel::details
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(90): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:28:27 --> Call to undefined method App\Models\AssetModel::details
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(90): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:29:19 --> Call to undefined method App\Models\AssetModel::details
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(90): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:31:04 --> Call to undefined method App\Models\AssetModel::details
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(90): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:33:50 --> Call to undefined method App\Models\AssetModel::details
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(90): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:34:26 --> CodeIgniter\Database\BaseResult::getFirstRow(): Argument #1 ($type) must be of type string, null given, called in C:\Users\DEALERSHIP_2\system\Model.php on line 268
+in SYSTEMPATH\Database\BaseResult.php on line 389.
+ 1 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseResult->getFirstRow()
+ 2 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 3 APPPATH\Models\UsersModel.php(293): CodeIgniter\BaseModel->first()
+ 4 APPPATH\Controllers\FFE\my_assets.php(70): App\Models\UsersModel->getUserById()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->myasset_details()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

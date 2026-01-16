@@ -1,0 +1,212 @@
+CRITICAL - 2025-08-29 09:16:21 --> Undefined variable $totalTime
+in SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php on line 40.
+ 1 SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar.php(511): include('C:\\Users\\DEALERSHIP_2\\system\\Debug\\Toolbar\\Views\\toolbar.tpl.php')
+ 3 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 4 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 5 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 6 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-29 09:42:17 --> Undefined property: stdClass::$id
+in APPPATH\Controllers\FFE\AssetRegister.php on line 81.
+ 1 APPPATH\Controllers\FFE\AssetRegister.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 [internal function]: App\Controllers\FFE\AssetRegister->App\Controllers\FFE\{closure}()
+ 3 APPPATH\Controllers\FFE\AssetRegister.php(80): array_map()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(160): App\Controllers\FFE\AssetRegister->mapDropdown()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->getBranch()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-29 09:43:06 --> Undefined variable $totalTime
+in SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php on line 40.
+ 1 SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar.php(511): include('C:\\Users\\DEALERSHIP_2\\system\\Debug\\Toolbar\\Views\\toolbar.tpl.php')
+ 3 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 4 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 5 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 6 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-29 09:43:07 --> Undefined property: stdClass::$id
+in APPPATH\Controllers\FFE\AssetRegister.php on line 81.
+ 1 APPPATH\Controllers\FFE\AssetRegister.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 [internal function]: App\Controllers\FFE\AssetRegister->App\Controllers\FFE\{closure}()
+ 3 APPPATH\Controllers\FFE\AssetRegister.php(80): array_map()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(160): App\Controllers\FFE\AssetRegister->mapDropdown()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->getBranch()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-29 09:56:24 --> fwrite(): Write of 34 bytes failed with errno=28 No space left on device
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 203.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(203): fwrite()
+ 3 [internal function]: CodeIgniter\Session\Handlers\FileHandler->write()
+ 4 [internal function]: session_write_close()
+CRITICAL - 2025-08-29 09:56:26 --> fwrite(): Write of 34 bytes failed with errno=28 No space left on device
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 203.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(203): fwrite()
+ 3 [internal function]: CodeIgniter\Session\Handlers\FileHandler->write()
+ 4 [internal function]: session_write_close()
+CRITICAL - 2025-08-29 09:56:43 --> Undefined variable $totalTime
+in SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php on line 40.
+ 1 SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar.php(511): include('C:\\Users\\DEALERSHIP_2\\system\\Debug\\Toolbar\\Views\\toolbar.tpl.php')
+ 3 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 4 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 5 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 6 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-29 09:57:16 --> Undefined property: stdClass::$id
+in APPPATH\Controllers\FFE\AssetRegister.php on line 81.
+ 1 APPPATH\Controllers\FFE\AssetRegister.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 [internal function]: App\Controllers\FFE\AssetRegister->App\Controllers\FFE\{closure}()
+ 3 APPPATH\Controllers\FFE\AssetRegister.php(80): array_map()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(160): App\Controllers\FFE\AssetRegister->mapDropdown()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->getBranch()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-29 09:57:57 --> SubmitDetails Error: Undefined array key "mode_acquisition"
+ERROR - 2025-08-29 09:57:58 --> SubmitDetails Error: Undefined array key "mode_acquisition"
+ERROR - 2025-08-29 09:58:41 --> SubmitDetails Error: Undefined array key "acquisition_date"
+ERROR - 2025-08-29 09:59:17 --> SubmitDetails Error: Undefined array key "acquisition_date"
+CRITICAL - 2025-08-29 10:01:46 --> fwrite(): Write of 5737 bytes failed with errno=28 No space left on device
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 203.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(203): fwrite()
+ 3 [internal function]: CodeIgniter\Session\Handlers\FileHandler->write()
+ 4 SYSTEMPATH\Session\Session.php(415): session_regenerate_id()
+ 5 SYSTEMPATH\Session\Session.php(259): CodeIgniter\Session\Session->regenerate()
+ 6 SYSTEMPATH\Config\Services.php(678): CodeIgniter\Session\Session->start()
+ 7 SYSTEMPATH\Config\BaseService.php(252): CodeIgniter\Config\Services::session()
+ 8 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\BaseService::__callStatic()
+ 9 SYSTEMPATH\Config\Services.php(645): CodeIgniter\Config\BaseService::getSharedInstance()
+10 SYSTEMPATH\Config\BaseService.php(252): CodeIgniter\Config\Services::session()
+11 SYSTEMPATH\Common.php(984): CodeIgniter\Config\BaseService::__callStatic()
+12 APPPATH\Filters\SessionCheck.php(13): session()
+13 SYSTEMPATH\Filters\Filters.php(173): App\Filters\SessionCheck->before()
+14 SYSTEMPATH\CodeIgniter.php(471): CodeIgniter\Filters\Filters->run()
+15 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+16 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-29 10:02:08 --> Undefined property: stdClass::$id
+in APPPATH\Controllers\FFE\AssetRegister.php on line 81.
+ 1 APPPATH\Controllers\FFE\AssetRegister.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 [internal function]: App\Controllers\FFE\AssetRegister->App\Controllers\FFE\{closure}()
+ 3 APPPATH\Controllers\FFE\AssetRegister.php(80): array_map()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(160): App\Controllers\FFE\AssetRegister->mapDropdown()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->getBranch()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-29 10:02:44 --> SubmitDetails Error: Undefined array key "useful_life"
+ERROR - 2025-08-29 10:03:15 --> SubmitDetails Error: Undefined array key "salvage_value"
+ERROR - 2025-08-29 10:03:28 --> SubmitDetails Error: Undefined array key "monthly_depreciation"
+CRITICAL - 2025-08-29 10:17:46 --> Undefined property: stdClass::$id
+in APPPATH\Controllers\FFE\AssetRegister.php on line 81.
+ 1 APPPATH\Controllers\FFE\AssetRegister.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 [internal function]: App\Controllers\FFE\AssetRegister->App\Controllers\FFE\{closure}()
+ 3 APPPATH\Controllers\FFE\AssetRegister.php(80): array_map()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(160): App\Controllers\FFE\AssetRegister->mapDropdown()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->getBranch()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-29 10:18:09 --> Undefined property: stdClass::$id
+in APPPATH\Controllers\FFE\AssetRegister.php on line 81.
+ 1 APPPATH\Controllers\FFE\AssetRegister.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 [internal function]: App\Controllers\FFE\AssetRegister->App\Controllers\FFE\{closure}()
+ 3 APPPATH\Controllers\FFE\AssetRegister.php(80): array_map()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(160): App\Controllers\FFE\AssetRegister->mapDropdown()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->getBranch()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-29 14:17:58 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Unclosed quotation mark after the character string ' as positionName
+FROM "ffe"."dbo"."tblffe_masterfile" "a"
+LEFT JOIN "ffe"."dbo"."tblffe_type" "b" ON "a"."ffe_type" = "b"."id"
+INNER JOIN "ffe"."dbo"."tblpurpose" "c" ON "a"."purpose" = "c"."id"
+INNER JOIN "ffe"."dbo"."tblacquisition" "d" ON "a"."acquisition_type" = "d"."id"
+LEFT JOIN "ffe"."dbo"."tbllocation_type" "f" ON "a"."location_type" = "f"."id"
+LEFT JOIN "ffe"."dbo"."system_accounts" "g" ON "a"."supplier" = "g"."employee_id"
+LEFT JOIN "ffe"."dbo"."system_accounts" "h" ON "a"."requested_by" = "h"."employee_id"
+LEFT JOIN "ffe"."dbo"."system_branch" "j" ON
+CRITICAL - 2025-08-29 14:17:58 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Unclosed quotation mark after the character string ' as positionName
+FROM "ffe"."dbo"."tblffe_masterfile" "a"
+LEFT JOIN "ffe"."dbo"."tblffe_type" "b" ON "a"."ffe_type" = "b"."id"
+INNER JOIN "ffe"."dbo"."tblpurpose" "c" ON "a"."purpose" = "c"."id"
+INNER JOIN "ffe"."dbo"."tblacquisition" "d" ON "a"."acquisition_type" = "d"."id"
+LEFT JOIN "ffe"."dbo"."tbllocation_type" "f" ON "a"."location_type" = "f"."id"
+LEFT JOIN "ffe"."dbo"."system_accounts" "g" ON "a"."supplier" = "g"."employee_id"
+LEFT JOIN "ffe"."dbo"."system_accounts" "h" ON "a"."requested_by" = "h"."employee_id"
+LEFT JOIN "ffe"."dbo"."system_branch" "j" ON
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AssetModel.php(108): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\my_assets.php(500): App\Models\AssetModel->myasset_list()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generateMultipleQR()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-29 14:21:11 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'position_id'.
+CRITICAL - 2025-08-29 14:21:11 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'position_id'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AssetModel.php(108): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\my_assets.php(500): App\Models\AssetModel->myasset_list()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generateMultipleQR()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-29 14:22:11 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'position_id'.
+CRITICAL - 2025-08-29 14:22:11 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'position_id'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AssetModel.php(108): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\my_assets.php(500): App\Models\AssetModel->myasset_list()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generateMultipleQR()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-29 14:25:28 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'pos_id'.
+CRITICAL - 2025-08-29 14:25:28 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'pos_id'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AssetModel.php(108): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\my_assets.php(500): App\Models\AssetModel->myasset_list()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generateMultipleQR()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-29 14:26:31 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'position_id'.
+CRITICAL - 2025-08-29 14:26:31 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'position_id'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AssetModel.php(108): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\my_assets.php(500): App\Models\AssetModel->myasset_list()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generateMultipleQR()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-29 14:41:12 --> Maximum execution time of 300 seconds exceeded
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 134.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-08-29 14:41:12 --> PHP Request Shutdown: Cannot call session save handler in a recursive manner
+in Unknown on line 0.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+CRITICAL - 2025-08-29 14:41:12 --> Maximum execution time of 300 seconds exceeded
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 134.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-08-29 14:41:12 --> PHP Request Shutdown: Cannot call session save handler in a recursive manner
+in Unknown on line 0.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()

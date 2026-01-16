@@ -1,0 +1,41 @@
+ERROR - 2025-10-14 15:11:02 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'tin'.
+ERROR - 2025-10-14 15:11:02 --> [VendorModel::saveForm] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'tin'.
+ERROR - 2025-10-14 15:12:24 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'email'.
+ERROR - 2025-10-14 15:12:24 --> [VendorModel::saveForm] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'email'.
+ERROR - 2025-10-14 15:13:14 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting date and/or time from character string.
+ERROR - 2025-10-14 15:13:14 --> [VendorModel::saveForm] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting date and/or time from character string.
+ERROR - 2025-10-14 15:42:47 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting date and/or time from character string.
+ERROR - 2025-10-14 15:42:47 --> [VendorModel::saveForm] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting date and/or time from character string.
+CRITICAL - 2025-10-14 17:33:27 --> syntax error, unexpected token "foreach", expecting "function"
+in APPPATH\Controllers\FFE\vaForm.php on line 146.
+ 1 SYSTEMPATH\Router\Router.php(510): CodeIgniter\Router\AutoRouter->getRoute()
+ 2 SYSTEMPATH\Router\Router.php(208): CodeIgniter\Router\Router->autoRoute()
+ 3 SYSTEMPATH\CodeIgniter.php(813): CodeIgniter\Router\Router->handle()
+ 4 SYSTEMPATH\CodeIgniter.php(447): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-14 17:38:12 --> syntax error, unexpected token "foreach", expecting "function"
+in APPPATH\Controllers\FFE\vaForm.php on line 146.
+ 1 SYSTEMPATH\Router\Router.php(510): CodeIgniter\Router\AutoRouter->getRoute()
+ 2 SYSTEMPATH\Router\Router.php(208): CodeIgniter\Router\Router->autoRoute()
+ 3 SYSTEMPATH\CodeIgniter.php(813): CodeIgniter\Router\Router->handle()
+ 4 SYSTEMPATH\CodeIgniter.php(447): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-14 17:38:17 --> syntax error, unexpected token "foreach", expecting "function"
+in APPPATH\Controllers\FFE\vaForm.php on line 146.
+ 1 SYSTEMPATH\Router\Router.php(510): CodeIgniter\Router\AutoRouter->getRoute()
+ 2 SYSTEMPATH\Router\Router.php(208): CodeIgniter\Router\Router->autoRoute()
+ 3 SYSTEMPATH\CodeIgniter.php(813): CodeIgniter\Router\Router->handle()
+ 4 SYSTEMPATH\CodeIgniter.php(447): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-14 17:38:20 --> syntax error, unexpected token "foreach", expecting "function"
+in APPPATH\Controllers\FFE\vaForm.php on line 146.
+ 1 SYSTEMPATH\Router\Router.php(510): CodeIgniter\Router\AutoRouter->getRoute()
+ 2 SYSTEMPATH\Router\Router.php(208): CodeIgniter\Router\Router->autoRoute()
+ 3 SYSTEMPATH\CodeIgniter.php(813): CodeIgniter\Router\Router->handle()
+ 4 SYSTEMPATH\CodeIgniter.php(447): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-14 18:51:34 --> [VendorModel::saveForm] Undefined array key "remarks"

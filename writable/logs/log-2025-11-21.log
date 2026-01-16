@@ -1,0 +1,769 @@
+ERROR - 2025-11-21 18:47:10 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.addr_province ORDER BY StateDesc' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(26): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(120): App\Models\OAS\OnboardingModel->get_province()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(46): App\Controllers\OAS\Onboarding->get_province()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:10 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.addr_province ORDER BY StateDesc' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(26): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(120): App\Models\OAS\OnboardingModel->get_province()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(46): App\Controllers\OAS\Onboarding->get_province()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:11 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.tblnationality
+                ORDER BY CASE WHEN nat_id = 'PH' THEN 1 ELSE 4 E' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(123): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(174): App\Models\OAS\OnboardingModel->get_nationality()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(56): App\Controllers\OAS\Onboarding->get_nationality()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:11 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.tblnationality
+                ORDER BY CASE WHEN nat_id = 'PH' THEN 1 ELSE 4 E' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(123): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(174): App\Models\OAS\OnboardingModel->get_nationality()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(56): App\Controllers\OAS\Onboarding->get_nationality()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:11 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.tblmarital_status ORDER BY mar_desc ASC' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(189): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(217): App\Models\OAS\OnboardingModel->get_civilstatus()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(66): App\Controllers\OAS\Onboarding->get_civilstatus()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:11 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.tblmarital_status ORDER BY mar_desc ASC' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(189): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(217): App\Models\OAS\OnboardingModel->get_civilstatus()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(66): App\Controllers\OAS\Onboarding->get_civilstatus()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:11 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'RESIDENTIAL_TYPE' and IsActive = 1 order by' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(51): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(160): App\Models\OAS\OnboardingModel->get_residential_type()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(52): App\Controllers\OAS\Onboarding->get_residential_type()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:11 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'RESIDENTIAL_TYPE' and IsActive = 1 order by' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(51): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(160): App\Models\OAS\OnboardingModel->get_residential_type()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(52): App\Controllers\OAS\Onboarding->get_residential_type()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:11 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'YEARS_OF_STAY' and IsActive = 1 order by So' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(60): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(167): App\Models\OAS\OnboardingModel->get_length_of_stay()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(54): App\Controllers\OAS\Onboarding->get_length_of_stay()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:11 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'YEARS_OF_STAY' and IsActive = 1 order by So' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(60): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(167): App\Models\OAS\OnboardingModel->get_length_of_stay()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(54): App\Controllers\OAS\Onboarding->get_length_of_stay()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:11 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.addr_province ORDER BY StateDesc' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(26): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(120): App\Models\OAS\OnboardingModel->get_province()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(46): App\Controllers\OAS\Onboarding->get_province()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:11 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.addr_province ORDER BY StateDesc' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(26): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(120): App\Models\OAS\OnboardingModel->get_province()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(46): App\Controllers\OAS\Onboarding->get_province()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:11 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.addr_province ORDER BY StateDesc' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(26): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(120): App\Models\OAS\OnboardingModel->get_province()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(46): App\Controllers\OAS\Onboarding->get_province()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:11 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.addr_province ORDER BY StateDesc' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(26): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(120): App\Models\OAS\OnboardingModel->get_province()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(46): App\Controllers\OAS\Onboarding->get_province()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:11 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.addr_province ORDER BY StateDesc' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(26): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(120): App\Models\OAS\OnboardingModel->get_province()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(46): App\Controllers\OAS\Onboarding->get_province()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:11 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.addr_province ORDER BY StateDesc' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(26): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(120): App\Models\OAS\OnboardingModel->get_province()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(46): App\Controllers\OAS\Onboarding->get_province()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:11 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.addr_province ORDER BY StateDesc' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(26): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(120): App\Models\OAS\OnboardingModel->get_province()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(46): App\Controllers\OAS\Onboarding->get_province()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:11 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.addr_province ORDER BY StateDesc' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(26): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(120): App\Models\OAS\OnboardingModel->get_province()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(46): App\Controllers\OAS\Onboarding->get_province()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:12 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.addr_province ORDER BY StateDesc' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(26): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(120): App\Models\OAS\OnboardingModel->get_province()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(46): App\Controllers\OAS\Onboarding->get_province()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:12 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.addr_province ORDER BY StateDesc' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(26): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(120): App\Models\OAS\OnboardingModel->get_province()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(46): App\Controllers\OAS\Onboarding->get_province()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:12 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'CHARACTER_REF_RELATION' and IsActive = 1 or' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(133): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(181): App\Models\OAS\OnboardingModel->get_relations()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(58): App\Controllers\OAS\Onboarding->get_relations()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:12 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'CHARACTER_REF_RELATION' and IsActive = 1 or' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(133): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(181): App\Models\OAS\OnboardingModel->get_relations()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(58): App\Controllers\OAS\Onboarding->get_relations()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:12 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'CHARACTER_REF_RELATION' and IsActive = 1 or' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(133): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(181): App\Models\OAS\OnboardingModel->get_relations()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(58): App\Controllers\OAS\Onboarding->get_relations()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:12 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'CHARACTER_REF_RELATION' and IsActive = 1 or' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(133): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(181): App\Models\OAS\OnboardingModel->get_relations()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(58): App\Controllers\OAS\Onboarding->get_relations()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:12 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'CHARACTER_REF_RELATION' and IsActive = 1 or' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(133): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(181): App\Models\OAS\OnboardingModel->get_relations()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(58): App\Controllers\OAS\Onboarding->get_relations()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:12 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'CHARACTER_REF_RELATION' and IsActive = 1 or' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(133): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(181): App\Models\OAS\OnboardingModel->get_relations()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(58): App\Controllers\OAS\Onboarding->get_relations()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:12 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.addr_province ORDER BY StateDesc' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(26): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(120): App\Models\OAS\OnboardingModel->get_province()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(46): App\Controllers\OAS\Onboarding->get_province()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:12 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.addr_province ORDER BY StateDesc' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(26): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(120): App\Models\OAS\OnboardingModel->get_province()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(46): App\Controllers\OAS\Onboarding->get_province()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:12 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.addr_province ORDER BY StateDesc' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(26): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(120): App\Models\OAS\OnboardingModel->get_province()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(46): App\Controllers\OAS\Onboarding->get_province()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:12 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.addr_province ORDER BY StateDesc' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(26): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(120): App\Models\OAS\OnboardingModel->get_province()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(46): App\Controllers\OAS\Onboarding->get_province()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:13 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.addr_province ORDER BY StateDesc' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(26): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(120): App\Models\OAS\OnboardingModel->get_province()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(46): App\Controllers\OAS\Onboarding->get_province()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:13 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.addr_province ORDER BY StateDesc' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(26): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(120): App\Models\OAS\OnboardingModel->get_province()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(46): App\Controllers\OAS\Onboarding->get_province()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:13 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'PURPOSE_OF_BUYING' and IsActive = 1 order b' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(69): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(253): App\Models\OAS\OnboardingModel->get_purpose_of_buying()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(94): App\Controllers\OAS\Onboarding->get_purpose_of_buying()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:13 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'PURPOSE_OF_BUYING' and IsActive = 1 order b' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(69): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(253): App\Models\OAS\OnboardingModel->get_purpose_of_buying()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(94): App\Controllers\OAS\Onboarding->get_purpose_of_buying()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:13 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'GAGAMIT_NG_MOTOR' and IsActive = 1 order by' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(78): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(260): App\Models\OAS\OnboardingModel->get_gagamit_ng_motor()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(96): App\Controllers\OAS\Onboarding->get_gagamit_ng_motor()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:13 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'GAGAMIT_NG_MOTOR' and IsActive = 1 order by' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(78): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(260): App\Models\OAS\OnboardingModel->get_gagamit_ng_motor()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(96): App\Controllers\OAS\Onboarding->get_gagamit_ng_motor()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:13 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'SOURCE_OF_DOWNPAYMENT' and IsActive = 1 ord' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(87): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(267): App\Models\OAS\OnboardingModel->get_source_of_downpayment()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(98): App\Controllers\OAS\Onboarding->get_source_of_downpayment()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:13 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'SOURCE_OF_DOWNPAYMENT' and IsActive = 1 ord' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(87): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(267): App\Models\OAS\OnboardingModel->get_source_of_downpayment()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(98): App\Controllers\OAS\Onboarding->get_source_of_downpayment()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:13 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'AFFILIATION' and IsActive = 1 order by Sort' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(96): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(246): App\Models\OAS\OnboardingModel->get_affiliation()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(92): App\Controllers\OAS\Onboarding->get_affiliation()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:13 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'AFFILIATION' and IsActive = 1 order by Sort' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(96): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(246): App\Models\OAS\OnboardingModel->get_affiliation()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(92): App\Controllers\OAS\Onboarding->get_affiliation()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:13 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'OTHER_DEALER' and IsActive = 1 order by Sor' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(114): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(224): App\Models\OAS\OnboardingModel->get_other_dealer()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(88): App\Controllers\OAS\Onboarding->get_other_dealer()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:13 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'OTHER_DEALER' and IsActive = 1 order by Sor' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(114): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(224): App\Models\OAS\OnboardingModel->get_other_dealer()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(88): App\Controllers\OAS\Onboarding->get_other_dealer()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:13 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'REASON_FOR_PASTDUE' and IsActive = 1 order ' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(105): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(239): App\Models\OAS\OnboardingModel->get_reason_for_pastdue()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(90): App\Controllers\OAS\Onboarding->get_reason_for_pastdue()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:13 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'REASON_FOR_PASTDUE' and IsActive = 1 order ' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(105): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(239): App\Models\OAS\OnboardingModel->get_reason_for_pastdue()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(90): App\Controllers\OAS\Onboarding->get_reason_for_pastdue()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:13 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.tblgovernmentID WHERE IdClass = 'Primary ID' ORDER BY govIdDesc' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(181): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(232): App\Models\OAS\OnboardingModel->get_valid_id()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(100): App\Controllers\OAS\Onboarding->get_valid_id()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:13 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.tblgovernmentID WHERE IdClass = 'Primary ID' ORDER BY govIdDesc' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(181): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(232): App\Models\OAS\OnboardingModel->get_valid_id()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(100): App\Controllers\OAS\Onboarding->get_valid_id()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:13 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.tblgovernmentID WHERE IdClass = 'Secondary ID' ORDER BY govIdDesc' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(181): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(232): App\Models\OAS\OnboardingModel->get_valid_id()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(100): App\Controllers\OAS\Onboarding->get_valid_id()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:13 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.tblgovernmentID WHERE IdClass = 'Secondary ID' ORDER BY govIdDesc' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(181): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(232): App\Models\OAS\OnboardingModel->get_valid_id()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(100): App\Controllers\OAS\Onboarding->get_valid_id()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:14 --> mysqli_sql_exception: Unknown database 'pacs_ropali_prod' in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(155): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(196): App\Models\OAS\OnboardingModel->get_income_source()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(60): App\Controllers\OAS\Onboarding->get_income_source()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:14 --> Unknown database 'pacs_ropali_prod'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(155): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(196): App\Models\OAS\OnboardingModel->get_income_source()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(60): App\Controllers\OAS\Onboarding->get_income_source()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:14 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'INCOME_FREQUENCY' and IsActive = 1 order by' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(164): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(203): App\Models\OAS\OnboardingModel->get_income_frequency()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(62): App\Controllers\OAS\Onboarding->get_income_frequency()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:14 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'INCOME_FREQUENCY' and IsActive = 1 order by' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(164): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(203): App\Models\OAS\OnboardingModel->get_income_frequency()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(62): App\Controllers\OAS\Onboarding->get_income_frequency()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:14 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'YEARS_IN_BUSINESS' and IsActive = 1 order b' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(173): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(210): App\Models\OAS\OnboardingModel->get_years_in_business()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(64): App\Controllers\OAS\Onboarding->get_years_in_business()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:14 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'YEARS_IN_BUSINESS' and IsActive = 1 order b' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(173): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(210): App\Models\OAS\OnboardingModel->get_years_in_business()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(64): App\Controllers\OAS\Onboarding->get_years_in_business()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:14 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'WORK_REFERENCE' and IsActive = 1 order by S' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(143): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(188): App\Models\OAS\OnboardingModel->get_work_relations()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(86): App\Controllers\OAS\Onboarding->get_work_relations()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:14 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'WORK_REFERENCE' and IsActive = 1 order by S' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(143): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(188): App\Models\OAS\OnboardingModel->get_work_relations()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(86): App\Controllers\OAS\Onboarding->get_work_relations()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:14 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'WORK_REFERENCE' and IsActive = 1 order by S' at line 1 in C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\DEALERSHIP_2\app\Models\OAS\OnboardingModel.php(143): CodeIgniter\Database\BaseConnection->query()
+#4 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(188): App\Models\OAS\OnboardingModel->get_work_relations()
+#5 C:\DEALERSHIP_2\app\Controllers\OAS\Onboarding.php(86): App\Controllers\OAS\Onboarding->get_work_relations()
+#6 C:\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+#7 C:\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-11-21 18:47:14 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.GenericValues 
+			WHERE Category = 'WORK_REFERENCE' and IsActive = 1 order by S' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH\Models\OAS\OnboardingModel.php(143): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\OAS\Onboarding.php(188): App\Models\OAS\OnboardingModel->get_work_relations()
+ 6 APPPATH\Controllers\OAS\Onboarding.php(86): App\Controllers\OAS\Onboarding->get_work_relations()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\Onboarding->actions()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-11-21 18:47:15 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The server principal "diopet" is not able to access the database "BAMS_PROD" under the current security context.
+CRITICAL - 2025-11-21 18:47:15 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The server principal "diopet" is not able to access the database "BAMS_PROD" under the current security context.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\OAS\UnitModel.php(89): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\OAS\UnitDetails.php(83): App\Models\OAS\UnitModel->getBranches()
+ 5 APPPATH\Controllers\OAS\UnitDetails.php(43): App\Controllers\OAS\UnitDetails->getBranches()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\OAS\UnitDetails->actions()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

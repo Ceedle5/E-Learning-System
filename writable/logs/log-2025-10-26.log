@@ -1,0 +1,11 @@
+ERROR - 2025-10-26 20:39:39 --> No requestor found for VAF-2025-000000006
+ERROR - 2025-10-26 20:42:52 --> No requestor found for VAF-2025-000000007
+ERROR - 2025-10-26 20:52:37 --> No requestor found for VAF-2025-000000007
+ERROR - 2025-10-26 20:53:50 --> No requestor found for VAF-2025-000000007
+CRITICAL - 2025-10-26 21:43:43 --> Call to a member function table() on null
+in APPPATH\Models\VendorModel.php on line 354.
+ 1 APPPATH\Controllers\FFE\vaApproval.php(130): App\Models\VendorModel->getVendorByTransaction()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\vaApproval->submitApproval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

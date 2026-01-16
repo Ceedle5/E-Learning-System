@@ -1,0 +1,31 @@
+CRITICAL - 2025-03-05 03:59:19 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Settings\Datasets.php on line 59.
+ 1 APPPATH\Controllers\Settings\Datasets.php(59): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Settings\Datasets->dropdown()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-05 05:22:38 --> Undefined property: App\Controllers\lto\PNPC_Receipt::$table
+in APPPATH\Controllers\lto\PNPC_Receipt.php on line 50.
+ 1 APPPATH\Controllers\lto\PNPC_Receipt.php(50): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Controllers\lto\PNPC_Receipt.php(43): App\Controllers\lto\PNPC_Receipt->insertOrUpdate()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-05 05:27:10 --> Undefined property: App\Controllers\lto\PNPC_Receipt::$table
+in APPPATH\Controllers\lto\PNPC_Receipt.php on line 50.
+ 1 APPPATH\Controllers\lto\PNPC_Receipt.php(50): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Controllers\lto\PNPC_Receipt.php(43): App\Controllers\lto\PNPC_Receipt->insertOrUpdate()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-05 05:56:29 --> Undefined property: App\Controllers\lto\PNPC_Receipt::$table
+in APPPATH\Controllers\lto\PNPC_Receipt.php on line 50.
+ 1 APPPATH\Controllers\lto\PNPC_Receipt.php(50): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Controllers\lto\PNPC_Receipt.php(43): App\Controllers\lto\PNPC_Receipt->insertOrUpdate()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

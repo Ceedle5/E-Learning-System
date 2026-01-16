@@ -1,0 +1,653 @@
+/* Form container and input field styling */
+#uploadForm {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Custom button styling */
+#uploadForm .btn {
+    background-color: #145a32;
+    border-radius: 30px;
+    padding: 12px 25px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#uploadForm .btn:hover {
+    background-color: #2f8e56;
+    transform: translateY(-2px);
+    cursor: pointer;
+}
+
+/* Input field with rounded corners */
+.input-group-text {
+    background-color: #145a32;
+    border-radius: 15px;
+    color: white;
+    padding: 12px 20px;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+/* Form control input fields */
+.form-control {
+    border-radius: 20px;
+    height: 45px;
+    font-size: 1rem;
+    padding: 0 15px;
+    border: 1px solid #ddd;
+    transition: border-color 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #145a32;
+}
+
+/* File name display box */
+#uploadForm .fileNameDisplay {
+    display: inline-block;
+    background-color: #6c757d;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#uploadForm .fileNameDisplay:hover {
+    background-color: #5a6268;
+}
+
+/* Styling for custom label */
+.custom-label {
+    background-color: #6c757d;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.custom-label:hover {
+    background-color: #5a6268;
+}
+
+
+
+
+/* Search input field styling */
+.search-input {
+    border-radius: 9999px;
+    border: 1px solid #6b6b6b;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    height: 45px;
+    font-size: 1rem;
+    width: 100%;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.search-input:focus {
+    border-color: #145a32;
+    box-shadow: 0 0 5px rgba(20, 90, 50, 0.5);
+}
+
+/* Search icon color */
+.text-muted {
+    color: #90060f !important;
+}
+
+/* Custom search input group */
+.custom-search-input .input-group {
+    border: 2px solid #e9b4b4;
+    border-radius: 9999px;
+    overflow: hidden;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.custom-search-input .input-group:focus-within {
+    border-color: #e63a3a;
+    box-shadow: 0 0 0 4px rgba(74, 144, 226, 0.1);
+}
+
+.custom-search-input .form-control {
+    border: none;
+    box-shadow: none;
+}
+
+.custom-search-input .input-group-text {
+    background-color: #fff;
+    border: none;
+}
+
+
+
+/* Modal Design*/
+
+/* Modal Header */
+
+
+/* Modal Header */
+
+
+/* Modal Content Adjustments */
+.modal-content {
+    border-radius: 15px; /* Rounded corners */
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2); /* Slightly deeper shadow */
+    background: #ffffff; /* White background for contrast */
+    border: none;
+    overflow: hidden; /* Prevent content from spilling out */
+}
+
+/* Modal Body */
+.modal-body {
+    padding: 25px; /* More space around content */
+    font-size: 1rem;
+    color: #333; /* Darker text for readability */
+    line-height: 1.5; /* Better line spacing */
+}
+
+/* Modal Footer */
+.modal-footer {
+    background-color: #f8f9fa; /* Lighter footer */
+    padding: 15px;
+    border-top: 1px solid #e3e3e3;
+    display: flex;
+    justify-content: center; /* Centering the button horizontally */
+    align-items: center; /* Centering the button vertically */
+}
+
+
+
+
+/* Close button in the top right */
+.close {
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: bold;
+    opacity: 0.8;
+}
+
+.close:hover {
+    opacity: 1;
+}
+
+
+
+
+
+
+.table th, .table td {
+    vertical-align: middle;
+}
+
+.table thead th {
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* Editing row styling */
+tr.editing td.editable {
+    background-color: #fffbea;
+    border: 1px solid #ffc107;
+}
+
+/* Center aligned buttons */
+.center-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding-top: 20px;
+}
+
+/* Logo styling */
+.custom-logo {
+    max-width: 700px;
+    height: auto;
+    padding-right: 10px;
+    display: block;
+    margin: 20px auto;
+}
+
+@media (max-width: 768px) {
+    .custom-logo {
+        max-width: 150px;
+        padding-left: 50px;
+    }
+}
+
+/* Heading styling */
+.search-heading {
+    text-align: center;
+    font-weight: bold;
+    font-size: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    letter-spacing: 1px;
+    text-transform: capitalize;
+    background-color: #ff0000;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+/* Button hover and transform effects */
+.custom-upload-btn:hover {
+    background-color: #90060f;
+    transform: translateY(-2px);
+}
+
+/* Input group with focus transition */
+.custom-search-input .input-group {
+    border: 2px solid #e9b4b4;
+    border-radius: 9999px;
+    overflow: hidden;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+
+
+/* Table Styles */
+.table-responsive {
+    margin-bottom: 30px;
+}
+
+.table {
+    font-size: 14px;
+    border: 1px solid #ddd;
+}
+
+.table th, .table td {
+    padding: 12px;
+    text-align: center;
+}
+
+.table th {
+    background-color: #f8f9fa;
+    font-weight: bold;
+}
+
+.table tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Button Styles */
+.center-buttons .btn {
+    margin: 5px;
+}
+
+
+/* Form Control Styling */
+.form-group {
+    margin-bottom: 5px;
+}
+
+.form-control {
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+select.form-control {
+    padding: 8px;
+}
+
+
+
+
+/* Breadcrumb and Card Styling */
+.breadcrumb {
+    background-color: #f8f9fa;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+
+
+
+/* Table Styling for Responsiveness */
+.table-responsive {
+    overflow-x: auto;
+    margin-bottom: 30px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.table th, .table td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.table th {
+    background-color: #f8f9fa;
+    font-weight: bold;
+}
+
+.table tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+
+
+/* Button Centering */
+.center-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding-top: 20px;
+}
+
+.center-buttons .btn {
+    padding: 10px 20px;
+    margin: 5px;
+}
+
+/* Modal Footer Button Styling */
+
+/* Adjust Search Input Focus and Styles */
+.search-input {
+    border-radius: 9999px;
+    border: 1px solid #6b6b6b;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    height: 45px;
+    font-size: 1rem;
+    width: 100%;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.search-input:focus {
+    border-color: #145a32;
+    box-shadow: 0 0 5px rgba(20, 90, 50, 0.5);
+}
+
+/* Ensure Buttons Look Consistent */
+#uploadForm .btn {
+    background-color: #145a32;
+    border-radius: 30px;
+    padding: 12px 25px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#uploadForm .btn:hover {
+    background-color: #2f8e56;
+    transform: translateY(-2px);
+    cursor: pointer;
+}
+
+/* Styling for Editable Row */
+tr.editing td.editable {
+    background-color: #fffbea;
+    border: 1px solid #ffc107;
+}
+
+/* Adjust for Smaller Screens */
+@media (max-width: 768px) {
+    .custom-logo {
+        max-width: 150px;
+        padding-left: 50px;
+    }
+
+    .modal-content {
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+    .search-input {
+        padding-left: 0.75rem;
+        padding-right: 0.75rem;
+        font-size: 0.9rem;
+    }
+
+    .table th, .table td {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .center-buttons .btn {
+        padding: 8px 15px;
+    }
+}
+
+
+
+.breadcrumb {
+    background-color: transparent;
+    font-size: 14px;
+    padding: 0;
+    margin-bottom: 10px;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    color: #6c757d;
+}
+
+
+
+.btn-rounded {
+    border-radius: 50px;
+    padding: 4px 14px;
+}
+
+.center-buttons a {
+    margin: 3px;
+}
+
+/* .btn-outline-primary:hover {
+    background-color: #fd0000;
+    color: #fff;
+} */
+
+.icon-button {
+    border: none;
+    background: none;
+    padding: 4px;
+    color: #ff0000; 
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.icon-button:hover {
+    color: #0a58ca; 
+}
+
+
+#tbl thead th {
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+}
+
+
+
+ /* Remove default DataTables sorting icons */
+    table.dataTable thead .sorting::after,
+    table.dataTable thead .sorting_asc::after,
+    table.dataTable thead .sorting_desc::after {
+        display: none !important;
+    }
+
+    /* Add custom triangle icons */
+    table.dataTable thead .sorting::before {
+        content: '▲▼';
+        float: right;
+        font-size: 0.75em;
+        padding-left: 5px;
+        color: #999;
+    }
+
+    table.dataTable thead .sorting_asc::before {
+        content: '▲';
+        float: right;
+        font-size: 0.75em;
+        padding-left: 5px;
+        color: #000;
+    }
+
+    table.dataTable thead .sorting_desc::before {
+        content: '▼';
+        float: right;
+        font-size: 0.75em;
+        padding-left: 5px;
+        color: #000;
+    }
+
+
+
+
+
+    .dataTables_length {
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .dataTables_length label {
+        font-weight: 500;
+        font-size: 0.9rem;
+        margin-bottom: 0;
+    }
+
+    .dataTables_length select {
+        width: 120px;             /* ✅ wide enough for number + caret */
+        height: 32px;             /* 👌 reasonable height */
+        padding: 4px 10px;        /* 📐 spacing inside box */
+        font-size: 0.85rem;
+        line-height: 1.3;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        background-color: #fff;
+        background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg fill='%23333' viewBox='0 0 4 5' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M2 0L0 2h4L2 0zM2 5L0 3h4L2 5z'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 8px center;
+        background-size: 8px 10px;
+        appearance: none;         /* remove default OS style */
+        -webkit-appearance: none;
+        -moz-appearance: none;
+    }
+
+
+
+
+     /* Pagination container */
+   
+     
+  
+     
+     .dataTables_wrapper .dataTables_paginate .paginate_button.current {
+         background-color: #007bff;
+         color: white !important;
+         font-weight: 600;
+         border-color: #007bff;
+     }
+     
+     .dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+         background-color: #0056b3;
+         color: white !important;
+         border-color: #0056b3;
+     }
+     
+     .dataTables_wrapper .dataTables_paginate .paginate_button.disabled {
+         color: #aaa !important;
+         background: #f0f0f0;
+         cursor: default;
+     }
+     
+
+
+
+/* style2.css */
+.container {
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    padding: 15px;
+    font-family: Calibri, sans-serif;
+    background: #fefefe;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+td {
+    vertical-align: middle;
+    padding: 12px 15px;
+}
+.qr-cell {
+    width: 40%;
+    text-align: center;
+    background-color: #f4f8fb;
+    border-radius: 12px;
+    box-shadow: inset 0 0 8px #d0d7de;
+}
+.info-cell {
+    width: 60%;
+    padding-left: 25px;
+    color: #2e2e2e;
+}
+.company-name {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #000000;
+    letter-spacing: 1px;
+}
+.ffe-no {
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #0a3d62;
+}
+.ffe-type {
+    font-size: 22px;
+    margin-bottom: 8px;
+    font-style: italic;
+    color: #4a4a4a;
+}
+.ffe-desc {
+    font-size: 20px;
+    color: #555555;
+}
+
+
+
+.info-cell {
+    padding: 16px; /* You can adjust this value as needed */
+}
+
+
+.ffe-department {
+    margin: 10px 0; 
+    padding-bottom: 10px;
+}
+
+.ffe-department {
+    margin-bottom: 10px; /* clearer intent than margin: 10px 0 */
+    padding-bottom: 5px;  /* optional: gives extra spacing below text */
+}
+

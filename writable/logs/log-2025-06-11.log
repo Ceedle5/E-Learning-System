@@ -1,0 +1,480 @@
+CRITICAL - 2025-06-11 09:26:27 --> Call to a member function table() on null
+in APPPATH\Models\UsersModel.php on line 136.
+ 1 APPPATH\Controllers\Users.php(91): App\Models\UsersModel->listData()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Users->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-11 09:52:40 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near 'b'.
+CRITICAL - 2025-06-11 09:52:40 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near 'b'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\ApprovalModel.php(33): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\Approval.php(43): App\Models\ApprovalModel->forapproval_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Approval->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 11:33:39 --> Attempt to read property "id" on array
+in APPPATH\Views\FFE\rrm\approval_details.php on line 106.
+ 1 APPPATH\Views\FFE\rrm\approval_details.php(106): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\rrm\\approval_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_approval.php(88): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approval->view_request()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 11:35:41 --> Attempt to read property "id" on array
+in APPPATH\Views\FFE\rrm\approval_details.php on line 106.
+ 1 APPPATH\Views\FFE\rrm\approval_details.php(106): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\rrm\\approval_details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_approval.php(88): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approval->view_request()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 13:55:29 --> Call to a member function initialize() on null
+in APPPATH\Controllers\FFE\rrm_listDetails.php on line 118.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_additional_document()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:03:22 --> Call to a member function initialize() on null
+in APPPATH\Controllers\FFE\rrm_listDetails.php on line 118.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_additional_document()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:03:28 --> Attempt to read property "rrm_number" on null
+in APPPATH\Controllers\FFE\rrm_listDetails.php on line 97.
+ 1 APPPATH\Controllers\FFE\rrm_listDetails.php(97): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_additional_document()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:07:25 --> Call to a member function initialize() on null
+in APPPATH\Controllers\FFE\rrm_listDetails.php on line 118.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_additional_document()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:17:20 --> Call to undefined method App\Models\RRMmodel::request_verified
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\rrm_listDetails.php(216): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_additional_document()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:19:54 --> Call to undefined method App\Models\RRMmodel::del_additional_doc
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\rrm_listDetails.php(196): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_additional_document()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:20:41 --> Call to a member function getResult() on true
+in APPPATH\Models\RRMmodel.php on line 878.
+ 1 APPPATH\Controllers\FFE\rrm_listDetails.php(196): App\Models\RRMmodel->del_additional_doc()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_additional_document()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:21:45 --> Call to a member function insert_trail() on null
+in APPPATH\Controllers\FFE\rrm_listDetails.php on line 220.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_additional_document()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:22:39 --> Call to a member function getRow() on true
+in APPPATH\Models\RRMmodel.php on line 879.
+ 1 APPPATH\Controllers\FFE\rrm_listDetails.php(196): App\Models\RRMmodel->del_additional_doc()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_additional_document()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:23:03 --> Call to a member function getZimbra_byUnit() on null
+in APPPATH\Controllers\FFE\rrm_listDetails.php on line 224.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_additional_document()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:24:13 --> Call to a member function getResult() on true
+in APPPATH\Models\RRMmodel.php on line 879.
+ 1 APPPATH\Controllers\FFE\rrm_listDetails.php(196): App\Models\RRMmodel->del_additional_doc()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_additional_document()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:24:36 --> Call to a member function getZimbra_byUnit() on null
+in APPPATH\Controllers\FFE\rrm_listDetails.php on line 224.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_additional_document()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:25:07 --> Call to a member function getResult() on true
+in APPPATH\Models\RRMmodel.php on line 879.
+ 1 APPPATH\Controllers\FFE\rrm_listDetails.php(196): App\Models\RRMmodel->del_additional_doc()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_additional_document()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:29:57 --> Call to a member function get() on null
+in APPPATH\Models\RRMmodel.php on line 820.
+ 1 APPPATH\Controllers\FFE\rrm_approvalDetails.php(133): App\Models\RRMmodel->RRMnextRequestApprover_db()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->submit_approval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:31:54 --> count(): Argument #1 ($value) must be of type Countable|array, stdClass given
+in APPPATH\Controllers\FFE\rrm_approvalDetails.php on line 134.
+ 1 APPPATH\Controllers\FFE\rrm_approvalDetails.php(134): count()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->submit_approval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:33:06 --> Attempt to read property "seq" on array
+in APPPATH\Controllers\FFE\rrm_approvalDetails.php on line 135.
+ 1 APPPATH\Controllers\FFE\rrm_approvalDetails.php(135): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->submit_approval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:33:44 --> count(): Argument #1 ($value) must be of type Countable|array, stdClass given
+in APPPATH\Controllers\FFE\rrm_approvalDetails.php on line 134.
+ 1 APPPATH\Controllers\FFE\rrm_approvalDetails.php(134): count()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->submit_approval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:34:21 --> Attempt to read property "seq" on array
+in APPPATH\Controllers\FFE\rrm_approvalDetails.php on line 135.
+ 1 APPPATH\Controllers\FFE\rrm_approvalDetails.php(135): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->submit_approval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:34:35 --> Attempt to read property "id" on null
+in APPPATH\Controllers\FFE\rrm_approvalDetails.php on line 116.
+ 1 APPPATH\Controllers\FFE\rrm_approvalDetails.php(116): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->submit_approval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:34:56 --> Attempt to read property "id" on null
+in APPPATH\Controllers\FFE\rrm_approvalDetails.php on line 116.
+ 1 APPPATH\Controllers\FFE\rrm_approvalDetails.php(116): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->submit_approval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:34:58 --> Attempt to read property "id" on null
+in APPPATH\Controllers\FFE\rrm_approvalDetails.php on line 116.
+ 1 APPPATH\Controllers\FFE\rrm_approvalDetails.php(116): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->submit_approval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:35:03 --> Attempt to read property "seq" on array
+in APPPATH\Controllers\FFE\rrm_approvalDetails.php on line 135.
+ 1 APPPATH\Controllers\FFE\rrm_approvalDetails.php(135): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->submit_approval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:35:14 --> Attempt to read property "seq" on array
+in APPPATH\Controllers\FFE\rrm_approvalDetails.php on line 135.
+ 1 APPPATH\Controllers\FFE\rrm_approvalDetails.php(135): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->submit_approval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:35:26 --> Attempt to read property "seq" on array
+in APPPATH\Controllers\FFE\rrm_approvalDetails.php on line 135.
+ 1 APPPATH\Controllers\FFE\rrm_approvalDetails.php(135): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->submit_approval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 14:37:50 --> count(): Argument #1 ($value) must be of type Countable|array, stdClass given
+in APPPATH\Controllers\FFE\rrm_approvalDetails.php on line 134.
+ 1 APPPATH\Controllers\FFE\rrm_approvalDetails.php(134): count()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approvalDetails->submit_approval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 15:27:33 --> Call to a member function form_header() on null
+in APPPATH\Controllers\FFE\rrm_listDetails.php on line 255.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->download_form()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 15:29:00 --> Call to undefined method App\Models\RRMmodel::form_decision_list
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\rrm_listDetails.php(258): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->download_form()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 15:30:25 --> Call to undefined method App\Models\RRMmodel::change_print_status
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\rrm_listDetails.php(280): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->download_form()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 15:32:36 --> Call to a member function get_update() on null
+in APPPATH\Models\RRMmodel.php on line 926.
+ 1 APPPATH\Controllers\FFE\rrm_listDetails.php(280): App\Models\RRMmodel->change_print_status()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->download_form()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-11 15:33:59 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.dbo.tblrrm_masterfile'.
+CRITICAL - 2025-06-11 15:33:59 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.dbo.tblrrm_masterfile'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\RRMmodel.php(936): CodeIgniter\Database\BaseBuilder->update()
+ 5 APPPATH\Controllers\FFE\rrm_listDetails.php(280): App\Models\RRMmodel->change_print_status()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->download_form()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 15:34:12 --> Undefined property: stdClass::$employee_id
+in APPPATH\Views\FFE\asset\foaaForm.php on line 10.
+ 1 APPPATH\Views\FFE\asset\foaaForm.php(10): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\foaaForm.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_listDetails.php(285): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->download_form()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 15:43:26 --> Undefined property: stdClass::$pos_value
+in APPPATH\Views\FFE\asset\foaaForm.php on line 11.
+ 1 APPPATH\Views\FFE\asset\foaaForm.php(11): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\foaaForm.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_listDetails.php(285): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->download_form()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 15:44:26 --> Undefined property: stdClass::$foaa_number
+in APPPATH\Views\FFE\asset\foaaForm.php on line 18.
+ 1 APPPATH\Views\FFE\asset\foaaForm.php(18): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\foaaForm.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_listDetails.php(285): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->download_form()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 15:45:34 --> Undefined property: stdClass::$ffe_type
+in APPPATH\Views\FFE\asset\foaaForm.php on line 19.
+ 1 APPPATH\Views\FFE\asset\foaaForm.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\foaaForm.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrm_listDetails.php(285): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->download_form()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 15:56:59 --> Call to undefined method App\Models\RRMmodel::settled_doc_exists
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\rrm_listDetails.php(331): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_settled_docs()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 15:59:16 --> Call to a member function initialize() on null
+in APPPATH\Controllers\FFE\rrm_listDetails.php on line 349.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_settled_docs()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 16:02:42 --> Call to undefined method App\Models\RRMmodel::change_settled_status
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\rrm_listDetails.php(363): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_settled_docs()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 16:04:40 --> Attempt to read property "file_name" on int
+in APPPATH\Controllers\FFE\rrm_listDetails.php on line 337.
+ 1 APPPATH\Controllers\FFE\rrm_listDetails.php(337): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_settled_docs()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 16:59:28 --> Attempt to read property "file_name" on int
+in APPPATH\Controllers\FFE\rrm_listDetails.php on line 337.
+ 1 APPPATH\Controllers\FFE\rrm_listDetails.php(337): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_settled_docs()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 17:06:04 --> Call to a member function getResult() on true
+in APPPATH\Models\RRMmodel.php on line 880.
+ 1 APPPATH\Controllers\FFE\rrm_listDetails.php(343): App\Models\RRMmodel->del_additional_doc()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_settled_docs()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 17:07:23 --> Call to a member function get_update() on null
+in APPPATH\Models\RRMmodel.php on line 956.
+ 1 APPPATH\Controllers\FFE\rrm_listDetails.php(366): App\Models\RRMmodel->change_settled_status()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_settled_docs()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-11 17:10:24 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.dbo.tblrrm_masterfile'.
+CRITICAL - 2025-06-11 17:10:24 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.dbo.tblrrm_masterfile'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\RRMmodel.php(960): CodeIgniter\Database\BaseBuilder->update()
+ 5 APPPATH\Controllers\FFE\rrm_listDetails.php(366): App\Models\RRMmodel->change_settled_status()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_settled_docs()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 17:10:35 --> Call to a member function insert_trail() on null
+in APPPATH\Controllers\FFE\rrm_listDetails.php on line 370.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_settled_docs()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 17:12:59 --> Call to undefined function App\Controllers\FFE\alert_me()
+in APPPATH\Controllers\FFE\rrm_listDetails.php on line 372.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_listDetails->upload_settled_docs()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 18:54:21 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\approval_list.php on line 44.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 18:54:41 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\approval_list.php on line 44.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 18:54:43 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\approval_list.php on line 44.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 18:57:00 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\approval_list.php on line 44.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 18:57:14 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\approval_list.php on line 44.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 18:58:32 --> Undefined property: stdClass::$users_info
+in APPPATH\Controllers\FFE\approval_list.php on line 44.
+ 1 APPPATH\Controllers\FFE\approval_list.php(44): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 18:59:30 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\approval_list.php on line 44.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 19:01:43 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\approval_list.php on line 44.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 19:01:54 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\approval_list.php on line 44.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 19:02:24 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\approval_list.php on line 44.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 19:04:22 --> Undefined variable $acquire_approval_list
+in APPPATH\Views\FFE\acquire\approval_list.php on line 32.
+ 1 APPPATH\Views\FFE\acquire\approval_list.php(32): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\approval_list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\approval_list.php(50): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 19:04:42 --> Undefined variable $acquire_approval_list
+in APPPATH\Views\FFE\acquire\approval_list.php on line 32.
+ 1 APPPATH\Views\FFE\acquire\approval_list.php(32): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\approval_list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\approval_list.php(48): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 19:04:53 --> Undefined variable $acquire_approval_list
+in APPPATH\Views\FFE\acquire\approval_list.php on line 32.
+ 1 APPPATH\Views\FFE\acquire\approval_list.php(32): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\approval_list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\approval_list.php(50): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 19:06:37 --> Undefined property: CodeIgniter\View\View::$acquire_model
+in APPPATH\Views\FFE\acquire\approval_list.php on line 41.
+ 1 APPPATH\Views\FFE\acquire\approval_list.php(41): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\approval_list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\approval_list.php(50): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 19:07:36 --> Undefined property: CodeIgniter\View\View::$acquireModel
+in APPPATH\Views\FFE\acquire\approval_list.php on line 41.
+ 1 APPPATH\Views\FFE\acquire\approval_list.php(41): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\approval_list.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\approval_list.php(50): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

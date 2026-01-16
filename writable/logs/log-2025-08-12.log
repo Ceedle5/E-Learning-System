@@ -1,0 +1,225 @@
+ERROR - 2025-08-12 09:15:45 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '.'.
+CRITICAL - 2025-08-12 09:15:45 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '.'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AssetModels.php(88): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\my_assets.php(85): App\Models\AssetModels->myasset_list()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-12 09:17:56 --> Undefined property: stdClass::$ffe_desc
+in APPPATH\Controllers\FFE\my_assets.php on line 150.
+ 1 APPPATH\Controllers\FFE\my_assets.php(150): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-12 09:19:06 --> Undefined property: stdClass::$ffe_desc
+in APPPATH\Controllers\FFE\my_assets.php on line 150.
+ 1 APPPATH\Controllers\FFE\my_assets.php(150): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->listData()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-12 09:25:56 --> Final sanitized FFE data: {"ffe_type":2,"ffe_desc":"1840","purpose":8,"department":"5","location_type":"3","location_branch":"152","location_address":"taytay rizal","note":"test","brand_make":"test","model":"N\/A","year_model":"2023","color":"N\/A","supplier":"N\/A","engine_number":"N\/A","chassis_number":"N\/A","serial_number":"121213213","mode_acquisition":"2","acquisition_cost":"1,200.00","acquisition_date":"2025-08-12","proof_ownership":"4","proof_ownershipno":"3333333","status":"20","insurance_type":"1","coverage_amount":"0.00","qty":1,"plate_no":"N\/A","policy_period_from":"2025-08-12","policy_period_to":"2025-08-31","premium_amount":"0.00","requested":null,"start_date":null,"target_completion_date":null,"location":null,"budget":null,"po_number":"123123","tra_number":"345345","mac_address":"678678","product_key":"901901","issued_date":"2025-08-12","purchase_from":null,"purchase_to":null,"category":null,"salvage_value":"1","useful_life":"1","monthly_depreciation":"1,199.00","asset_currentlife":0,"accumulated_depreciation":"0.00","netbook_value":"1,200.00"}
+ERROR - 2025-08-12 09:29:21 --> No result found for FFE ID: 11445
+ERROR - 2025-08-12 09:35:31 --> No result found for FFE ID: 11445
+ERROR - 2025-08-12 09:43:14 --> Final sanitized FFE data: {"ffe_type":18,"ffe_desc":"1518","purpose":8,"department":"5","location_type":"1","location_branch":"98","location_address":"N\/A","note":"tet","brand_make":"N\/A","model":"N\/A","year_model":"2012","color":"N\/A","supplier":"N\/A","engine_number":"N\/A","chassis_number":"N\/A","serial_number":"N\/A","mode_acquisition":"6","acquisition_cost":"1,000.00","acquisition_date":"2025-08-12","proof_ownership":"1","proof_ownershipno":"N\/A","status":"11","insurance_type":"INVALID","coverage_amount":"0.00","qty":1,"plate_no":"N\/A","policy_period_from":"2025-08-12","policy_period_to":"2025-08-31","premium_amount":"0.00","requested":null,"start_date":null,"target_completion_date":null,"location":null,"budget":null,"po_number":"N\/A","tra_number":"N\/A","mac_address":"N\/A","product_key":"N\/A","issued_date":"","purchase_from":null,"purchase_to":null,"category":null,"salvage_value":"1","useful_life":"0","monthly_depreciation":"Infinity","asset_currentlife":0,"accumulated_depreciation":"NaN","netbook_value":"NaN"}
+ERROR - 2025-08-12 09:50:02 --> Final sanitized FFE data: {"ffe_type":18,"ffe_desc":"12","purpose":9,"department":"100016","location_type":"2","location_branch":"6","location_address":"N\/A","note":"test","brand_make":"N\/A","model":"N\/A","year_model":"2025","color":"N\/A","supplier":"N\/A","engine_number":"N\/A","chassis_number":"N\/A","serial_number":"N\/A","mode_acquisition":"5","acquisition_cost":"1,000.00","acquisition_date":"2025-08-12","proof_ownership":"1","proof_ownershipno":"N\/A","status":"26","insurance_type":"2","coverage_amount":"0.00","qty":1,"plate_no":"N\/A","policy_period_from":"2025-08-12","policy_period_to":"2025-08-31","premium_amount":"0.00","requested":null,"start_date":null,"target_completion_date":null,"location":null,"budget":null,"po_number":"N\/A","tra_number":"N\/A","mac_address":"N\/A","product_key":"N\/A","issued_date":"2025-08-12","purchase_from":null,"purchase_to":null,"category":null,"salvage_value":"1","useful_life":"0","monthly_depreciation":"Infinity","asset_currentlife":0,"accumulated_depreciation":"NaN","netbook_value":"NaN"}
+ERROR - 2025-08-12 09:53:49 --> Final sanitized FFE data: {"ffe_type":10,"ffe_desc":"1841","purpose":8,"department":"5","location_type":"2","location_branch":"6","location_address":"N\/A","note":"","brand_make":"N\/A","model":"N\/A","year_model":"INVALID","color":"N\/A","supplier":"N\/A","engine_number":"N\/A","chassis_number":"N\/A","serial_number":"N\/A","mode_acquisition":"5","acquisition_cost":"12.23","acquisition_date":"2025-08-12","proof_ownership":"4","proof_ownershipno":"N\/A","status":"INVALID","insurance_type":"1","coverage_amount":"0.00","qty":1,"plate_no":"N\/A","policy_period_from":"2025-08-12","policy_period_to":"2025-08-31","premium_amount":"0.00","requested":null,"start_date":null,"target_completion_date":null,"location":null,"budget":null,"po_number":"test","tra_number":"N\/A","mac_address":"N\/A","product_key":"N\/A","issued_date":"","purchase_from":null,"purchase_to":null,"category":null,"salvage_value":"1","useful_life":"0","monthly_depreciation":"Infinity","asset_currentlife":0,"accumulated_depreciation":"NaN","netbook_value":"NaN"}
+ERROR - 2025-08-12 09:56:20 --> Final sanitized FFE data: {"ffe_type":8,"ffe_desc":"1142","purpose":9,"department":"100016","location_type":"1","location_branch":"98","location_address":"N\/A","note":"test","brand_make":"N\/A","model":"N\/A","year_model":"2025","color":"N\/A","supplier":"N\/A","engine_number":"N\/A","chassis_number":"N\/A","serial_number":"N\/A","mode_acquisition":"5","acquisition_cost":"0.00","acquisition_date":"2025-08-12","proof_ownership":"INVALID","proof_ownershipno":"N\/A","status":"11","insurance_type":"1","coverage_amount":"0.00","qty":1,"plate_no":"N\/A","policy_period_from":"2025-08-12","policy_period_to":"2025-08-31","premium_amount":"0.00","requested":null,"start_date":null,"target_completion_date":null,"location":null,"budget":null,"po_number":"N\/A","tra_number":"N\/A","mac_address":"N\/A","product_key":"N\/A","issued_date":"2025-08-12","purchase_from":null,"purchase_to":null,"category":null,"salvage_value":"1","useful_life":"0","monthly_depreciation":"0.00","asset_currentlife":0,"accumulated_depreciation":"0.00","netbook_value":"0.00"}
+ERROR - 2025-08-12 09:56:21 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'INVALID' to data type int.
+ERROR - 2025-08-12 09:56:21 --> SubmitDetails Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'INVALID' to data type int.
+ERROR - 2025-08-12 09:56:33 --> Final sanitized FFE data: {"ffe_type":8,"ffe_desc":"1142","purpose":9,"department":"100016","location_type":"1","location_branch":"98","location_address":"N\/A","note":"test","brand_make":"N\/A","model":"N\/A","year_model":"2025","color":"N\/A","supplier":"N\/A","engine_number":"N\/A","chassis_number":"N\/A","serial_number":"N\/A","mode_acquisition":"5","acquisition_cost":"0.00","acquisition_date":"2025-08-12","proof_ownership":"4","proof_ownershipno":"N\/A","status":"11","insurance_type":"1","coverage_amount":"0.00","qty":1,"plate_no":"N\/A","policy_period_from":"2025-08-12","policy_period_to":"2025-08-31","premium_amount":"0.00","requested":null,"start_date":null,"target_completion_date":null,"location":null,"budget":null,"po_number":"N\/A","tra_number":"N\/A","mac_address":"N\/A","product_key":"N\/A","issued_date":"2025-08-12","purchase_from":null,"purchase_to":null,"category":null,"salvage_value":"1","useful_life":"0","monthly_depreciation":"0.00","asset_currentlife":0,"accumulated_depreciation":"0.00","netbook_value":"0.00"}
+ERROR - 2025-08-12 09:58:08 --> Final sanitized FFE data: {"ffe_type":20,"ffe_desc":"1838","purpose":9,"department":"24","location_type":"2","location_branch":"6","location_address":"N\/A","note":"test","brand_make":"N\/A","model":"N\/A","year_model":"2019","color":"N\/A","supplier":"N\/A","engine_number":"N\/A","chassis_number":"N\/A","serial_number":"N\/A","mode_acquisition":"INVALID","acquisition_cost":"120,000.00","acquisition_date":"2025-08-12","proof_ownership":"4","proof_ownershipno":"N\/A","status":"37","insurance_type":"1","coverage_amount":"0.00","qty":1,"plate_no":"N\/A","policy_period_from":"2025-08-12","policy_period_to":"2025-08-31","premium_amount":"0.00","requested":null,"start_date":null,"target_completion_date":null,"location":null,"budget":null,"po_number":"N\/A","tra_number":"N\/A","mac_address":"N\/A","product_key":"N\/A","issued_date":"2025-08-12","purchase_from":null,"purchase_to":null,"category":null,"salvage_value":"1","useful_life":"0","monthly_depreciation":"Infinity","asset_currentlife":0,"accumulated_depreciation":"NaN","netbook_value":"NaN"}
+ERROR - 2025-08-12 10:02:14 --> Final sanitized FFE data: {"ffe_type":"15","ffe_desc":"968","purpose":"8","department":"5","location_type":"2","location_branch":"89","location_address":"N\/A","note":"test","brand_make":"N\/A","model":"N\/A","year_model":"2025","color":"N\/A","supplier":"N\/A","engine_number":"N\/A","chassis_number":"N\/A","serial_number":"N\/A","mode_acquisition":"INVALID","acquisition_cost":0,"acquisition_date":"2025-08-12","proof_ownership":"3","proof_ownershipno":"N\/A","status":"37","insurance_type":"1","coverage_amount":0,"qty":"1","plate_no":"N\/A","policy_period_from":"2025-08-12","policy_period_to":"2025-08-31","premium_amount":0,"requested":null,"start_date":null,"target_completion_date":null,"location":null,"budget":null,"po_number":"N\/A","tra_number":"N\/A","mac_address":"N\/A","product_key":"N\/A","issued_date":"2025-08-12","purchase_from":null,"purchase_to":null,"category":null,"salvage_value":1,"useful_life":0,"monthly_depreciation":0,"asset_currentlife":"0","accumulated_depreciation":0,"netbook_value":0}
+ERROR - 2025-08-12 10:03:11 --> Final sanitized FFE data: {"ffe_type":"18","ffe_desc":"1518","purpose":"8","department":"24","location_type":"1","location_branch":"98","location_address":"N\/A","note":"test","brand_make":"N\/A","model":"N\/A","year_model":"2016","color":"N\/A","supplier":"N\/A","engine_number":"N\/A","chassis_number":"N\/A","serial_number":"N\/A","mode_acquisition":"3","acquisition_cost":12000,"acquisition_date":"2025-08-12","proof_ownership":"4","proof_ownershipno":"N\/A","status":"37","insurance_type":"1","coverage_amount":0,"qty":"1","plate_no":"N\/A","policy_period_from":"2025-08-12","policy_period_to":"2025-08-31","premium_amount":0,"requested":null,"start_date":null,"target_completion_date":null,"location":null,"budget":null,"po_number":"N\/A","tra_number":"N\/A","mac_address":"N\/A","product_key":"N\/A","issued_date":"2025-08-12","purchase_from":null,"purchase_to":null,"category":null,"salvage_value":1,"useful_life":0,"monthly_depreciation":0,"asset_currentlife":"0","accumulated_depreciation":0,"netbook_value":0}
+ERROR - 2025-08-12 10:14:13 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'ruffa' to data type int.
+CRITICAL - 2025-08-12 10:14:13 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'ruffa' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\TagModel.php(747): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\Tag.php(535): App\Models\TagModel->getffe_byHolder()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\Tag->load_asset_list()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-12 10:15:06 --> No result found for FFE ID: 11453
+ERROR - 2025-08-12 10:16:57 --> No result found for FFE ID: 11453
+ERROR - 2025-08-12 10:17:13 --> No result found for FFE ID: 11453
+ERROR - 2025-08-12 10:17:50 --> No result found for FFE ID: 11453
+ERROR - 2025-08-12 10:23:14 --> No result found for FFE ID: 11453
+ERROR - 2025-08-12 10:23:44 --> No result found for FFE ID: 11453
+ERROR - 2025-08-12 10:25:45 --> No result found for FFE ID: 11453
+ERROR - 2025-08-12 10:26:13 --> No result found for FFE ID: 11453
+ERROR - 2025-08-12 10:42:28 --> Final sanitized FFE data: {"purpose":"8","department":"100021","location_type":"1","location_branch":"98","location_address":"test","note":"test","brand_make":"N\/A","model":"N\/A","year_model":"INVALID","color":"N\/A","supplier":"N\/A","engine_number":"N\/A","chassis_number":"N\/A","serial_number":"N\/A","mode_acquisition":"5","acquisition_cost":0,"acquisition_date":"2025-08-12","proof_ownership":"4","proof_ownershipno":"N\/A","status":"35","insurance_type":"1","coverage_amount":0,"qty":"1","plate_no":"N\/A","policy_period_from":"2025-08-12","policy_period_to":"2025-08-31","premium_amount":0,"po_number":"N\/A","tra_number":"N\/A","mac_address":"N\/A","product_key":"N\/A","issued_date":"2025-08-12","salvage_value":1,"useful_life":"21","monthly_depreciation":-0.05,"asset_currentlife":"0","accumulated_depreciation":0,"netbook_value":0}
+ERROR - 2025-08-12 10:46:57 --> SubmitDetails Error: Undefined array key "po_number"
+ERROR - 2025-08-12 10:47:15 --> SubmitDetails Error: Undefined array key "po_number"
+ERROR - 2025-08-12 10:47:25 --> SubmitDetails Error: Undefined array key "po_number"
+ERROR - 2025-08-12 10:47:34 --> SubmitDetails Error: Undefined array key "po_number"
+ERROR - 2025-08-12 10:47:59 --> SubmitDetails Error: Undefined array key "po_number"
+ERROR - 2025-08-12 10:49:49 --> Final sanitized FFE data: {"ffe_type":"12","ffe_desc":"1845","purpose":"9","department":"5","location_type":"1","location_branch":"98","location_address":"N\/A","note":"test","brand_make":"N\/A","model":"N\/A","year_model":"2025","color":"N\/A","supplier":"N\/A","engine_number":"N\/A","chassis_number":"N\/A","serial_number":"N\/A","mode_acquisition":"2","acquisition_cost":10000,"acquisition_date":"2025-08-12","proof_ownership":"INVALID","proof_ownershipno":"N\/A","status":"11","insurance_type":"1","coverage_amount":0,"qty":"1","plate_no":"N\/A","policy_period_from":"2025-08-12","policy_period_to":"2025-08-31","premium_amount":0,"requested":null,"start_date":null,"target_completion_date":null,"location":null,"budget":null,"po_number":"N\/A","tra_number":"N\/A","mac_address":"N\/A","product_key":"N\/A","issued_date":"2025-08-12","purchase_from":null,"purchase_to":null,"category":null,"salvage_value":1,"useful_life":200,"monthly_depreciation":49.99,"asset_currentlife":"0","accumulated_depreciation":0,"netbook_value":10000}
+ERROR - 2025-08-12 10:49:49 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'INVALID' to data type int.
+ERROR - 2025-08-12 10:49:49 --> SubmitDetails Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'INVALID' to data type int.
+ERROR - 2025-08-12 10:51:54 --> Final sanitized FFE data: {"ffe_type":"18","ffe_desc":"1518","purpose":"9","department":"5","location_type":"1","location_branch":"98","location_address":"N\/A","note":"test","brand_make":"N\/A","model":"N\/A","year_model":"2025","color":"N\/A","supplier":"N\/A","engine_number":"N\/A","chassis_number":"N\/A","serial_number":"N\/A","mode_acquisition":"4","acquisition_cost":10000,"acquisition_date":"2025-08-12","proof_ownership":"4","proof_ownershipno":"N\/A","status":"18","insurance_type":"1","coverage_amount":0,"qty":"1","plate_no":"N\/A","policy_period_from":"2025-08-12","policy_period_to":"2025-08-31","premium_amount":0,"requested":null,"start_date":null,"target_completion_date":null,"location":null,"budget":null,"po_number":"N\/A","tra_number":"N\/A","mac_address":"N\/A","product_key":"N\/A","issued_date":"2025-08-12","purchase_from":null,"purchase_to":null,"category":null,"salvage_value":1,"useful_life":0,"monthly_depreciation":0,"asset_currentlife":"0","accumulated_depreciation":0,"netbook_value":0}
+ERROR - 2025-08-12 11:01:06 --> Final sanitized FFE data: {"ffe_type":"6","ffe_desc":"1837","purpose":"8","department":"5","location_type":"2","location_branch":"89","location_address":"N\/A","note":"test","brand_make":"N\/A","model":"N\/A","year_model":"2025","color":"N\/A","supplier":"N\/A","engine_number":"N\/A","chassis_number":"N\/A","serial_number":"N\/A","mode_acquisition":"2","acquisition_cost":10000,"acquisition_date":"2025-08-12","proof_ownership":"4","proof_ownershipno":"N\/A","status":"20","insurance_type":"1","coverage_amount":0,"qty":"1","plate_no":"N\/A","policy_period_from":"2025-08-12","policy_period_to":"2025-08-31","premium_amount":0,"requested":null,"start_date":null,"target_completion_date":null,"location":null,"budget":null,"po_number":"N\/A","tra_number":"N\/A","mac_address":"N\/A","product_key":"N\/A","issued_date":"2025-08-12","purchase_from":null,"purchase_to":null,"category":null,"salvage_value":1,"useful_life":0,"monthly_depreciation":0,"asset_currentlife":"0","accumulated_depreciation":0,"netbook_value":0}
+ERROR - 2025-08-12 11:02:43 --> Final sanitized FFE data: {"ffe_type":"12","ffe_desc":"1845","purpose":"8","department":"3","location_type":"2","location_branch":"40","location_address":"N\/A","note":"test","brand_make":"N\/A","model":"N\/A","year_model":"2025","color":"N\/A","supplier":"N\/A","engine_number":"N\/A","chassis_number":"N\/A","serial_number":"N\/A","mode_acquisition":"5","acquisition_cost":0,"acquisition_date":"2025-08-12","proof_ownership":"4","proof_ownershipno":"N\/A","status":"37","insurance_type":"1","coverage_amount":0,"qty":"1","plate_no":"N\/A","policy_period_from":"2025-08-12","policy_period_to":"2025-08-31","premium_amount":0,"requested":null,"start_date":null,"target_completion_date":null,"location":null,"budget":null,"po_number":"N\/A","tra_number":"N\/A","mac_address":"N\/A","product_key":"N\/A","issued_date":"2025-08-12","purchase_from":null,"purchase_to":null,"category":null,"salvage_value":1,"useful_life":0,"monthly_depreciation":0,"asset_currentlife":"0","accumulated_depreciation":0,"netbook_value":0}
+ERROR - 2025-08-12 11:25:49 --> SubmitDetails Error: Call to undefined function App\Controllers\FFE\generate_code()
+ERROR - 2025-08-12 13:58:33 --> [submitApproval] Attempt to read property "employee_id" on null
+ERROR - 2025-08-12 14:19:20 --> [submitApproval] Call to undefined method App\Models\RRMmodel::getCurrentApproverEmployeeId
+ERROR - 2025-08-12 14:28:19 --> [submitApproval] Attempt to read property "employee_id" on null
+ERROR - 2025-08-12 15:04:46 --> No result found for FFE ID: 10395
+CRITICAL - 2025-08-12 15:14:53 --> Undefined variable $ffepurpose_list
+in APPPATH\Views\FFE\rrm\request.php on line 107.
+ 1 APPPATH\Views\FFE\rrm\request.php(107): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\rrm\\request.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\rrmreq.php(55): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrmreq->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-12 15:37:16 --> No result found for FFE ID: 10395
+CRITICAL - 2025-08-12 15:39:19 --> Undefined property: stdClass::$amount
+in APPPATH\Views\FFE\asset\details.php on line 951.
+ 1 APPPATH\Views\FFE\asset\details.php(951): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(61): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-12 15:39:57 --> Undefined property: stdClass::$amount
+in APPPATH\Views\FFE\asset\details.php on line 951.
+ 1 APPPATH\Views\FFE\asset\details.php(951): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(61): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-12 15:41:22 --> No result found for FFE ID: 10395
+ERROR - 2025-08-12 15:41:30 --> No result found for FFE ID: 10395
+ERROR - 2025-08-12 15:41:35 --> No result found for FFE ID: 10395
+CRITICAL - 2025-08-12 15:41:52 --> Undefined property: stdClass::$amount
+in APPPATH\Views\FFE\asset\details.php on line 951.
+ 1 APPPATH\Views\FFE\asset\details.php(951): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(61): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-12 15:42:02 --> No result found for FFE ID: 10395
+CRITICAL - 2025-08-12 15:43:13 --> Undefined property: stdClass::$amount
+in APPPATH\Views\FFE\asset\details.php on line 951.
+ 1 APPPATH\Views\FFE\asset\details.php(951): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(61): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-12 15:45:36 --> Undefined property: stdClass::$amount
+in APPPATH\Views\FFE\asset\details.php on line 951.
+ 1 APPPATH\Views\FFE\asset\details.php(951): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(61): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-12 15:49:10 --> Undefined property: stdClass::$amount
+in APPPATH\Views\FFE\asset\details.php on line 951.
+ 1 APPPATH\Views\FFE\asset\details.php(951): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(61): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-12 15:49:26 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The multi-part identifier "json_item.ffe_id" could not be bound.
+CRITICAL - 2025-08-12 15:49:26 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The multi-part identifier "json_item.ffe_id" could not be bound.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\RRMmodel.php(490): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\my_assetsDetails.php(68): App\Models\RRMmodel->archiveByAssetID()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(59): App\Controllers\FFE\my_assetsDetails->getAssetDetailsData()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-12 15:49:37 --> Undefined property: stdClass::$amount
+in APPPATH\Views\FFE\asset\details.php on line 951.
+ 1 APPPATH\Views\FFE\asset\details.php(951): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assetsDetails.php(61): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-12 16:22:37 --> Final sanitized FFE data: {"ffe_type":"15","ffe_desc":"1832","purpose":"8","department":"21","location_type":"2","location_branch":"6","location_address":"N\/A","note":"test","brand_make":"N\/A","model":"N\/A","year_model":"INVALID","color":"N\/A","supplier":"N\/A","engine_number":"N\/A","chassis_number":"N\/A","serial_number":"N\/A","mode_acquisition":"2","acquisition_cost":0,"acquisition_date":"2025-08-12","proof_ownership":"1","proof_ownershipno":"N\/A","status":"37","insurance_type":"1","coverage_amount":0,"qty":"1","plate_no":"N\/A","policy_period_from":"2025-08-12","policy_period_to":"2025-08-31","premium_amount":0,"requested":null,"start_date":null,"target_completion_date":null,"location":null,"budget":null,"po_number":"N\/A","tra_number":"N\/A","mac_address":"N\/A","product_key":"N\/A","issued_date":"2025-08-12","purchase_from":null,"purchase_to":null,"category":null,"salvage_value":1,"useful_life":0,"monthly_depreciation":0,"asset_currentlife":"0","accumulated_depreciation":0,"netbook_value":0}
+ERROR - 2025-08-12 16:42:11 --> SubmitDetails Error: Class "App\Models\Asset_obj" not found
+ERROR - 2025-08-12 16:42:17 --> SubmitDetails Error: Class "App\Models\Asset_obj" not found
+ERROR - 2025-08-12 16:44:53 --> SubmitDetails Error: Call to undefined method App\Models\Asset_obj::setStartDate()
+ERROR - 2025-08-12 16:45:12 --> SubmitDetails Error: Call to undefined method App\Models\Asset_obj::setStartDate()
+ERROR - 2025-08-12 16:46:23 --> SubmitDetails Error: Call to undefined method App\Models\Asset_obj::setStartDate()
+ERROR - 2025-08-12 16:46:30 --> SubmitDetails Error: Call to undefined method App\Models\Asset_obj::setStartDate()
+ERROR - 2025-08-12 16:48:31 --> Final sanitized FFE data: {"ffe_type":"10","ffe_desc":"1841","purpose":"8","department":"24","location_type":"2","location_branch":"6","location_address":"N\/A","note":"TEST","brand_make":"N\/A","model":"N\/A","year_model":"2025","color":"N\/A","supplier":"N\/A","engine_number":"N\/A","chassis_number":"N\/A","serial_number":"N\/A","mode_acquisition":"5","acquisition_cost":0,"acquisition_date":"2025-08-12","proof_ownership":"4","proof_ownershipno":"N\/A","status":"35","insurance_type":"1","coverage_amount":0,"qty":"1","plate_no":"N\/A","policy_period_from":"2025-08-12","policy_period_to":"2025-08-31","premium_amount":0,"requested":null,"start_date":null,"target_completion_date":null,"location":null,"budget":null,"po_number":"N\/A","tra_number":"N\/A","mac_address":"N\/A","product_key":"N\/A","issued_date":"2025-08-12","purchase_from":null,"purchase_to":null,"category":null,"salvage_value":1,"useful_life":0,"monthly_depreciation":0,"asset_currentlife":"0","accumulated_depreciation":0,"netbook_value":0}
+ERROR - 2025-08-12 16:48:31 --> SubmitDetails Error: Call to undefined method App\Models\Asset_obj::getCategory()
+ERROR - 2025-08-12 16:51:25 --> SubmitDetails Error: App\Models\Asset_obj::setRequestedBy(): Argument #1 ($requested_by) must be of type int, null given, called in C:\Users\DEALERSHIP_2\app\Controllers\FFE\Tag.php on line 287
+ERROR - 2025-08-12 16:52:21 --> Final sanitized FFE data: {"ffe_type":"8","ffe_desc":"1142","purpose":"8","department":"5","location_type":"2","location_branch":"89","location_address":"N\/A","note":"TEST","brand_make":"N\/A","model":"N\/A","year_model":"2025","color":"N\/A","supplier":"N\/A","engine_number":"N\/A","chassis_number":"N\/A","serial_number":"N\/A","mode_acquisition":"2","acquisition_cost":100,"acquisition_date":"2025-08-12","proof_ownership":"1","proof_ownershipno":"N\/A","status":"37","insurance_type":"1","coverage_amount":0,"qty":"1","plate_no":"N\/A","policy_period_from":"2025-08-12","policy_period_to":"2025-08-31","premium_amount":0,"requested":null,"start_date":null,"target_completion_date":null,"location":null,"budget":null,"po_number":"N\/A","tra_number":"N\/A","mac_address":"N\/A","product_key":"N\/A","issued_date":"2025-08-12","purchase_from":null,"purchase_to":null,"category":null,"salvage_value":1,"useful_life":0,"monthly_depreciation":0,"asset_currentlife":"0","accumulated_depreciation":0,"netbook_value":0}
+CRITICAL - 2025-08-12 17:32:04 --> fwrite(): Write of 34 bytes failed with errno=28 No space left on device
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 203.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(203): fwrite()
+ 3 [internal function]: CodeIgniter\Session\Handlers\FileHandler->write()
+ 4 [internal function]: session_write_close()
+CRITICAL - 2025-08-12 17:32:06 --> Undefined variable $totalTime
+in SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php on line 40.
+ 1 SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar.php(511): include('C:\\Users\\DEALERSHIP_2\\system\\Debug\\Toolbar\\Views\\toolbar.tpl.php')
+ 3 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 4 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 5 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 6 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-12 17:54:13 --> Undefined variable $btnDownload
+in APPPATH\Views\FFE\acquire\details.php on line 94.
+ 1 APPPATH\Views\FFE\acquire\details.php(94): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\details.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\acquire_formDetails.php(63): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_formDetails->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-12 18:35:40 --> Too few arguments to function App\Controllers\FFE\my_assets::download_forms(), 0 passed in C:\Users\DEALERSHIP_2\system\CodeIgniter.php on line 932 and exactly 1 expected
+in APPPATH\Controllers\FFE\my_assets.php on line 764.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->download_forms()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-12 18:55:00 --> No result found for FFE ID: 11456
+ERROR - 2025-08-12 18:55:23 --> No result found for FFE ID: 11456

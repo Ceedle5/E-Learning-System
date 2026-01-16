@@ -1,0 +1,28 @@
+ERROR - 2025-10-10 10:16:23 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.tbl_ere_ratings'.
+CRITICAL - 2025-10-10 10:16:23 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.tbl_ere_ratings'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(120): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\ere.php(78): App\Models\EmployeeModel->getEmployeesByDept()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->getEmployees()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-10 10:19:00 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.tbl_ere_ratings'.
+CRITICAL - 2025-10-10 10:19:00 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.tbl_ere_ratings'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\EmployeeModel.php(121): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\FFE\ere.php(78): App\Models\EmployeeModel->getEmployeesByDept()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ere->getEmployees()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-10 14:09:06 --> Attempted to insert invalid specification: {"asset_id":11484,"ffe_type":"20","item_name":"1838","serial":"123","quantity":2,"unit_cost":21,"total_cost":42}
+ERROR - 2025-10-10 17:58:47 --> SubmitDetails Error: Call to undefined method App\Models\AssetModels::ffeno_ctr
+ERROR - 2025-10-10 18:01:23 --> SubmitDetails Error: Call to undefined method App\Models\AssetModels::insertAsset_to_attachment
+ERROR - 2025-10-10 18:03:29 --> SubmitDetails Error: Call to undefined method App\Models\AssetModels::isCode_exist

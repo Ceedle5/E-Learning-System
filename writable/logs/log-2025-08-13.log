@@ -1,0 +1,375 @@
+ERROR - 2025-08-13 09:27:55 --> Final sanitized FFE data: {"ffe_type":"17","ffe_desc":"1844","purpose":"9","department":"21","location_type":"2","location_branch":"120","location_address":"tagaytay","note":"testing note","brand_make":"N\/A","model":"N\/A","year_model":"2025","color":"N\/A","supplier":"N\/A","engine_number":"N\/A","chassis_number":"N\/A","serial_number":"212321ees","mode_acquisition":"4","acquisition_cost":100,"acquisition_date":"2025-08-13","proof_ownership":"3","proof_ownershipno":"N\/A","status":"20","insurance_type":"1","coverage_amount":0,"qty":"1","plate_no":"N\/A","policy_period_from":"2025-08-13","policy_period_to":"2025-08-31","premium_amount":0,"requested":null,"start_date":null,"target_completion_date":null,"location":null,"budget":null,"po_number":"123","tra_number":"2321","mac_address":"32132131","product_key":"143423","issued_date":"2025-08-13","purchase_from":null,"purchase_to":null,"category":null,"salvage_value":1,"useful_life":0,"monthly_depreciation":0,"asset_currentlife":"0","accumulated_depreciation":0,"netbook_value":0}
+CRITICAL - 2025-08-13 10:32:57 --> Undefined array key "departmentName"
+in APPPATH\Views\FFE\acquire\home.php on line 156.
+ 1 APPPATH\Views\FFE\acquire\home.php(156): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\acquire\\home.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\acquire_form.php(70): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-13 12:57:53 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '`'.
+CRITICAL - 2025-08-13 12:57:53 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '`'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\TagModel.php(168): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(56): App\Models\TagModel->ffetype_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-13 12:58:56 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '`'.
+CRITICAL - 2025-08-13 12:58:56 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '`'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\TagModel.php(168): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(56): App\Models\TagModel->ffetype_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-13 12:58:59 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '`'.
+CRITICAL - 2025-08-13 12:58:59 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '`'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\TagModel.php(168): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(56): App\Models\TagModel->ffetype_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-13 12:59:15 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '`'.
+CRITICAL - 2025-08-13 12:59:15 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '`'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\TagModel.php(168): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(61): App\Models\TagModel->ffetype_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-13 12:59:17 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '`'.
+CRITICAL - 2025-08-13 12:59:17 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '`'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\TagModel.php(168): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(56): App\Models\TagModel->ffetype_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-13 12:59:17 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '`'.
+CRITICAL - 2025-08-13 12:59:17 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '`'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\TagModel.php(168): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\my_assets.php(88): App\Models\TagModel->ffetype_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-13 12:59:19 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '`'.
+CRITICAL - 2025-08-13 12:59:19 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '`'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\TagModel.php(168): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\acquire_form.php(56): App\Models\TagModel->ffetype_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-13 12:59:20 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '`'.
+CRITICAL - 2025-08-13 12:59:20 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '`'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\TagModel.php(168): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(61): App\Models\TagModel->ffetype_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-13 12:59:27 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '`'.
+CRITICAL - 2025-08-13 12:59:27 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '`'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\TagModel.php(168): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(61): App\Models\TagModel->ffetype_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-13 12:59:35 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '`'.
+CRITICAL - 2025-08-13 12:59:35 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '`'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\TagModel.php(168): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(61): App\Models\TagModel->ffetype_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-13 12:59:38 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '`'.
+CRITICAL - 2025-08-13 12:59:38 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '`'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\TagModel.php(168): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\AssetRegister.php(61): App\Models\TagModel->ffetype_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-13 15:30:01 --> mysqli_sql_exception: Table 'dealership2.tbl_ere_config' doesn't exist in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\app\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-08-13 15:30:01 --> Table 'dealership2.tbl_ere_config' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-13 15:30:18 --> mysqli_sql_exception: Table 'dealership2.tbl_ere_config' doesn't exist in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\app\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-08-13 15:30:18 --> Table 'dealership2.tbl_ere_config' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-13 15:30:23 --> mysqli_sql_exception: Table 'dealership2.tbl_ere_config' doesn't exist in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\app\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-08-13 15:30:23 --> Table 'dealership2.tbl_ere_config' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-13 15:30:27 --> mysqli_sql_exception: Table 'dealership2.tbl_ere_config' doesn't exist in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\app\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-08-13 15:30:27 --> Table 'dealership2.tbl_ere_config' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-13 16:15:06 --> Final sanitized FFE data: {"ffe_type":"2","ffe_desc":"1868","purpose":"9","department":"100016","location_type":"2","location_branch":"112","location_address":"N\/A","note":"test","brand_make":"N\/A","model":"N\/A","year_model":"2025","color":"N\/A","supplier":"N\/A","engine_number":"N\/A","chassis_number":"N\/A","serial_number":"N\/A","mode_acquisition":"2","acquisition_cost":0,"acquisition_date":"2025-08-13","proof_ownership":"4","proof_ownershipno":"N\/A","status":"20","insurance_type":"1","coverage_amount":0,"qty":"1","plate_no":"N\/A","policy_period_from":"2025-08-13","policy_period_to":"2025-08-31","premium_amount":0,"requested":null,"start_date":null,"target_completion_date":null,"location":null,"budget":null,"po_number":"N\/A","tra_number":"N\/A","mac_address":"N\/A","product_key":"N\/A","issued_date":"2025-08-13","purchase_from":null,"purchase_to":null,"category":null,"salvage_value":1,"useful_life":0,"monthly_depreciation":0,"asset_currentlife":"0","accumulated_depreciation":0,"netbook_value":0}
+ERROR - 2025-08-13 16:15:52 --> Final sanitized FFE data: {"ffe_type":"2","ffe_desc":"1868","purpose":"9","department":"100016","location_type":"2","location_branch":"112","location_address":"N\/A","note":"test","brand_make":"N\/A","model":"N\/A","year_model":"2025","color":"N\/A","supplier":"N\/A","engine_number":"N\/A","chassis_number":"N\/A","serial_number":"N\/A","mode_acquisition":"2","acquisition_cost":0,"acquisition_date":"2025-08-13","proof_ownership":"4","proof_ownershipno":"N\/A","status":"20","insurance_type":"1","coverage_amount":0,"qty":"1","plate_no":"N\/A","policy_period_from":"2025-08-13","policy_period_to":"2025-08-31","premium_amount":0,"requested":null,"start_date":null,"target_completion_date":null,"location":null,"budget":null,"po_number":"N\/A","tra_number":"N\/A","mac_address":"N\/A","product_key":"N\/A","issued_date":"2025-08-13","purchase_from":null,"purchase_to":null,"category":null,"salvage_value":1,"useful_life":0,"monthly_depreciation":0,"asset_currentlife":"0","accumulated_depreciation":0,"netbook_value":0}
+ERROR - 2025-08-13 16:17:23 --> mysqli_sql_exception: Table 'dealership2.tbl_ere_config' doesn't exist in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\app\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-08-13 16:17:23 --> Table 'dealership2.tbl_ere_config' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-13 16:17:33 --> mysqli_sql_exception: Table 'dealership2.tbl_ere_config' doesn't exist in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\app\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-08-13 16:17:33 --> Table 'dealership2.tbl_ere_config' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-13 16:17:42 --> mysqli_sql_exception: Table 'dealership2.tbl_ere_config' doesn't exist in C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\DEALERSHIP_2\app\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\DEALERSHIP_2\app\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+#7 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-08-13 16:17:42 --> Table 'dealership2.tbl_ere_config' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\EmployeeModel.php(16): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\FFE\acquire_form.php(377): App\Models\EmployeeModel->getConfigByLevel()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getEmployeeByDept()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-13 17:39:59 --> Undefined variable $ffelocationtype_list
+in APPPATH\Views\FFE\registerAsset.php on line 72.
+ 1 APPPATH\Views\FFE\registerAsset.php(72): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\registerAsset.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\AssetRegister.php(76): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AssetRegister->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-13 21:21:56 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258 in C:\Users\DEALERSHIP_2\system\Database\SQLSRV\Connection.php:142
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(391): CodeIgniter\Database\SQLSRV\Connection->connect()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\DEALERSHIP_2\app\Models\UsersModel.php(197): CodeIgniter\Database\BaseConnection->query()
+#3 C:\Users\DEALERSHIP_2\app\Controllers\Login.php(45): App\Models\UsersModel->usersLogin()
+#4 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#7 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-08-13 21:21:56 --> Unable to connect to the database.
+Main connection [sqlsrv]: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\UsersModel.php(197): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH\Controllers\Login.php(45): App\Models\UsersModel->usersLogin()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-08-13 21:22:11 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258 in C:\Users\DEALERSHIP_2\system\Database\SQLSRV\Connection.php:142
+Stack trace:
+#0 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(391): CodeIgniter\Database\SQLSRV\Connection->connect()
+#1 C:\Users\DEALERSHIP_2\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\DEALERSHIP_2\app\Models\UsersModel.php(197): CodeIgniter\Database\BaseConnection->query()
+#3 C:\Users\DEALERSHIP_2\app\Controllers\Login.php(45): App\Models\UsersModel->usersLogin()
+#4 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+#5 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#6 C:\Users\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#7 C:\Users\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-08-13 21:22:11 --> Unable to connect to the database.
+Main connection [sqlsrv]: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\UsersModel.php(197): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH\Controllers\Login.php(45): App\Models\UsersModel->usersLogin()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

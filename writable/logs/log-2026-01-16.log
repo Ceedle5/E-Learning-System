@@ -1,0 +1,1224 @@
+ERROR - 2026-01-16 10:04:20 --> mysqli_sql_exception: Table 'dealership2.systemmenus' doesn't exist in C:\RopaliLearningHub\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\RopaliLearningHub\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\RopaliLearningHub\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\RopaliLearningHub\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\RopaliLearningHub\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\RopaliLearningHub\app\Models\SystemModuleModel.php(38): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\RopaliLearningHub\app\Controllers\Module.php(40): App\Models\SystemModuleModel->getUserModules()
+#6 C:\RopaliLearningHub\system\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+#7 C:\RopaliLearningHub\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\RopaliLearningHub\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\RopaliLearningHub\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2026-01-16 10:04:20 --> Table 'dealership2.systemmenus' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\SystemModuleModel.php(38): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Module.php(40): App\Models\SystemModuleModel->getUserModules()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 10:06:07 --> mysqli_sql_exception: Table 'dealership2.systemmenus' doesn't exist in C:\RopaliLearningHub\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\RopaliLearningHub\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\RopaliLearningHub\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\RopaliLearningHub\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\RopaliLearningHub\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\RopaliLearningHub\app\Models\SystemModuleModel.php(38): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\RopaliLearningHub\app\Controllers\Module.php(40): App\Models\SystemModuleModel->getUserModules()
+#6 C:\RopaliLearningHub\system\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+#7 C:\RopaliLearningHub\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\RopaliLearningHub\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\RopaliLearningHub\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2026-01-16 10:06:07 --> Table 'dealership2.systemmenus' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\SystemModuleModel.php(38): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Module.php(40): App\Models\SystemModuleModel->getUserModules()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-16 10:20:48 --> Call to a member function query() on null
+in APPPATH\Models\SystemMenusModel.php on line 84.
+ 1 APPPATH\Controllers\Login.php(78): App\Models\SystemMenusModel->buildTree()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Login->authenticate()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 10:21:53 --> mysqli_sql_exception: Table 'dealership2.systemmenus' doesn't exist in C:\RopaliLearningHub\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\RopaliLearningHub\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\RopaliLearningHub\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\RopaliLearningHub\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\RopaliLearningHub\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\RopaliLearningHub\app\Models\SystemModuleModel.php(38): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\RopaliLearningHub\app\Controllers\Module.php(40): App\Models\SystemModuleModel->getUserModules()
+#6 C:\RopaliLearningHub\system\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+#7 C:\RopaliLearningHub\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\RopaliLearningHub\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\RopaliLearningHub\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2026-01-16 10:21:53 --> Table 'dealership2.systemmenus' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Models\SystemModuleModel.php(38): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Module.php(40): App\Models\SystemModuleModel->getUserModules()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 10:31:05 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 10:31:05 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 13:57:26 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 13:57:26 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 14:00:20 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 14:00:20 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 14:00:34 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 14:00:34 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-16 14:00:37 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\DashboardN.php on line 44.
+ 1 APPPATH\Controllers\DashboardN.php(44): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\DashboardN->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 14:00:41 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 14:00:41 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-16 14:00:42 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\DashboardN.php on line 44.
+ 1 APPPATH\Controllers\DashboardN.php(44): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\DashboardN->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 14:00:44 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 14:00:44 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 14:23:04 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 14:23:04 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 14:29:34 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 14:29:34 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 14:40:43 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 14:40:43 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 14:44:51 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 14:44:51 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 14:45:21 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 14:45:21 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 14:50:07 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 14:50:07 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 14:50:21 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 14:50:21 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 14:51:39 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 14:51:39 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 14:51:46 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 14:51:46 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-16 14:55:40 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\DashboardN.php on line 44.
+ 1 APPPATH\Controllers\DashboardN.php(44): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\DashboardN->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 14:55:43 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 14:55:43 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-16 14:55:44 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\DashboardN.php on line 44.
+ 1 APPPATH\Controllers\DashboardN.php(44): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\DashboardN->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 14:55:47 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 14:55:47 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 14:57:23 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 14:57:23 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 15:03:48 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 15:03:48 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 15:06:03 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 15:06:03 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 15:06:16 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 15:06:16 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 15:14:33 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 15:14:33 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-16 15:15:12 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\DashboardN.php on line 44.
+ 1 APPPATH\Controllers\DashboardN.php(44): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\DashboardN->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 15:15:15 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 15:15:15 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-16 15:15:16 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\DashboardN.php on line 44.
+ 1 APPPATH\Controllers\DashboardN.php(44): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\DashboardN->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 15:15:19 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 15:15:19 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 15:15:42 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 15:15:42 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 15:17:18 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 15:17:18 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 15:17:33 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 15:17:33 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 15:21:14 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 15:21:14 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 15:21:33 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 15:21:33 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 15:21:36 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 15:21:36 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 15:22:09 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 15:22:09 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 15:22:44 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 15:22:44 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 15:23:16 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 15:23:16 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 15:23:27 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 15:23:27 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 15:24:32 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 15:24:32 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 15:33:46 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 15:33:46 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 15:34:43 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 15:34:43 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 15:37:40 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 15:37:40 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 15:38:53 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 15:38:53 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 15:39:12 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 15:39:12 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 17:12:27 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 17:12:27 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 17:13:09 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 17:13:09 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 17:13:21 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 17:13:21 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 17:13:41 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 17:13:41 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 17:26:14 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 17:26:14 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 17:27:00 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 17:27:00 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 17:27:45 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 17:27:45 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 17:28:04 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 17:28:04 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 17:41:15 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 17:41:15 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 17:45:33 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 17:45:33 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 17:46:33 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 17:46:33 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 17:47:06 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 17:47:06 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 17:47:32 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 17:47:32 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 17:48:18 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 17:48:18 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 17:51:37 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 17:51:37 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 17:52:43 --> mysqli_sql_exception: Table 'dealership2.user_profile' doesn't exist in C:\RopaliLearningHub\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\RopaliLearningHub\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\RopaliLearningHub\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\RopaliLearningHub\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\RopaliLearningHub\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\RopaliLearningHub\app\Views\partial\header.php(11): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\RopaliLearningHub\system\View\View.php(224): include('...')
+#6 C:\RopaliLearningHub\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#7 C:\RopaliLearningHub\app\Views\dashboard_view.php(1): CodeIgniter\View\View->render()
+#8 C:\RopaliLearningHub\system\View\View.php(224): include('...')
+#9 C:\RopaliLearningHub\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#10 C:\RopaliLearningHub\system\Common.php(1176): CodeIgniter\View\View->render()
+#11 C:\RopaliLearningHub\app\Controllers\Dashboard.php(94): view()
+#12 C:\RopaliLearningHub\system\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+#13 C:\RopaliLearningHub\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#14 C:\RopaliLearningHub\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#15 C:\RopaliLearningHub\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#16 {main}
+CRITICAL - 2026-01-16 17:52:43 --> Table 'dealership2.user_profile' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Views\partial\header.php(11): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\View\View.php(224): include('C:\\RopaliLearningHub\\app\\Views\\partial\\header.php')
+ 7 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 APPPATH\Views\dashboard_view.php(1): CodeIgniter\View\View->render()
+ 9 SYSTEMPATH\View\View.php(224): include('C:\\RopaliLearningHub\\app\\Views\\dashboard_view.php')
+10 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+11 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+12 APPPATH\Controllers\Dashboard.php(94): view()
+13 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+14 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+15 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+16 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 17:53:15 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.User_Profile'.
+CRITICAL - 2026-01-16 17:53:15 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.User_Profile'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Views\partial\header.php(11): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 SYSTEMPATH\View\View.php(224): include('C:\\RopaliLearningHub\\app\\Views\\partial\\header.php')
+ 6 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 7 APPPATH\Views\dashboard_view.php(1): CodeIgniter\View\View->render()
+ 8 SYSTEMPATH\View\View.php(224): include('C:\\RopaliLearningHub\\app\\Views\\dashboard_view.php')
+ 9 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+10 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+11 APPPATH\Controllers\Dashboard.php(94): view()
+12 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+13 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+14 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+15 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 17:53:25 --> mysqli_sql_exception: Table 'dealership2.user_profile' doesn't exist in C:\RopaliLearningHub\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\RopaliLearningHub\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\RopaliLearningHub\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\RopaliLearningHub\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\RopaliLearningHub\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\RopaliLearningHub\app\Views\partial\header.php(11): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\RopaliLearningHub\system\View\View.php(224): include('...')
+#6 C:\RopaliLearningHub\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#7 C:\RopaliLearningHub\app\Views\dashboard_view.php(1): CodeIgniter\View\View->render()
+#8 C:\RopaliLearningHub\system\View\View.php(224): include('...')
+#9 C:\RopaliLearningHub\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#10 C:\RopaliLearningHub\system\Common.php(1176): CodeIgniter\View\View->render()
+#11 C:\RopaliLearningHub\app\Controllers\Dashboard.php(94): view()
+#12 C:\RopaliLearningHub\system\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+#13 C:\RopaliLearningHub\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#14 C:\RopaliLearningHub\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#15 C:\RopaliLearningHub\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#16 {main}
+CRITICAL - 2026-01-16 17:53:25 --> Table 'dealership2.user_profile' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Views\partial\header.php(11): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\View\View.php(224): include('C:\\RopaliLearningHub\\app\\Views\\partial\\header.php')
+ 7 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 APPPATH\Views\dashboard_view.php(1): CodeIgniter\View\View->render()
+ 9 SYSTEMPATH\View\View.php(224): include('C:\\RopaliLearningHub\\app\\Views\\dashboard_view.php')
+10 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+11 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+12 APPPATH\Controllers\Dashboard.php(94): view()
+13 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Dashboard->index()
+14 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+15 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+16 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:01:34 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:01:34 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:02:59 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:02:59 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:04:30 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:04:30 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:04:52 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:04:52 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:04:59 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:04:59 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:05:08 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:05:08 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:05:33 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:05:33 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:11:00 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:11:00 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:11:57 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:11:57 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:12:25 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:12:25 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:12:29 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:12:29 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:12:45 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:12:45 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:12:54 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:12:54 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:13:50 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:13:50 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:21:01 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:21:01 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:21:19 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:21:19 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:21:58 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:21:58 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:22:24 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:22:24 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:23:07 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:23:07 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:23:28 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:23:28 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:23:39 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:23:39 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:35:55 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:35:55 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:38:13 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:38:13 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:38:53 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:38:53 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:39:01 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:39:01 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:40:24 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:40:25 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:40:28 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:40:28 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:41:43 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:41:43 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-16 18:41:57 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+CRITICAL - 2026-01-16 18:41:57 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'ffe.dbo.SystemMenus'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\SystemModuleModel.php(42): CodeIgniter\Database\SQLSRV\Builder->get()
+ 5 APPPATH\Controllers\Module.php(41): App\Models\SystemModuleModel->getUserModules()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Module->fetchUserModule()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

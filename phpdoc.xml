@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<phpdoc>
+    <title>MIS Documentation</title>
+    <paths>
+        <directory>./app</directory>
+        <directory>./system</directory>
+        <directory>./public</directory>
+    </paths>
+    <output>
+        <directory>./docs</directory>
+    </output>
+</phpdoc>

@@ -1,0 +1,13 @@
+CRITICAL - 2025-10-16 10:36:35 --> Out of memory (allocated 8388608 bytes) (tried to allocate 3078832 bytes)
+in SYSTEMPATH\Debug\Toolbar.php on line 474.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-10-16 10:36:35 --> Cannot modify header information - headers already sent by (output started at C:\Users\DEALERSHIP_2\system\Debug\Toolbar.php:474)
+in SYSTEMPATH\HTTP\ResponseTrait.php on line 772.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\HTTP\ResponseTrait.php(772): setcookie()
+ 3 SYSTEMPATH\HTTP\ResponseTrait.php(748): CodeIgniter\HTTP\Response->doSetCookie()
+ 4 SYSTEMPATH\HTTP\ResponseTrait.php(728): CodeIgniter\HTTP\Response->dispatchCookies()
+ 5 SYSTEMPATH\HTTP\ResponseTrait.php(447): CodeIgniter\HTTP\Response->sendCookies()
+ 6 SYSTEMPATH\Debug\Exceptions.php(150): CodeIgniter\HTTP\Response->send()
+ 7 SYSTEMPATH\Debug\Exceptions.php(211): CodeIgniter\Debug\Exceptions->exceptionHandler()
+ 8 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()

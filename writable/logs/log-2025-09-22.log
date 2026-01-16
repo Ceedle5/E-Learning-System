@@ -1,0 +1,44 @@
+ERROR - 2025-09-22 15:36:36 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near 'A'.
+CRITICAL - 2025-09-22 15:36:36 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near 'A'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\RRMmodel.php(624): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\rrm_approval.php(52): App\Models\RRMmodel->approval_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approval->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-22 15:36:44 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near 'A'.
+CRITICAL - 2025-09-22 15:36:44 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near 'A'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\RRMmodel.php(624): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\rrm_approval.php(52): App\Models\RRMmodel->approval_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approval->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-22 15:37:08 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near 'A'.
+CRITICAL - 2025-09-22 15:37:08 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near 'A'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\RRMmodel.php(624): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\rrm_approval.php(52): App\Models\RRMmodel->approval_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approval->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-22 15:37:09 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near 'A'.
+CRITICAL - 2025-09-22 15:37:09 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near 'A'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\RRMmodel.php(624): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\rrm_approval.php(52): App\Models\RRMmodel->approval_list()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\rrm_approval->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

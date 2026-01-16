@@ -1,0 +1,202 @@
+ERROR - 2025-03-25 02:14:19 --> mysqli_sql_exception: Unknown column 'payment_ref_no' in 'where clause' in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\PayablesAndPayments\DealersPayables.php(131): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\SITES\DEALERSHIP_2\app\Controllers\PayablesAndPayments\DealersPayables.php(58): App\Controllers\PayablesAndPayments\DealersPayables->insertOrUpdate()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->save()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-25 02:14:19 --> Unknown column 'payment_ref_no' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(131): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(58): App\Controllers\PayablesAndPayments\DealersPayables->insertOrUpdate()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->save()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-25 04:29:23 --> Undefined array key "lotserial_no"
+in APPPATH\Controllers\PayablesAndPayments\DealersPayables.php on line 49.
+ 1 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(49): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->save()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-25 04:33:46 --> mysqli_sql_exception: Unknown column 'status' in 'field list' in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\PayablesAndPayments\DealersPayables.php(143): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\SITES\DEALERSHIP_2\app\Controllers\PayablesAndPayments\DealersPayables.php(58): App\Controllers\PayablesAndPayments\DealersPayables->insertOrUpdate()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->save()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-25 04:33:46 --> Unknown column 'status' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(143): CodeIgniter\Database\BaseBuilder->insert()
+ 6 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(58): App\Controllers\PayablesAndPayments\DealersPayables->insertOrUpdate()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->save()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-25 06:50:34 --> mysqli_sql_exception: Duplicate entry '10' for key 'dealerspayables_records.PRIMARY' in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\PayablesAndPayments\DealersPayables.php(143): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\SITES\DEALERSHIP_2\app\Controllers\PayablesAndPayments\DealersPayables.php(58): App\Controllers\PayablesAndPayments\DealersPayables->insertOrUpdate()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->save()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-25 06:50:34 --> Duplicate entry '10' for key 'dealerspayables_records.PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(143): CodeIgniter\Database\BaseBuilder->insert()
+ 6 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(58): App\Controllers\PayablesAndPayments\DealersPayables->insertOrUpdate()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->save()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-25 06:52:00 --> mysqli_sql_exception: Duplicate entry '10' for key 'dealerspayables_records.PRIMARY' in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\PayablesAndPayments\DealersPayables.php(143): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\SITES\DEALERSHIP_2\app\Controllers\PayablesAndPayments\DealersPayables.php(58): App\Controllers\PayablesAndPayments\DealersPayables->insertOrUpdate()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->save()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-25 06:52:00 --> Duplicate entry '10' for key 'dealerspayables_records.PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(143): CodeIgniter\Database\BaseBuilder->insert()
+ 6 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(58): App\Controllers\PayablesAndPayments\DealersPayables->insertOrUpdate()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->save()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-25 09:33:47 --> Undefined variable $totalRecords
+in APPPATH\Controllers\PayablesAndPayments\DealersPayables.php on line 412.
+ 1 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(412): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->listData2()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-25 09:33:57 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\PayablesAndPayments\DealersPayables.php on line 336.
+ 1 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(336): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->listData2()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-25 09:35:12 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\PayablesAndPayments\DealersPayables.php on line 336.
+ 1 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(336): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->listData2()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-25 09:36:15 --> Undefined variable $totalRecords
+in APPPATH\Controllers\PayablesAndPayments\DealersPayables.php on line 383.
+ 1 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(383): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->listData2()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-25 09:36:40 --> Undefined variable $totalRecords
+in APPPATH\Controllers\PayablesAndPayments\DealersPayables.php on line 383.
+ 1 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(383): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->listData2()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-25 09:36:58 --> Undefined variable $totalRecords
+in APPPATH\Controllers\PayablesAndPayments\DealersPayables.php on line 383.
+ 1 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(383): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->listData2()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-25 09:56:26 --> mysqli_sql_exception: Unknown column 'ProofFile' in 'field list' in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\PayablesAndPayments\DealersPayables.php(143): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\SITES\DEALERSHIP_2\app\Controllers\PayablesAndPayments\DealersPayables.php(58): App\Controllers\PayablesAndPayments\DealersPayables->insertOrUpdate()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->save()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-25 09:56:26 --> Unknown column 'ProofFile' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(143): CodeIgniter\Database\BaseBuilder->insert()
+ 6 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(58): App\Controllers\PayablesAndPayments\DealersPayables->insertOrUpdate()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->save()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-25 10:40:43 --> Array to string conversion
+in SYSTEMPATH\Database\Query.php on line 329.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Database\Query.php(329): implode()
+ 3 SYSTEMPATH\Database\Query.php(310): CodeIgniter\Database\Query->matchNamedBinds()
+ 4 SYSTEMPATH\Database\Query.php(159): CodeIgniter\Database\Query->compileBinds()
+ 5 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\Query->getQuery()
+ 6 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 7 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(148): CodeIgniter\Database\BaseBuilder->insert()
+ 8 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(59): App\Controllers\PayablesAndPayments\DealersPayables->insertOrUpdate()
+ 9 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->save()
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-25 10:41:18 --> Array to string conversion
+in SYSTEMPATH\Database\Query.php on line 329.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Database\Query.php(329): implode()
+ 3 SYSTEMPATH\Database\Query.php(310): CodeIgniter\Database\Query->matchNamedBinds()
+ 4 SYSTEMPATH\Database\Query.php(159): CodeIgniter\Database\Query->compileBinds()
+ 5 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\Query->getQuery()
+ 6 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 7 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(148): CodeIgniter\Database\BaseBuilder->insert()
+ 8 APPPATH\Controllers\PayablesAndPayments\DealersPayables.php(59): App\Controllers\PayablesAndPayments\DealersPayables->insertOrUpdate()
+ 9 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\PayablesAndPayments\DealersPayables->save()
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

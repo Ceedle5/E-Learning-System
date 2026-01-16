@@ -1,0 +1,407 @@
+CRITICAL - 2025-05-21 01:41:15 --> Call to undefined method App\Models\AssetModels::foaa_details
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assetsDetails.php(84): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 01:43:44 --> Call to undefined method App\Models\RRMmodel::form_header
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assetsDetails.php(85): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 01:47:29 --> Call to undefined method App\Models\RRMmodel::form_header
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assetsDetails.php(85): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 01:48:00 --> Call to undefined method App\Models\RRMmodel::form_header
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assetsDetails.php(85): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 01:51:46 --> Undefined array key "foaa_number"
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 86.
+ 1 APPPATH\Controllers\FFE\my_assetsDetails.php(86): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:05:29 --> Undefined array key "foaa_number"
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 86.
+ 1 APPPATH\Controllers\FFE\my_assetsDetails.php(86): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:06:12 --> Undefined array key "form_address"
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 108.
+ 1 APPPATH\Controllers\FFE\my_assetsDetails.php(108): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:07:04 --> Undefined array key "form_address"
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 110.
+ 1 APPPATH\Controllers\FFE\my_assetsDetails.php(110): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:07:39 --> Undefined array key "form_address"
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 110.
+ 1 APPPATH\Controllers\FFE\my_assetsDetails.php(110): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:08:02 --> Undefined array key "foaa_number"
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 88.
+ 1 APPPATH\Controllers\FFE\my_assetsDetails.php(88): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:08:20 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 88.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:09:10 --> Undefined array key "form_address"
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 110.
+ 1 APPPATH\Controllers\FFE\my_assetsDetails.php(110): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:11:38 --> Trying to access array offset on null
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 110.
+ 1 APPPATH\Controllers\FFE\my_assetsDetails.php(110): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:13:58 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 118.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:14:02 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 118.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:14:10 --> Trying to access array offset on null
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 110.
+ 1 APPPATH\Controllers\FFE\my_assetsDetails.php(110): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-21 02:15:19 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '.'.
+CRITICAL - 2025-05-21 02:15:19 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '.'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\RRMmodel.php(351): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\my_assetsDetails.php(84): App\Models\RRMmodel->form_header()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-21 02:16:55 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The data types text and varchar are incompatible in the add operator.
+CRITICAL - 2025-05-21 02:16:55 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The data types text and varchar are incompatible in the add operator.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\RRMmodel.php(349): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\my_assetsDetails.php(84): App\Models\RRMmodel->form_header()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-21 02:17:02 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The data types text and varchar are incompatible in the add operator.
+CRITICAL - 2025-05-21 02:17:02 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The data types text and varchar are incompatible in the add operator.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\RRMmodel.php(349): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\my_assetsDetails.php(84): App\Models\RRMmodel->form_header()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-21 02:17:07 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The data types text and varchar are incompatible in the add operator.
+CRITICAL - 2025-05-21 02:17:07 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The data types text and varchar are incompatible in the add operator.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\RRMmodel.php(349): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\my_assetsDetails.php(84): App\Models\RRMmodel->form_header()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:17:31 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 119.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:19:03 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 119.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:24:12 --> System info header missing or invalid.
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 92.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:26:51 --> System info header missing or invalid.
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 92.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:28:06 --> System info header missing or invalid.
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 93.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:28:36 --> System info header missing or invalid.
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 93.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:31:23 --> System info header missing or invalid.
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 93.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:35:07 --> System info header missing or invalid.
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 93.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:35:37 --> System info header missing or invalid.
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 93.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:38:00 --> System info header missing or invalid.
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 93.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:41:36 --> System info header missing or invalid.
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 93.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:48:08 --> System info header missing or invalid.
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 93.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:48:12 --> System info header missing or invalid.
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 93.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 02:48:19 --> System info header missing or invalid.
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 93.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 03:02:27 --> Call to undefined function core_datechange()
+in APPPATH\Views\FFE\asset\foaaForm.php on line 48.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 03:02:34 --> Call to undefined function core_datechange()
+in APPPATH\Views\FFE\asset\foaaForm.php on line 48.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 03:06:24 --> Call to undefined function core_datechange()
+in APPPATH\Views\FFE\asset\foaaForm.php on line 61.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 03:06:38 --> Call to undefined function core_datechange()
+in APPPATH\Views\FFE\asset\foaaForm.php on line 61.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 03:08:47 --> Call to undefined function core_datechange()
+in APPPATH\Views\FFE\asset\foaaForm.php on line 61.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 03:10:44 --> Call to undefined function core_datechange()
+in APPPATH\Views\FFE\asset\foaaForm.php on line 44.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 03:10:49 --> Call to undefined function core_datechange()
+in APPPATH\Views\FFE\asset\foaaForm.php on line 44.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\my_assetsDetails.php(87): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 03:12:27 --> System info header missing or invalid.
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 94.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 03:13:17 --> System info header missing or invalid.
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 94.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 03:13:21 --> System info header missing or invalid.
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 94.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 03:14:35 --> System info header missing or invalid.
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 94.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 03:15:35 --> System info header missing or invalid.
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 94.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 03:15:39 --> System info header missing or invalid.
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 94.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 03:16:26 --> System info header missing or invalid.
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 93.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 03:17:45 --> Call to undefined function core_datechange()
+in APPPATH\Views\FFE\asset\foaaForm.php on line 44.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\my_assetsDetails.php(104): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 03:19:02 --> Call to undefined function core_datechange()
+in APPPATH\Views\FFE\asset\foaaForm.php on line 141.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\my_assetsDetails.php(104): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 03:19:10 --> Call to undefined function core_datechange()
+in APPPATH\Views\FFE\asset\foaaForm.php on line 141.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\my_assetsDetails.php(104): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 03:20:27 --> Call to undefined function core_datechange()
+in APPPATH\Views\FFE\asset\foaaForm.php on line 141.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\my_assetsDetails.php(99): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-21 03:20:29 --> Call to undefined function core_datechange()
+in APPPATH\Views\FFE\asset\foaaForm.php on line 141.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 4 APPPATH\Controllers\FFE\my_assetsDetails.php(99): view()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->foaaForm()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-21 07:31:44 --> Excel Upload Error: Class "ZipArchive" not found
+CRITICAL - 2025-05-21 07:51:29 --> Call to undefined method App\Models\AcquireModel::searchBranches
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\acquire_form.php(77): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->getBranches()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

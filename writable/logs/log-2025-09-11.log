@@ -1,0 +1,211 @@
+CRITICAL - 2025-09-11 11:37:32 --> unlink(C:\Users\DEALERSHIP_2\writable\debugbar/debugbar_1757561285.833753.json): No such file or directory
+in SYSTEMPATH\Debug\Toolbar\Collectors\History.php on line 76.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Debug\Toolbar\Collectors\History.php(76): unlink()
+ 3 SYSTEMPATH\Debug\Toolbar.php(495): CodeIgniter\Debug\Toolbar\Collectors\History->setFiles()
+ 4 SYSTEMPATH\Debug\Toolbar.php(474): CodeIgniter\Debug\Toolbar->format()
+ 5 APPPATH\Config\Events.php(46): CodeIgniter\Debug\Toolbar->respond()
+ 6 SYSTEMPATH\Events\Events.php(148): CodeIgniter\Events\Events::Config\{closure}()
+ 7 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 11:39:48 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\FFE\acceptance_list.php on line 157.
+ 1 APPPATH\Controllers\FFE\acceptance_list.php(157): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Controllers\FFE\acceptance_list.php(121): App\Controllers\FFE\acceptance_list->expireAsset()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->submitAcceptance()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 11:39:53 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\FFE\acceptance_list.php on line 157.
+ 1 APPPATH\Controllers\FFE\acceptance_list.php(157): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Controllers\FFE\acceptance_list.php(121): App\Controllers\FFE\acceptance_list->expireAsset()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->submitAcceptance()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 11:46:24 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\FFE\acceptance_list.php on line 157.
+ 1 APPPATH\Controllers\FFE\acceptance_list.php(157): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Controllers\FFE\acceptance_list.php(121): App\Controllers\FFE\acceptance_list->expireAsset()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acceptance_list->submitAcceptance()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-11 13:36:46 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'document_type'.
+ERROR - 2025-09-11 13:43:11 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'document_type'.
+ERROR - 2025-09-11 13:43:55 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'document_type'.
+CRITICAL - 2025-09-11 14:07:19 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\FFE\my_acquire.php on line 51.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(51): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 14:17:38 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\FFE\my_acquire.php on line 51.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(51): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 14:17:40 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\FFE\my_acquire.php on line 51.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(51): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 14:17:46 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\FFE\my_acquire.php on line 51.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(51): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 14:17:48 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\FFE\my_acquire.php on line 51.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(51): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 14:18:36 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\FFE\my_acquire.php on line 57.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(57): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 14:18:58 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\FFE\my_acquire.php on line 51.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(51): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 14:19:04 --> Undefined variable $data
+in APPPATH\Controllers\FFE\my_acquire.php on line 57.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(57): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 14:20:45 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\FFE\my_acquire.php on line 51.
+ 1 APPPATH\Controllers\FFE\my_acquire.php(51): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_acquire->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 14:31:20 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\FFE\acquire_form.php on line 170.
+ 1 APPPATH\Controllers\FFE\acquire_form.php(170): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->submitDetails()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 14:31:47 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\FFE\acquire_form.php on line 170.
+ 1 APPPATH\Controllers\FFE\acquire_form.php(170): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_form->submitDetails()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 14:39:00 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\FFE\acquire_formDetails.php on line 57.
+ 1 APPPATH\Controllers\FFE\acquire_formDetails.php(57): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_formDetails->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 14:39:58 --> Undefined array key "form_purchase_done"
+in APPPATH\Controllers\FFE\acquire_formDetails.php on line 433.
+ 1 APPPATH\Controllers\FFE\acquire_formDetails.php(433): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_formDetails->submitupdateDetails()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 14:40:03 --> Undefined array key "form_purchase_done"
+in APPPATH\Controllers\FFE\acquire_formDetails.php on line 433.
+ 1 APPPATH\Controllers\FFE\acquire_formDetails.php(433): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_formDetails->submitupdateDetails()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 14:46:22 --> Undefined array key "form_purchase_done"
+in APPPATH\Controllers\FFE\acquire_formDetails.php on line 433.
+ 1 APPPATH\Controllers\FFE\acquire_formDetails.php(433): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_formDetails->submitupdateDetails()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 14:47:11 --> Undefined array key "form_purchase_done"
+in APPPATH\Controllers\FFE\acquire_formDetails.php on line 433.
+ 1 APPPATH\Controllers\FFE\acquire_formDetails.php(433): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_formDetails->submitupdateDetails()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-11 14:49:32 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'INVALID' to data type int.
+CRITICAL - 2025-09-11 14:49:32 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'INVALID' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AcquireModel.php(638): CodeIgniter\Database\BaseBuilder->update()
+ 5 APPPATH\Controllers\FFE\acquire_formDetails.php(440): App\Models\AcquireModel->update_acquire()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_formDetails->submitupdateDetails()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-11 14:50:18 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'INVALID' to data type int.
+CRITICAL - 2025-09-11 14:50:18 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'INVALID' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AcquireModel.php(638): CodeIgniter\Database\BaseBuilder->update()
+ 5 APPPATH\Controllers\FFE\acquire_formDetails.php(440): App\Models\AcquireModel->update_acquire()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_formDetails->submitupdateDetails()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-11 14:55:58 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'INVALID' to data type int.
+CRITICAL - 2025-09-11 14:55:58 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'INVALID' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AcquireModel.php(638): CodeIgniter\Database\BaseBuilder->update()
+ 5 APPPATH\Controllers\FFE\acquire_formDetails.php(440): App\Models\AcquireModel->update_acquire()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_formDetails->submitupdateDetails()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-11 14:58:46 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'INVALID' to data type int.
+CRITICAL - 2025-09-11 14:58:46 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'INVALID' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Models\AcquireModel.php(638): CodeIgniter\Database\BaseBuilder->update()
+ 5 APPPATH\Controllers\FFE\acquire_formDetails.php(440): App\Models\AcquireModel->update_acquire()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_formDetails->submitupdateDetails()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 15:03:53 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\FFE\acquire_formDetails.php on line 198.
+ 1 APPPATH\Controllers\FFE\acquire_formDetails.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\acquire_formDetails->uploadAdditionalDocuments()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 15:08:16 --> Attempt to read property "employee_id" on null
+in APPPATH\Controllers\FFE\approval_list.php on line 52.
+ 1 APPPATH\Controllers\FFE\approval_list.php(52): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\approval_list->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

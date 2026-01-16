@@ -1,0 +1,35 @@
+CRITICAL - 2025-04-02 02:03:29 --> mkdir(): No such file or directory
+in APPPATH\Controllers\Settings\Products.php on line 39.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH\Controllers\Settings\Products.php(39): mkdir()
+ 3 APPPATH\Controllers\Settings\Products.php(71): App\Controllers\settings\Products->storeDocument()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\settings\Products->save()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-04-02 12:20:41 --> Database error: Undefined array key "pnpc_file_path"
+ERROR - 2025-04-02 12:21:44 --> mysqli_sql_exception: Column 'lto_system' cannot be null in C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\SITES\DEALERSHIP_2\system\Database\MySQLi\Connection.php(295): mysqli->query()
+#1 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\SITES\DEALERSHIP_2\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\SITES\DEALERSHIP_2\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+#4 C:\SITES\DEALERSHIP_2\app\Controllers\lto\PNPC_Receipt.php(265): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\SITES\DEALERSHIP_2\app\Controllers\lto\PNPC_Receipt.php(224): App\Controllers\lto\PNPC_Receipt->insertOrUpdate()
+#6 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+#7 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 C:\SITES\DEALERSHIP_2\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\SITES\DEALERSHIP_2\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-04-02 12:21:44 --> Column 'lto_system' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH\Controllers\lto\PNPC_Receipt.php(265): CodeIgniter\Database\BaseBuilder->insert()
+ 6 APPPATH\Controllers\lto\PNPC_Receipt.php(224): App\Controllers\lto\PNPC_Receipt->insertOrUpdate()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\lto\PNPC_Receipt->save()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

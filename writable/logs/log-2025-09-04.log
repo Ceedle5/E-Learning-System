@@ -1,0 +1,86 @@
+CRITICAL - 2025-09-04 10:12:52 --> Call to a member function fetchEmployeesByDeptLogic() on null
+in APPPATH\Controllers\FFE\ereReport.php on line 33.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ereReport->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-04 10:13:06 --> Call to a member function fetchEmployeesByDeptLogic() on null
+in APPPATH\Controllers\FFE\ereReport.php on line 33.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ereReport->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-04 10:13:10 --> Call to a member function fetchEmployeesByDeptLogic() on null
+in APPPATH\Controllers\FFE\ereReport.php on line 33.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ereReport->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-04 10:13:30 --> Undefined variable $data
+in APPPATH\Controllers\FFE\ereReport.php on line 35.
+ 1 APPPATH\Controllers\FFE\ereReport.php(35): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ereReport->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-04 13:56:08 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'undefined' to data type int.
+CRITICAL - 2025-09-04 13:56:08 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'undefined' to data type int.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(229): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\ereReport.php(56): App\Models\EmployeeModel->getSummary()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ereReport->getSummary()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-04 15:59:29 --> Too few arguments to function App\Models\EmployeeModel::getEreResults(), 1 passed in C:\Users\DEALERSHIP_2\app\Controllers\FFE\ereReport.php on line 108 and exactly 2 expected
+in APPPATH\Models\EmployeeModel.php on line 86.
+ 1 APPPATH\Controllers\FFE\ereReport.php(108): App\Models\EmployeeModel->getEreResults()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ereReport->generatePdf()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-04 16:23:27 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tblpositionlist'.
+CRITICAL - 2025-09-04 16:23:27 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'tblpositionlist'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(290): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\ereReport.php(107): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ereReport->generatePdf()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-04 16:24:14 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Column 'tblposition_list.pos_value' is invalid in the select list because it is not contained in either an aggregate function or the GROUP BY clause.
+CRITICAL - 2025-09-04 16:24:14 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Column 'tblposition_list.pos_value' is invalid in the select list because it is not contained in either an aggregate function or the GROUP BY clause.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(290): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\ereReport.php(107): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ereReport->generatePdf()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-04 16:24:50 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'pos_value'.
+CRITICAL - 2025-09-04 16:24:50 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'pos_value'.
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 478.
+ 1 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\SQLSRV\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 APPPATH\Models\EmployeeModel.php(290): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH\Controllers\FFE\ereReport.php(107): App\Models\EmployeeModel->getEreResults()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ereReport->generatePdf()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-04 16:25:47 --> Undefined array key 0
+in VENDORPATH\mpdf\mpdf\src\Tag\Table.php on line 533.
+ 1 VENDORPATH\mpdf\mpdf\src\Tag\Table.php(533): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 VENDORPATH\mpdf\mpdf\src\Tag.php(247): Mpdf\Tag\Table->close()
+ 3 VENDORPATH\mpdf\mpdf\src\Mpdf.php(13827): Mpdf\Tag->CloseTag()
+ 4 APPPATH\Controllers\FFE\ereReport.php(144): Mpdf\Mpdf->WriteHTML()
+ 5 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\ereReport->generatePdf()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

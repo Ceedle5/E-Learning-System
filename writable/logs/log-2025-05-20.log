@@ -1,0 +1,376 @@
+CRITICAL - 2025-05-20 00:54:43 --> Call to a member function details() on null
+in APPPATH\Controllers\FFE\my_assets.php on line 80.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:02:50 --> Attempt to read property "ffe_no" on array
+in APPPATH\Controllers\FFE\my_assets.php on line 85.
+ 1 APPPATH\Controllers\FFE\my_assets.php(85): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:03:59 --> Undefined array key "ffe_no"
+in APPPATH\Controllers\FFE\my_assets.php on line 85.
+ 1 APPPATH\Controllers\FFE\my_assets.php(85): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:04:47 --> Call to undefined method App\Models\AssetModel::details
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\FFE\my_assets.php(80): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:05:05 --> Undefined array key "info"
+in APPPATH\Controllers\FFE\my_assets.php on line 82.
+ 1 APPPATH\Controllers\FFE\my_assets.php(82): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:10:56 --> Attempt to read property "ffe_no" on array
+in APPPATH\Controllers\FFE\my_assets.php on line 87.
+ 1 APPPATH\Controllers\FFE\my_assets.php(87): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:11:42 --> Undefined array key "ffe_no"
+in APPPATH\Controllers\FFE\my_assets.php on line 86.
+ 1 APPPATH\Controllers\FFE\my_assets.php(86): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:14:29 --> Undefined array key "ffe_no"
+in APPPATH\Controllers\FFE\my_assets.php on line 84.
+ 1 APPPATH\Controllers\FFE\my_assets.php(84): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:15:23 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assets.php on line 84.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:19:10 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assets.php on line 77.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:19:12 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assets.php on line 77.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:19:15 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assets.php on line 77.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:20:56 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assets.php on line 77.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:21:04 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assets.php on line 77.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:22:09 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assets.php on line 77.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:22:45 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assets.php on line 78.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:22:46 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assets.php on line 78.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:22:51 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assets.php on line 78.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:24:53 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assets.php on line 78.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:25:09 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assets.php on line 78.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:27:20 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 54.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:27:26 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 54.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:27:44 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\AcceptanceDetails.php on line 51.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\AcceptanceDetails->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:28:31 --> Attempt to read property "ffe_no" on array
+in APPPATH\Controllers\FFE\my_assets.php on line 82.
+ 1 APPPATH\Controllers\FFE\my_assets.php(82): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:32:21 --> Mpdf\QrCode package was not found. Install the package from Packagist with "composer require mpdf/qrcode"
+in VENDORPATH\mpdf\mpdf\src\Mpdf.php on line 7454.
+ 1 VENDORPATH\mpdf\mpdf\src\Mpdf.php(7034): Mpdf\Mpdf->printobjectbuffer()
+ 2 VENDORPATH\mpdf\mpdf\src\Mpdf.php(16611): Mpdf\Mpdf->finishFlowingBlock()
+ 3 VENDORPATH\mpdf\mpdf\src\Mpdf.php(23105): Mpdf\Mpdf->printbuffer()
+ 4 VENDORPATH\mpdf\mpdf\src\Tag\Table.php(1131): Mpdf\Mpdf->_tableWrite()
+ 5 VENDORPATH\mpdf\mpdf\src\Tag.php(247): Mpdf\Tag\Table->close()
+ 6 VENDORPATH\mpdf\mpdf\src\Mpdf.php(13827): Mpdf\Tag->CloseTag()
+ 7 VENDORPATH\mpdf\mpdf\src\Mpdf.php(9772): Mpdf\Mpdf->WriteHTML()
+ 8 VENDORPATH\mpdf\mpdf\src\Mpdf.php(10009): Mpdf\Mpdf->_puthtmlheaders()
+ 9 VENDORPATH\mpdf\mpdf\src\Mpdf.php(2047): Mpdf\Mpdf->_enddoc()
+10 VENDORPATH\mpdf\mpdf\src\Mpdf.php(9507): Mpdf\Mpdf->Close()
+11 APPPATH\Controllers\FFE\my_assets.php(110): Mpdf\Mpdf->Output()
+12 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+13 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+14 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+15 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:42:55 --> Call to undefined method Endroid\QrCode\Builder\Builder::create()
+in APPPATH\Controllers\FFE\my_assets.php on line 87.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 01:48:23 --> Call to undefined method Endroid\QrCode\Builder\Builder::create()
+in APPPATH\Controllers\FFE\my_assets.php on line 88.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 02:03:56 --> Cannot write to an undeclared property Mpdf\Mpdf::$showBarcode
+in VENDORPATH\mpdf\mpdf\src\Strict.php on line 44.
+ 1 APPPATH\Controllers\FFE\my_assets.php(66): Mpdf\Mpdf->__set()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 02:06:27 --> Cannot write to an undeclared property Mpdf\Mpdf::$showBarcode
+in VENDORPATH\mpdf\mpdf\src\Strict.php on line 44.
+ 1 APPPATH\Controllers\FFE\my_assets.php(91): Mpdf\Mpdf->__set()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 02:20:19 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 54.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 02:55:43 --> Call to undefined method Endroid\QrCode\Builder\Builder::create()
+in APPPATH\Controllers\FFE\my_assets.php on line 88.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 02:58:38 --> Call to undefined method Endroid\QrCode\QrCode::create()
+in APPPATH\Controllers\FFE\my_assets.php on line 90.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 02:58:45 --> Call to undefined method Endroid\QrCode\QrCode::create()
+in APPPATH\Controllers\FFE\my_assets.php on line 90.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 02:59:48 --> Call to undefined method Endroid\QrCode\QrCode::setEncoding()
+in APPPATH\Controllers\FFE\my_assets.php on line 88.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 02:59:54 --> Call to undefined method Endroid\QrCode\QrCode::setEncoding()
+in APPPATH\Controllers\FFE\my_assets.php on line 88.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 03:00:39 --> Class "App\Controllers\FFE\Builder" not found
+in APPPATH\Controllers\FFE\my_assets.php on line 86.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 03:01:55 --> Call to undefined method Endroid\QrCode\Builder\Builder::create()
+in APPPATH\Controllers\FFE\my_assets.php on line 88.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 03:13:14 --> Unable to generate image: check your GD installation
+in VENDORPATH\endroid\qr-code\src\Writer\PngWriter.php on line 22.
+ 1 VENDORPATH\endroid\qr-code\src\Builder\Builder.php(208): Endroid\QrCode\Writer\PngWriter->write()
+ 2 APPPATH\Controllers\FFE\my_assets.php(93): Endroid\QrCode\Builder\Builder->build()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 03:16:11 --> Unable to generate image: check your GD installation
+in VENDORPATH\endroid\qr-code\src\Writer\PngWriter.php on line 22.
+ 1 VENDORPATH\endroid\qr-code\src\Builder\Builder.php(208): Endroid\QrCode\Writer\PngWriter->write()
+ 2 APPPATH\Controllers\FFE\my_assets.php(93): Endroid\QrCode\Builder\Builder->build()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 03:16:15 --> Unable to generate image: check your GD installation
+in VENDORPATH\endroid\qr-code\src\Writer\PngWriter.php on line 22.
+ 1 VENDORPATH\endroid\qr-code\src\Builder\Builder.php(208): Endroid\QrCode\Writer\PngWriter->write()
+ 2 APPPATH\Controllers\FFE\my_assets.php(93): Endroid\QrCode\Builder\Builder->build()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 03:27:15 --> Unable to generate image: check your GD installation
+in VENDORPATH\endroid\qr-code\src\Writer\PngWriter.php on line 22.
+ 1 VENDORPATH\endroid\qr-code\src\Builder\Builder.php(208): Endroid\QrCode\Writer\PngWriter->write()
+ 2 APPPATH\Controllers\FFE\my_assets.php(93): Endroid\QrCode\Builder\Builder->build()
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 03:28:50 --> Allowed memory size of 134217728 bytes exhausted (tried to allocate 72250001 bytes)
+in VENDORPATH\endroid\qr-code\src\Writer\PngWriter.php on line 53.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-20 03:30:47 --> file_put_contents(C:\Users\DEALERSHIP_2\writable\qrcodes/qr_10168.png): Failed to open stream: No such file or directory
+in VENDORPATH\endroid\qr-code\src\Writer\Result\AbstractResult.php on line 17.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 VENDORPATH\endroid\qr-code\src\Writer\Result\AbstractResult.php(17): file_put_contents()
+ 3 APPPATH\Controllers\FFE\my_assets.php(97): Endroid\QrCode\Writer\Result\AbstractResult->saveToFile()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 03:30:53 --> file_put_contents(C:\Users\DEALERSHIP_2\writable\qrcodes/qr_10168.png): Failed to open stream: No such file or directory
+in VENDORPATH\endroid\qr-code\src\Writer\Result\AbstractResult.php on line 17.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 VENDORPATH\endroid\qr-code\src\Writer\Result\AbstractResult.php(17): file_put_contents()
+ 3 APPPATH\Controllers\FFE\my_assets.php(97): Endroid\QrCode\Writer\Result\AbstractResult->saveToFile()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 03:33:34 --> file_put_contents(C:\Users\DEALERSHIP_2\writable\qrcodes/qr_10168.png): Failed to open stream: No such file or directory
+in VENDORPATH\endroid\qr-code\src\Writer\Result\AbstractResult.php on line 17.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 VENDORPATH\endroid\qr-code\src\Writer\Result\AbstractResult.php(17): file_put_contents()
+ 3 APPPATH\Controllers\FFE\my_assets.php(97): Endroid\QrCode\Writer\Result\AbstractResult->saveToFile()
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 03:53:24 --> Undefined array key 1
+in APPPATH\Controllers\FFE\my_assets.php on line 74.
+ 1 APPPATH\Controllers\FFE\my_assets.php(74): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 04:55:51 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 54.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 04:56:29 --> Cannot use object of type stdClass as array
+in APPPATH\Controllers\FFE\my_assetsDetails.php on line 54.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assetsDetails->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 05:27:59 --> Undefined variable $code
+in APPPATH\Controllers\FFE\my_assets.php on line 88.
+ 1 APPPATH\Controllers\FFE\my_assets.php(88): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 06:41:46 --> substr_replace(): Argument #2 ($replace) must be of type array|string, stdClass given
+in SYSTEMPATH\Database\Query.php on line 362.
+ 1 SYSTEMPATH\Database\Query.php(362): substr_replace()
+ 2 SYSTEMPATH\Database\Query.php(304): CodeIgniter\Database\Query->matchSimpleBinds()
+ 3 SYSTEMPATH\Database\Query.php(159): CodeIgniter\Database\Query->compileBinds()
+ 4 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\Query->getQuery()
+ 5 APPPATH\Models\RRMmodel.php(206): CodeIgniter\Database\BaseConnection->query()
+ 6 APPPATH\Controllers\FFE\my_assets.php(69): App\Models\RRMmodel->get_users_info()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->generate_qr()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 09:35:47 --> Undefined variable $qrContent
+in APPPATH\Views\FFE\asset\my_assets.php on line 196.
+ 1 APPPATH\Views\FFE\asset\my_assets.php(196): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\my_assets.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assets.php(66): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 09:36:28 --> Undefined variable $qrContent
+in APPPATH\Views\FFE\asset\my_assets.php on line 196.
+ 1 APPPATH\Views\FFE\asset\my_assets.php(196): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\my_assets.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assets.php(66): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 09:37:11 --> Undefined variable $qrContent
+in APPPATH\Views\FFE\asset\my_assets.php on line 196.
+ 1 APPPATH\Views\FFE\asset\my_assets.php(196): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\DEALERSHIP_2\\app\\Views\\FFE\\asset\\my_assets.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\FFE\my_assets.php(66): view()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\FFE\my_assets->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
